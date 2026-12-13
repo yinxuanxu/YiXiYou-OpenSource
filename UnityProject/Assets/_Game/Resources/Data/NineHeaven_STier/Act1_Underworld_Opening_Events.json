@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-09-act1-underworld-opening-and-boss-v2",
+  "sceneId": "Underworld_URP_Candidate",
+  "targetPacingMinutes": 4.5,
+  "designIntent": "第一幕·幽冥地府开篇前 3 分钟高燃叙事与遭遇节奏单：零冗长站桩说教，用 5 个紧扣实操的电影化节拍串联苏醒、破链热身战、翻阅生死簿、照见孽镜前尘与破雾登昆仑古阶，直接可供主脑 Underworld_URP_Candidate 场景脚本挂载触发。",
+  "events": [
+    {
+      "eventId": "EVT_UW_01_WAKE_MONOLOGUE",
+      "beatIndex": 1,
+      "timeBudgetSec": "0:00-0:30",
+      "anchorId": "UW_A01_WakePlaza",
+      "triggerCondition": "ON_SCENE_ENTER_UNDERWORLD",
+      "eventType": "CINEMATIC_WALK_AND_VO",
+      "audioCue": {
+        "ambience": "NineHeavenAudio/Amb_Underworld_Cavern",
+        "stinger": "Audio/Stingers/Stinger_TierDiscovery"
+      },
+      "cameraDirection": "低机位缓慢推镜：石阶墨雾漫过靴底，一截崩断的半尺玄铁链随步伐轻拖石面；远处森罗殿青铜残灯忽明忽暗。",
+      "lines": [
+        {
+          "speaker": "孙悟空",
+          "style": "惊醒后的冷哂，低沉不躁",
+          "text": "好个阴风阵阵的去处……松下才喝了半葫芦老酒，倒叫两个没长眼的鬼差，把俺老孙捆进地府来了？",
+          "durationSec": 5.2
+        }
+      ],
+      "gameplayHook": "解锁轻/重击与翻滚教学提示（无暂停弹窗，HUD 底部极简淡入），前移 18 米触发阴兵拦阶。"
+    },
+    {
+      "eventId": "EVT_UW_02_GHOST_SOLDIERS_AMBUSH",
+      "beatIndex": 2,
+      "timeBudgetSec": "0:30-1:15",
+      "anchorId": "UW_A02_ChainBridge",
+      "triggerCondition": "ON_PLAYER_REACH_BRIDGE_MID",
+      "eventType": "COMBAT_ENCOUNTER_WITH_BARK",
+      "audioCue": {
+        "bgmLayer": "AdaptiveOST/OST_01_T1_T2_KunlunAscent (Combat_Stem 0.6s 推入)",
+        "stinger": "Audio/Stingers/Stinger_BossPhase2"
+      },
+      "cameraDirection": "桥头两盏幽绿魂灯骤亮，三名执戟阴卒与一名铁锁钩魂吏从浓雾中迈出，长戟顿地火星四溅。",
+      "enemies": [
+        {
+          "enemyRole": "勾魂铁锁吏（小头目）",
+          "count": 1,
+          "behavior": "重劈起手教学完美闪避/棍花弹反"
+        },
+        {
+          "enemyRole": "森罗执戟阴卒",
+          "count": 3,
+          "behavior": "前刺与围拢，轻重连招即可击飞破阵"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "勾魂铁锁吏",
+          "style": "公事公办、尖冷阴沉",
+          "text": "花果山石猴，大限已至，还敢挣断玄铁勾魂索？乖乖跪下听宣，免受拔舌抽筋之苦！",
+          "durationSec": 4.8
+        },
+        {
+          "speaker": "孙悟空",
+          "style": "横棒点地，狂气渐起",
+          "text": "大限？俺老孙跳出三界外、不在五行中，哪轮得到你们这帮看门小鬼来点卯！",
+          "durationSec": 4.2
+        },
+        {
+          "speaker": "孙悟空",
+          "trigger": "ON_AMBUSH_CLEARED",
+          "style": "收棒甩落火星，望向殿内香案",
+          "text": "废话少说——崔判官的生死簿，就摆在前头大殿里吧。",
+          "durationSec": 3.4
+        }
+      ],
+      "gameplayHook": "全灭阴卒后桥尾玄铁闸门震开，战斗音乐自然回落探索层，直通森罗宝殿香案。"
+    },
+    {
+      "eventId": "EVT_UW_03_LEDGER_DESK_INSPECT",
+      "beatIndex": 3,
+      "timeBudgetSec": "1:15-1:55",
+      "anchorId": "UW_A03_LifeBookDesk",
+      "triggerCondition": "ON_INTERACT_LIFEBOOK_DESK",
+      "eventType": "INTERACTABLE_INSCRIPTION_AND_CHOICE",
+      "audioCue": {
+        "sfx": "NineHeavenAudio/SFX_RealmGate_Bell",
+        "stinger": ""
+      },
+      "cameraDirection": "越肩特写乌木判官案：风吹翻开泛黄麻纸《魂字簿》，朱砂批注鲜红刺眼，案角搁着一杆尚浸浓墨的狼毫大笔。",
+      "inscriptionTitle": "《幽冥司 · 魂字第一千三百五十号》",
+      "inscriptionBody": "「花果山石猴，该寿三百四十二岁，阳寿已尽。」\n\n（页边另有一行极细的淡青小字朱批，笔意森严，绝非地府旧吏手迹：「凡未入仙籍而擅修长生者，无论灵顽，到期一例勾销，不得留名。」）",
+      "lines": [
+        {
+          "speaker": "孙悟空",
+          "style": "盯着那行青字朱批，怒极反笑",
+          "text": "三百四十二岁，阳寿已尽？好家伙，连地府都听上头的风色办事——今日俺老孙就把猴属一脉全勾了，看谁还敢来勾魂！",
+          "durationSec": 5.8
+        }
+      ],
+      "gameplayHook": "玩家按交互键挥朱笔划断册页，触发火光焚簿特效与成就/任务标记 `FLAG_UW_LEDGER_BURNED`，殿侧乌铜孽镜台随之亮起微光。"
+    },
+    {
+      "eventId": "EVT_UW_04_KARMA_MIRROR_VISION",
+      "beatIndex": 4,
+      "timeBudgetSec": "1:55-2:30",
+      "anchorId": "UW_A04_KarmaMirror",
+      "triggerCondition": "ON_INTERACT_KARMA_MIRROR",
+      "eventType": "ENVIRONMENTAL_VISION_CUTSCENE",
+      "audioCue": {
+        "stinger": "Audio/Stingers/Stinger_TierDiscovery"
+      },
+      "cameraDirection": "镜面寒雾徐徐散开：本该映照前世因果的乌铜古镜中，竟不见石猴皮囊，唯悬一块裂纹隐金的补天顽石；转瞬闪过半秒寒峰雪亭孤灯与白玉南天门剪影。",
+      "lines": [
+        {
+          "speaker": "画外古音（孽镜残响）",
+          "style": "空幽低沉，如隔三百年风雪",
+          "text": "孽镜照因果，唯顽石无影……非无因果，乃因果未定。昆仑九重雪亭里，还有盏熄了三百年的灯，在等一个不怕天规的人。",
+          "durationSec": 6.8
+        },
+        {
+          "speaker": "孙悟空",
+          "style": "眉峰一凝，收起轻狂，第一次显出沉静目光",
+          "text": "雪亭？昆仑九重天……这笔账，看来不只在地府。",
+          "durationSec": 3.5
+        }
+      ],
+      "gameplayHook": "写入标记 `FLAG_UW_KARMA_MIRROR_INSPECTED`，同步点亮通往鬼门关长阶的十盏引魂铜灯，完成地府 -> 昆仑九重天情感与动机无缝搭桥。"
+    },
+    {
+      "eventId": "EVT_UW_05A_JUDGE_BOSS_CONFRONT",
+      "beatIndex": 5,
+      "timeBudgetSec": "2:30-3:05",
+      "anchorId": "UW_S4_GhostGateArena",
+      "bossId": "MON_UNDERWORLD_BOSS",
+      "triggerCondition": "ON_ENTER_GHOST_GATE_ARENA",
+      "eventType": "BOSS_INTRO_CONFRONTATION",
+      "audioCue": {
+        "bgmExplore": "Audio/AdaptiveOST/OST_UnderworldBoss_Explore",
+        "bgmCombat": "Audio/AdaptiveOST/OST_UnderworldBoss_Combat",
+        "stinger": "Audio/Stingers/Stinger_TierDiscovery"
+      },
+      "cameraDirection": "低仰角穿过青铜鬼门关巨柱：身高三米余的「鬼门锁魂判官」顿下朱砂长戈，玄铁锁魂重链拖地擦出幽冷青火，死死封住通往阳间古阶的唯一通道。",
+      "lines": [
+        {
+          "speaker": "鬼门锁魂判官",
+          "style": "古殿阴冷低沉、威严缓慢、字字如铁",
+          "text": "花果山石猴……该寿三百四十二岁，阳寿已尽。焚毁生死簿、硬闯鬼门关，真当十殿幽冥无人镇守么？",
+          "durationSec": 6.4
+        },
+        {
+          "speaker": "孙悟空",
+          "style": "金箍棒往肩头一横，冷笑迎步",
+          "text": "谁写的破簿子，俺老孙便烧谁的殿！要拦路，拿你的铁链子称一称俺这根棒子！",
+          "durationSec": 4.6
+        }
+      ],
+      "gameplayHook": "激活 `MON_UNDERWORLD_BOSS`（一阶段：长戈纵劈、锁链横扫、朱笔点墨禁锢），同步将 `OST_UnderworldBoss_Combat` 于 `0.65s` 内平滑推入满叠层！"
+    },
+    {
+      "eventId": "EVT_UW_05B_JUDGE_BOSS_PHASE2_CHAINS",
+      "beatIndex": 6,
+      "timeBudgetSec": "3:05-3:45",
+      "anchorId": "UW_S4_GhostGateArena",
+      "bossId": "MON_UNDERWORLD_BOSS",
+      "triggerCondition": "ON_UNDERWORLD_BOSS_HP_BELOW_55",
+      "eventType": "BOSS_PHASE2_ESCALATION",
+      "audioCue": {
+        "bgmCombatBoost": "Audio/AdaptiveOST/OST_UnderworldBoss_Combat (volume 1.05x 战鼓急催)",
+        "stinger": "Audio/Stingers/Stinger_BossPhase2"
+      },
+      "cameraDirection": "0.35s 顿帧震屏：锁魂判官怒喝一声，八道粗大玄铁锁魂链自鬼门关石柱轰然弹出封锁石台，幽绿魂火燃遍长戈！",
+      "lines": [
+        {
+          "speaker": "鬼门锁魂判官",
+          "style": "怒极爆发、铁链轰鸣回荡地宫",
+          "text": "顽猴放肆！既不肯伏法听勾——便叫这八方锁魂链，把你永镇鬼门关下！",
+          "durationSec": 4.8
+        },
+        {
+          "speaker": "孙悟空",
+          "style": "腾空震断锁链、战意滔天",
+          "text": "好个破铁阵！吃俺老孙一棒——给我碎！！",
+          "durationSec": 2.9
+        }
+      ],
+      "gameplayHook": "二阶段开启锁链环扫与朱砂冲击波，完美闪避/重棍弹反锁链可触发 1.35x 破势硬直惩戒窗！"
+    },
+    {
+      "eventId": "EVT_UW_05C_JUDGE_BOSS_DEFEATED_UNLOCK",
+      "beatIndex": 7,
+      "timeBudgetSec": "3:45-4:10",
+      "anchorId": "UW_S4_GhostGateArena",
+      "bossId": "MON_UNDERWORLD_BOSS",
+      "triggerCondition": "ON_MON_UNDERWORLD_BOSS_DEFEATED",
+      "eventType": "BOSS_DEFEAT_AND_GATE_UNLOCK",
+      "audioCue": {
+        "stinger": "Audio/Stingers/Stinger_BossVictory",
+        "sfx": "NineHeavenAudio/SFX_RealmGate_Bell"
+      },
+      "cameraDirection": "玄铁锁链寸寸崩裂坠地，三米判官单膝拄戈而跪，手中魂灯明灭将熄；身后巍峨青铜鬼门关轰然震开一线天光，寒风松雪倒灌入幽冥。",
+      "lines": [
+        {
+          "speaker": "鬼门锁魂判官",
+          "style": "铁甲泄力、低哑而透着一丝久违的苍凉",
+          "text": "好硬的骨头……簿子烧了，可上头的账，才刚起笔。走吧，鬼门关外，便是昆仑九重阶。",
+          "durationSec": 5.8
+        }
+      ],
+      "gameplayHook": "解锁第 14 篇《影神图 · 鬼门锁魂判官》，战斗音轨平滑淡回探索余韵，开启鬼门关出口直通 `EVT_UW_05_GHOST_GATE_ASCENT`！"
+    },
+    {
+      "eventId": "EVT_UW_05_GHOST_GATE_ASCENT",
+      "beatIndex": 8,
+      "timeBudgetSec": "4:10-4:35",
+      "anchorId": "UW_A05_GhostGateExit",
+      "triggerCondition": "ON_PLAYER_APPROACH_GHOST_GATE",
+      "eventType": "CHAPTER_TRANSITION_CLIMAX",
+      "audioCue": {
+        "sfx": "NineHeavenAudio/SFX_RealmGate_Bell",
+        "stinger": "Audio/Stingers/Stinger_BossVictory"
+      },
+      "cameraDirection": "仰拍鬼门关高耸青铜巨阙：悟空扛棒拾级而上，一棒震开沉重铜门；刺目冷白雪雾与昆仑松风骤然倒灌入殿，红披风猎猎飞扬。",
+      "lines": [
+        {
+          "speaker": "孙悟空",
+          "style": "踏出鬼门关，迎着昆仑冷风缓步登阶",
+          "text": "阴司的簿子销了，天上的路却被人封死三百年？走——俺老孙倒要去昆仑九重阶上，亲自叩一叩那扇门！",
+          "durationSec": 5.6
+        }
+      ],
+      "gameplayHook": "触发场景无黑屏雾散过渡至 `NH_Z1_PineGate`（第一门·松风启阶），直接衔接玄衡初遇与九重天主线冒险！"
+    }
+  ]
+}

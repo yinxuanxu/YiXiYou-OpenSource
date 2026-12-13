@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "九重天 5 段仪式感过场分镜剧本（纯数据驱动，绑定 WorldAnchor 与真实音频路径，供镜头控制器与字幕系统消费）。100% 兼容 UnityEngine.JsonUtility。",
+  "cutscenes": [
+    {
+      "id": "CS_NH_01_EXIT_UNDERWORLD",
+      "title": "破幽见天梯",
+      "zoneId": "NH_Z1_PineGate",
+      "triggerFlag": "FLAG_ENTERED_NH_Z1",
+      "skippable": true,
+      "totalDurationSec": 11.5,
+      "bgmPath": "NineHeavenAudio/Exp_Act1_Ascend_01",
+      "shots": [
+        { "shotIndex": 1, "durationSec": 3.5, "anchorId": "T1_A01_CaveExit", "cameraMove": "SlowDollyOutFromDarkCave", "fov": 42, "subtitle": "十八狱火渐远，山风裹着清冷松香迎面灌入洞口。", "sfxPath": "NineHeavenAudio/Amb_01_CloudIsland" },
+        { "shotIndex": 2, "durationSec": 4.2, "anchorId": "T1_A04_FirstSkyGate", "cameraMove": "TiltUpCloudSeaNineTiers", "fov": 52, "subtitle": "云雾裂开一线——九重登天古阶层层盘入高穹，尽头隐现万丈金霞。", "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell" },
+        { "shotIndex": 3, "durationSec": 3.8, "anchorId": "T1_A02_LionForecourt", "cameraMove": "FocusOnXuanhengWarden", "fov": 38, "subtitle": "石狮前庭，青袍星官玄衡负手回头：“千载无人行此阶，大圣倒先闯上来了。”", "sfxPath": "" }
+      ]
+    },
+    {
+      "id": "CS_NH_02_FIRST_GATE_IGNITE",
+      "title": "首门星光启",
+      "zoneId": "NH_Z1_PineGate",
+      "triggerFlag": "WP_NH_Z1_GATE",
+      "skippable": true,
+      "totalDurationSec": 7.5,
+      "bgmPath": "",
+      "shots": [
+        { "shotIndex": 1, "durationSec": 3.5, "anchorId": "T1_A04_FirstSkyGate", "cameraMove": "OrbitLowAngleSteleGlow", "fov": 40, "subtitle": "玉青星纹自断碑刻痕层层亮起，沉睡千年的第一道古禁应声瓦解。", "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell" },
+        { "shotIndex": 2, "durationSec": 4.0, "anchorId": "T1_A06_KarstOverlook", "cameraMove": "PanAcrossMistToTier2", "fov": 50, "subtitle": "云海让道，第二重石林雨雾与断索悬桥在远方显露真容。", "sfxPath": "" }
+      ]
+    },
+    {
+      "id": "CS_NH_03_PIERCE_THUNDER_TO_JADE",
+      "title": "破云入玉槛",
+      "zoneId": "NH_Z7_JadeCourt",
+      "triggerFlag": "FLAG_NH_Z6_CLEARED",
+      "skippable": true,
+      "totalDurationSec": 9.0,
+      "bgmPath": "NineHeavenAudio/Exp_Act3_Summit_01",
+      "shots": [
+        { "shotIndex": 1, "durationSec": 4.5, "anchorId": "Z7_A01_JadeEntry", "cameraMove": "AscendThroughStormCloudLayer", "fov": 54, "subtitle": "穿云古台冲破雷泽黑云——刹那间晴空万里，滚滚云海尽伏足下！", "sfxPath": "Audio/MainMenu/SFX_MainMenu_DistantThunder" },
+        { "shotIndex": 2, "durationSec": 4.5, "anchorId": "Z7_A04_NineWellsTerrace", "cameraMove": "TrackPatrolCelestialGuards", "fov": 44, "subtitle": "九井白玉槛前，金甲天兵长戟森列。自此往上，便是天庭外围门户。", "sfxPath": "" }
+      ]
+    },
+    {
+      "id": "CS_NH_04_JULINGSHEN_INTRO",
+      "title": "双阙镇门先锋",
+      "zoneId": "NH_Z9_ChangheGate",
+      "triggerFlag": "FLAG_T9_ARENA_ENTERED",
+      "skippable": true,
+      "totalDurationSec": 10.5,
+      "bgmPath": "NineHeavenAudio/BGM_Boss_Phase1",
+      "shots": [
+        { "shotIndex": 1, "durationSec": 3.5, "anchorId": "T9_A01_HuabiaoRoad", "cameraMove": "LowHeroWalkUpGoldenStairs", "fov": 46, "subtitle": "夕阳金霞染红阊阖双阙，华表尽头的圆台上立着一道四丈八尺的铁塔巨影。", "sfxPath": "" },
+        { "shotIndex": 2, "durationSec": 3.5, "anchorId": "T9_A03_TwinQueArena", "cameraMove": "HeroLowAngleAxeSlam", "fov": 36, "subtitle": "巨灵神反手单擎宣花大板斧顿地，震得金砖碎尘四起：“托塔天王麾下先锋巨灵神在此！”", "sfxPath": "CombatAudio/StaffSmashImpact" },
+        { "shotIndex": 3, "durationSec": 3.5, "anchorId": "T9_A03_TwinQueArena", "cameraMove": "OverShoulderWukongReady", "fov": 42, "subtitle": "“大胆妖猴，棒名如意，斧号宣花——过了本将这关，再妄想踏进南天门！”", "sfxPath": "" }
+      ]
+    },
+    {
+      "id": "CS_NH_05_CLOUD_RETURN_SOUTH_GATE",
+      "title": "断斧唤云 · 遥望南天门",
+      "zoneId": "NH_Z9_ChangheGate",
+      "triggerFlag": "FLAG_NH_COMPLETED",
+      "skippable": true,
+      "totalDurationSec": 13.5,
+      "bgmPath": "NineHeavenAudio/SFX_Boss_Victory",
+      "shots": [
+        { "shotIndex": 1, "durationSec": 4.0, "anchorId": "T9_A03_TwinQueArena", "cameraMove": "SlowOrbitDefeatedBoss", "fov": 40, "subtitle": "宣花斧柄应棒而折，九重登天古禁轰然消散，一缕清风卷起洁白轻云涌至大圣足下。", "sfxPath": "CombatAudio/CloudSomersault" },
+        { "shotIndex": 2, "durationSec": 4.5, "anchorId": "T9_A04_SouthGateOverlook", "cameraMove": "GrandCraneRevealSouthHeavenGate", "fov": 56, "subtitle": "推开双阙，白玉云桥直贯万顷金云——碧沉沉琉璃造就、明幌幌宝玉妆成的【南天门】赫然在望！", "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell" },
+        { "shotIndex": 3, "durationSec": 5.0, "anchorId": "T9_A04_SouthGateOverlook", "cameraMove": "WukongBackSilhouetteWide", "fov": 48, "subtitle": "引路星官踏云拱手：“大圣筋斗云既已重归，可先纵云回访九重秘境；整备既妥，便请随老朽入南天门！”", "sfxPath": "" }
+      ]
+    }
+  ]
+}

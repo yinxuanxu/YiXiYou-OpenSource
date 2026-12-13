@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-04-v2",
+  "extensibleNotes": "九重天 NPC 自主心智、性格、战况反应与世界事件记忆台词配置。100% 兼容 UnityEngine.JsonUtility，未来接入大模型自由对话时自动作为角色性格基线。",
+  "profiles": [
+    {
+      "npcId": "npc_t1_warden",
+      "personality": "Scholarly",
+      "combatReaction": "Observe",
+      "allowLocalStroll": true,
+      "strollRadius": 1.6,
+      "idleLines": [
+        "这凉风之山的晨雾，一百年没散过，今儿倒被猴气冲开了一道缝。",
+        "九门封了千载，上头那些仙官怕是早忘了山下还有石梯。",
+        "星轨微偏，今日昆仑古道必有大动静……"
+      ],
+      "approachLowTrustLines": [
+        "大圣留步，前头石阶久无人行，莫要一脚踏空。",
+        "从十八狱杀上来的主儿，果然连眼神都带着火气。"
+      ],
+      "approachHighTrustLines": [
+        "大圣又回松崖了？老夫这儿茶虽凉，消息却热乎着呢。",
+        "有大圣在古道上走动，这冷清千年的第一重总算像个活地界了。"
+      ],
+      "combatLines": [
+        "好棍法！这沉睡千年的古道石傀竟被一棍震裂了！",
+        "钦原尾毒甚烈，大圣当心它俯冲！"
+      ],
+      "postCombatLines": [
+        "利落！难怪十殿阎罗拿您一点法子没有。",
+        "方才那一棍震得碑苔都落了半寸，痛快！"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "prop_nh_z1_bell",
+          "line": "方才首门铜钟一响，把老夫袖里的玉简都震滑了——准是大圣手痒敲的吧？",
+          "mood": "Friendly",
+          "priority": 10
+        },
+        {
+          "memoryOrFlagKey": "WP_NH_Z1_GATE",
+          "line": "第一重天门云台亮起来了！久违的星光，真叫人眼热啊。",
+          "mood": "Impressed",
+          "priority": 15
+        },
+        {
+          "memoryOrFlagKey": "FLAG_SQ_NH_Z1_01_DONE",
+          "line": "多亏大圣登了望云亭，这松崖云雾散尽，老夫站在这儿也舒坦多了。",
+          "mood": "Friendly",
+          "priority": 20
+        },
+        {
+          "memoryOrFlagKey": "MQ_NH_09_DONE",
+          "line": "听说九重顶上天庭先锋巨灵神都叫大圣打服了！如今驾起筋斗云，怕是半盏茶便能飞遍下三重。",
+          "mood": "Impressed",
+          "priority": 30
+        }
+      ],
+      "ext": []
+    },
+    {
+      "npcId": "npc_t2_herb_boy",
+      "personality": "Timid",
+      "combatReaction": "Cower",
+      "allowLocalStroll": false,
+      "strollRadius": 0.8,
+      "idleLines": [
+        "石林这雨下个没完，药篓里的灵草再不晒要发潮了……",
+        "西边断索桥那头老听见土蝼刨蹄，我可不敢过去。",
+        "师父说瑶台丹炉缺两味好草，可这桥断得连山雀都嫌险。"
+      ],
+      "approachLowTrustLines": [
+        "呀！大圣您脚步轻些，吓得我伞都差点翻了！",
+        "前面石林雾大，那四只角的土蝼凶得很。"
+      ],
+      "approachHighTrustLines": [
+        "大圣来啦！您的本事真大，有您在桥头我心里踏实多了！",
+        "大圣要是缺丹药，往后去了玉槛瑶台可得记得开炉炼几颗回元丹。"
+      ],
+      "combatLines": [
+        "哎呀打起来了！大圣千万小心那怪物的撞角！",
+        "我躲在石墩后头给您呐喊，大圣加油！"
+      ],
+      "postCombatLines": [
+        "哇……居然真被大圣一棒子打服了！",
+        "总算消停了，小道这颗心都快蹦出嗓子眼啦。"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "WP_NH_Z2_GATE",
+          "line": "第二重天门也点亮了！石林的冷雨都觉得没那么渗人了。",
+          "mood": "Friendly",
+          "priority": 15
+        },
+        {
+          "memoryOrFlagKey": "FLAG_SQ_NH_Z2_01_DONE",
+          "line": "大圣帮我寻回的灵草成色极佳，师父见了一定夸我！",
+          "mood": "Friendly",
+          "priority": 20
+        }
+      ],
+      "ext": []
+    },
+    {
+      "npcId": "npc_z3_jianmu_elder",
+      "personality": "Aloof",
+      "combatReaction": "Observe",
+      "allowLocalStroll": false,
+      "strollRadius": 0.5,
+      "idleLines": [
+        "建木虽枯，根脉犹通天壤……只是走这路的人，越来越少了。",
+        "钦原蠚木则枯，若不除尽树冠毒巢，这最后一点青意也要散了。",
+        "风过林梢，听见的是千年前众帝登降的余响。"
+      ],
+      "approachLowTrustLines": [
+        "生灵踏根而至，身上倒有几分天生石灵的清气。",
+        "莫要轻折建木嫩枝，老朽可记着账呢。"
+      ],
+      "approachHighTrustLines": [
+        "大圣又来林中听风了？建木残根竟似因你而回暖半分。",
+        "林间毒雾既清，此地便永远为大圣留一条青荫捷径。"
+      ],
+      "combatLines": [
+        "好！震碎那些盘踞树梢的毒虫！",
+        "借建木古干借力，莫让它们占了高空之利。"
+      ],
+      "postCombatLines": [
+        "枯林久未见此等锐气，善哉。",
+        "树叶落尽尘埃，林间安静多了。"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "WP_NH_Z3_GATE",
+          "line": "下三重凉风之界已贯通，往上便是烈火寒霜的悬圃了，好生保重。",
+          "mood": "Impressed",
+          "priority": 20
+        }
+      ],
+      "ext": []
+    },
+    {
+      "npcId": "npc_t4_smith",
+      "personality": "Bold",
+      "combatReaction": "Guard",
+      "allowLocalStroll": true,
+      "strollRadius": 1.2,
+      "idleLines": [
+        "炎火之山的风最养铁胚，可惜这几百年连把像样的兵刃都没敲过。",
+        "地火阀口又堵了，这脾气跟俺年轻时一个样！"
+      ],
+      "approachLowTrustLines": [
+        "好沉的铁棒！借俺瞅一眼成色行不行？",
+        "往里走火气冲脑，没点真筋骨可扛不住。"
+      ],
+      "approachHighTrustLines": [
+        "哈哈！大圣的铁棒果然越打越亮，看着就带劲！",
+        "大圣再来炎火之山，俺这烽台随时给你留着歇脚的凉石。"
+      ],
+      "combatLines": [
+        "痛快！砸它个火星四溅！",
+        "拿火烧俺老匠的客人？大圣揍它！"
+      ],
+      "postCombatLines": [
+        "哈哈哈哈！比俺抡八十斤铁锤还解气！",
+        "打完这一架，烽台火色都旺了三分！"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "WP_NH_Z4_GATE",
+          "line": "第四重烽台云台一亮，这炎火之山总算有了主心骨！",
+          "mood": "Impressed",
+          "priority": 15
+        }
+      ],
+      "ext": []
+    },
+    {
+      "npcId": "npc_t5_frost_wanderer",
+      "personality": "Aloof",
+      "combatReaction": "Guard",
+      "allowLocalStroll": false,
+      "strollRadius": 0.6,
+      "idleLines": [
+        "寒峰风如刀割，当年我就是折在这半山腰上。",
+        "炉火将熄，却还舍不得离开这方避风亭。"
+      ],
+      "approachLowTrustLines": [
+        "火盆还剩点余温，若畏寒便烤烤手再走。",
+        "寒峰之上一步一滑，莫要贪快。"
+      ],
+      "approachHighTrustLines": [
+        "大圣竟能把这冻骨寒山走得如履平地，佩服。",
+        "有大圣帮我寻回旧物，这避风亭也不觉孤寒了。"
+      ],
+      "combatLines": [
+        "寒雾中杀机暗藏，当心冻伤筋脉！",
+        "这般烈性棍风，竟连风雪都逼退三尺。"
+      ],
+      "postCombatLines": [
+        "好一身阳刚气血，寒峰也困不住你。",
+        "风雪暂歇，前路清明了。"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "prop_nh_z5_snowpine",
+          "line": "方才崖边雪松轰然落雪，大圣定是替我把那枚旧玉简震下来了吧？",
+          "mood": "Friendly",
+          "priority": 15
+        },
+        {
+          "memoryOrFlagKey": "FLAG_SQ_NH_Z5_01_DONE",
+          "line": "玉简重见天日，这避风亭的寒气仿佛都退了三分。",
+          "mood": "Friendly",
+          "priority": 25
+        }
+      ],
+      "ext": []
+    },
+    {
+      "npcId": "npc_t6_thunder_sage",
+      "personality": "Scholarly",
+      "combatReaction": "Observe",
+      "allowLocalStroll": true,
+      "strollRadius": 1.4,
+      "idleLines": [
+        "乾坤震巽，雷声落处自有节律，岂是乱劈的？",
+        "罡风聚于雷泽，若贸然腾云，必被紫电打落。"
+      ],
+      "approachLowTrustLines": [
+        "道友身上雷气不侵，倒是个罕见的奇胎。",
+        "进八卦台前，先看清地面铜纹明灭。"
+      ],
+      "approachHighTrustLines": [
+        "大圣悟性惊人，连雷泽罡风都拿您没辙。",
+        "老道罗盘指针偏向高天，大圣距九重之巅不远矣。"
+      ],
+      "combatLines": [
+        "借雷势而动，切莫硬吃紫电！",
+        "妙极！这一闪恰好避开震位落雷！"
+      ],
+      "postCombatLines": [
+        "雷部设下的试炼，倒成了大圣磨棍的砺石。",
+        "云散雷收，卦象大吉。"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "mech_nh_z6_bagua",
+          "line": "坎震离兑四正齐亮，天雷入地——大圣对卦理竟一点即通！",
+          "mood": "Impressed",
+          "priority": 15
+        },
+        {
+          "memoryOrFlagKey": "FLAG_SQ_NH_Z6_01_DONE",
+          "line": "那截天雷芯木灵气极纯，八卦台百年无虞了。",
+          "mood": "Friendly",
+          "priority": 25
+        }
+      ],
+      "ext": []
+    },
+    {
+      "npcId": "npc_z7_jade_keeper",
+      "personality": "Warm",
+      "combatReaction": "Cower",
+      "allowLocalStroll": true,
+      "strollRadius": 1.2,
+      "idleLines": [
+        "玉槛九井的泉水依然清澈，只是许久没人来采云露了。",
+        "白玉丹炉火候正稳，若有灵草云露，随时可炼一炉回元丹。"
+      ],
+      "approachLowTrustLines": [
+        "大圣远道而来，不妨在玉庭歇歇脚，用用白玉丹炉。",
+        "月洞照壁后风轻云淡，正好调息。"
+      ],
+      "approachHighTrustLines": [
+        "大圣回来啦？丹炉一直为您温着火呢。",
+        "玉庭沉寂多年，因大圣常来倒添了不少生气。"
+      ],
+      "combatLines": [
+        "哎呀，莫要打碎了玉庭的白玉栏杆！",
+        "大圣小心，这些妖物专盯丹庭灵气而来！"
+      ],
+      "postCombatLines": [
+        "多亏大圣护着丹庭，炉火一点没惊着。",
+        "玉庭又静下来了，大圣要不要炼两颗丹药补补气？"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "FLAG_SQ_NH_Z7_01_DONE",
+          "line": "方才丹炉飘出的回元丹香真是清正，青囊师弟没看走眼！",
+          "mood": "Friendly",
+          "priority": 20
+        },
+        {
+          "memoryOrFlagKey": "mech_nh_z7_mirror",
+          "line": "月洞映月铜盘竟真被大圣转正了，石壁里的旧宝匣想必归您了。",
+          "mood": "Impressed",
+          "priority": 25
+        }
+      ],
+      "ext": []
+    },
+    {
+      "npcId": "npc_t8_chronicler",
+      "personality": "Scholarly",
+      "combatReaction": "Observe",
+      "allowLocalStroll": true,
+      "strollRadius": 1.3,
+      "idleLines": [
+        "增城九重旧事散落九卷，也不知有生之年能否补全。",
+        "朱廊落英缤纷，正好研墨记下今日登天异闻。"
+      ],
+      "approachLowTrustLines": [
+        "大圣沿途若拾得天书残页，务必带来予我一观！",
+        "朱廊之上即是阊阖双阙，天庭先锋巨灵神正按斧镇守前头。"
+      ],
+      "approachHighTrustLines": [
+        "大圣简直是行走的活史书！九重奇闻竟全被您亲历了。",
+        "待九卷天书补全，大圣之名必与增城九重同传千古。"
+      ],
+      "combatLines": [
+        "慢些打、慢些打，待老夫记下这一招的架势！",
+        "好凌厉的棍影，朱廊落花都被卷上天了！"
+      ],
+      "postCombatLines": [
+        "精彩！此战足可入《九门新志》首篇！",
+        "墨迹未干，敌已伏诛，神速也。"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "prop_nh_z8_chime",
+          "line": "八角亭编铃一响，满廊桃花如雨——大圣倒还颇有雅兴！",
+          "mood": "Friendly",
+          "priority": 10
+        },
+        {
+          "memoryOrFlagKey": "FLAG_SKYBOOK_COMPLETE",
+          "line": "九卷天书终得合璧！巨灵神宣花斧的破绽切记于心，大圣必胜！",
+          "mood": "Impressed",
+          "priority": 30
+        }
+      ],
+      "ext": []
+    },
+    {
+      "npcId": "npc_t9_taibai_envoy",
+      "personality": "Warm",
+      "combatReaction": "Observe",
+      "allowLocalStroll": false,
+      "strollRadius": 0.6,
+      "idleLines": [
+        "南天门外云海翻涌，这位大圣怕是要把天庭搅个天翻地覆了。",
+        "十王的表文已呈玉帝，老朽奉旨在此候着，且以和为贵吧。"
+      ],
+      "approachLowTrustLines": [
+        "大圣神威盖世，老朽在此久候多时了。",
+        "碧色琉璃门后便是天街，容老朽为大圣引见。"
+      ],
+      "approachHighTrustLines": [
+        "大圣登顶九重、唤回筋斗云，天庭上下可都等着见您呢。",
+        "日后踏入天庭三十三天，大圣行事还望留三分余地。"
+      ],
+      "combatLines": [
+        "大圣手下留情，莫惊动了门内值殿天王！"
+      ],
+      "postCombatLines": [
+        "云海重归平阔，大圣真乃豪杰。"
+      ],
+      "memoryReactions": [
+        {
+          "memoryOrFlagKey": "FLAG_NH_COMPLETED",
+          "line": "巨灵神败退、筋斗云重归，大圣既出双阙，南天门便在眼前了。",
+          "mood": "Impressed",
+          "priority": 30
+        }
+      ],
+      "ext": []
+    }
+  ]
+}

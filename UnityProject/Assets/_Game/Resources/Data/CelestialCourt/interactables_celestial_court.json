@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "天庭主体大世界 16 个核心交互物（涵盖南天门云台、御马监龙驹与公案、蟠桃园三区桃树、瑶池酒坛、兜率宫紫金葫芦与八卦丹炉、火眼金睛隐藏结界）。全部采用 [G] 交互键规范。100% 兼容 UnityEngine.JsonUtility。",
+  "interactables": [
+    { "id": "WP_CC_Z1_SOUTHGATE", "zoneId": "CC_Z1_SouthGate", "anchorId": "CC1_A03_FourKingsPlaza", "componentType": "ShrineWaypointInteractable", "prompt": "按 [G] 激活南天门传送云台", "abilityGate": "" },
+    { "id": "MECH_CC_Z1_SWORD_SEAL", "zoneId": "CC_Z1_SouthGate", "anchorId": "CC1_A04_WatchRampartEast", "componentType": "MechanismInteractable", "prompt": "按 [G] 以火眼金睛识破青云剑阵残印", "abilityGate": "fieryEyes" },
+    { "id": "WP_CC_Z2_STABLES", "zoneId": "CC_Z2_HeavenStreetStables", "anchorId": "CC2_A03_StablesCourtyard", "componentType": "ShrineWaypointInteractable", "prompt": "按 [G] 激活御马监传送云台", "abilityGate": "" },
+    { "id": "MECH_CC_Z2_TAME_STEED", "zoneId": "CC_Z2_HeavenStreetStables", "anchorId": "CC2_A05_DragonHorsePasture", "componentType": "MechanismInteractable", "prompt": "按 [G] 驯服烈性白龙驹", "abilityGate": "" },
+    { "id": "PROP_CC_Z2_OFFICE_DESK", "zoneId": "CC_Z2_HeavenStreetStables", "anchorId": "CC2_A04_BimawenDesk", "componentType": "HittableWorldProp", "prompt": "挥棒砸翻御马监公案", "abilityGate": "" },
+    { "id": "MECH_CC_Z2_RACE_START", "zoneId": "CC_Z2_HeavenStreetStables", "anchorId": "CC2_A01_StarBridgePlaza", "componentType": "MechanismInteractable", "prompt": "按 [G] 开启天街星桥龙驹竞速", "abilityGate": "" },
+    { "id": "WP_CC_Z3_PEACHGARDEN", "zoneId": "CC_Z3_PeachGardenYaochi", "anchorId": "CC3_A01_PeachGate", "componentType": "ShrineWaypointInteractable", "prompt": "按 [G] 激活蟠桃园传送云台", "abilityGate": "" },
+    { "id": "MECH_CC_Z3_PEACH_3000", "zoneId": "CC_Z3_PeachGardenYaochi", "anchorId": "CC3_A02_Orchard3000", "componentType": "CollectibleInteractable", "prompt": "按 [G] 采摘三千年熟仙桃", "abilityGate": "" },
+    { "id": "MECH_CC_Z3_PEACH_6000", "zoneId": "CC_Z3_PeachGardenYaochi", "anchorId": "CC3_A03_Orchard6000", "componentType": "CollectibleInteractable", "prompt": "按 [G] 采摘六千年熟仙桃", "abilityGate": "" },
+    { "id": "MECH_CC_Z3_PEACH_9000", "zoneId": "CC_Z3_PeachGardenYaochi", "anchorId": "CC3_A04_Orchard9000", "componentType": "MechanismInteractable", "prompt": "按 [G] 摘取九千年紫纹缃核仙桃", "abilityGate": "" },
+    { "id": "MECH_CC_Z3_WINE_JAR", "zoneId": "CC_Z3_PeachGardenYaochi", "anchorId": "CC3_A06_BanquetHall", "componentType": "MechanismInteractable", "prompt": "按 [G] 畅饮瑶池琼浆并掀翻盛会（进入反天期）", "abilityGate": "seventyTwoTransform" },
+    { "id": "CHEST_CC_Z3_WINE_VAULT", "zoneId": "CC_Z3_PeachGardenYaochi", "anchorId": "CC3_A07_WineCellarVault", "componentType": "MechanismInteractable", "prompt": "按 [G] 开启瑶池千年琼浆玉匣", "abilityGate": "seventyTwoTransform" },
+    { "id": "WP_CC_Z4_TONGMING", "zoneId": "CC_Z4_LingxiaoPalace", "anchorId": "CC4_A02_TongmingForecourt", "componentType": "ShrineWaypointInteractable", "prompt": "按 [G] 激活通明殿前传送云台", "abilityGate": "" },
+    { "id": "WP_CC_Z5_TUSHITA", "zoneId": "CC_Z5_TushitaPalace", "anchorId": "CC5_A02_TushitaOuterCourt", "componentType": "ShrineWaypointInteractable", "prompt": "按 [G] 激活兜率宫传送云台", "abilityGate": "" },
+    { "id": "MECH_CC_Z5_GOLDEN_GOURDS", "zoneId": "CC_Z5_TushitaPalace", "anchorId": "CC5_A03_AlchemyPillHall", "componentType": "MechanismInteractable", "prompt": "按 [G] 启封紫金葫芦盗食九转金丹", "abilityGate": "" },
+    { "id": "MECH_CC_Z5_BAGUA_FURNACE", "zoneId": "CC_Z5_TushitaPalace", "anchorId": "CC5_A04_BaguaFurnaceChamber", "componentType": "MechanismInteractable", "prompt": "按 [G] 步入八卦丹炉巽宫风位（炼就火眼金睛）", "abilityGate": "" },
+    { "id": "PROP_CC_Z5_FURNACE_LID", "zoneId": "CC_Z5_TushitaPalace", "anchorId": "CC5_A04_BaguaFurnaceChamber", "componentType": "HittableWorldProp", "prompt": "重击蹬倒八卦丹炉炉盖", "abilityGate": "" },
+    { "id": "CHEST_CC_Z5_HIDDEN_GOURD", "zoneId": "CC_Z5_TushitaPalace", "anchorId": "CC5_A06_GoldenGourdTerrace", "componentType": "MechanismInteractable", "prompt": "按 [G] 以火眼金睛识破并开启兜率宫隐藏丹匣", "abilityGate": "fieryEyes" }
+  ]
+}

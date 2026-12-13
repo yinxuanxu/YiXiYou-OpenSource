@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-09-yingshen-chronicles-s-tier-v2-underworld-boss",
+  "compatibleSystems": [
+    "BestiaryCatalog",
+    "LoreLibrary",
+    "BestiaryAchievementUI"
+  ],
+  "literaryStyleNote": "《忆西游》全游《影神图》诗赞志：纯正《山海经》与唐宋传奇文脉，100% 原创人物志、九门轶事与四言/七言诗赞；彻底杜绝攻略数值白话与任何既有作品雷同句式。",
+  "counts": {
+    "monstersAndBosses": 14,
+    "npcs": 10,
+    "nineDoors": 9,
+    "totalEntries": 33
+  },
+  "monstersAndBosses": [
+    {
+      "entryId": "MON_STONE_CONSTRUCT",
+      "name": "山岳石偶",
+      "title": "封阶青石 · 听敕镇门傀",
+      "loreCategory": "BESTIARY_MOB",
+      "zoneId": "NH_Z1_PineGate",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_STONE_CONSTRUCT",
+      "poem": "凿山为骨苔作衣，千载阶前听鼓迟。\n莫道顽石无泪落，雨深犹见旧碑辞。",
+      "chronicle": "昆仑九门初落古禁之时，天庭司匠削青岩百丈，以符篆封灵其中，令其昼夜矗立于松风石阶之侧。石偶无目而能察微步，无心而唯奉敕令；百年风霜蚀去其面目眉宇，唯肩头青苔随春秋枯荣，日久竟与古松残碑浑然一体。",
+      "anecdote": "守门旧吏玄衡私记：三百年前大雪夜，有十二凡灵携求雨玉简登阶，一尊残臂石偶竟在风雪中慢了半拍落拳，放行三人过门。次日天吏巡阶，将那尊石偶震碎于松涧，至今涧底仍有青石遇雨呜咽。"
+    },
+    {
+      "entryId": "MON_QINYUAN",
+      "name": "昆仑钦原",
+      "title": "青羽毒蜂 · 建木食露虫",
+      "loreCategory": "BESTIARY_MOB",
+      "zoneId": "NH_Z3_JianmuForest",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_QINYUAN",
+      "poem": "状如玄蜂大比鸳，毒尾掠雾落青原。\n莫攀古木窥云隙，一螫霜风断旧魂。",
+      "chronicle": "《山海经》云：「有鸟焉，其状如蜂，大如鸳鸯，名曰钦原，蠚鸟兽则死，蠚木则枯。」此异物栖于昆仑建木高冠之间，翅振如铁磬，尾针渗寒碧毒露。寻常山禽沾其微尘便羽折堕崖，唯有古松焦脂与青囊所采石林苦草可解其痹。",
+      "anecdote": "建木老翁枯荣叹曰：上古建木尚通人神时，钦原不过栖息枯枝的孤禽；自九门闭锁、云雾郁结不散，群蜂食尽腐瘴，竟化作替天律缠锁古木的毒藤之牙。"
+    },
+    {
+      "entryId": "MON_TULOU",
+      "name": "昆仑土蝼",
+      "title": "四角岩羊 · 绝壁奔雷兽",
+      "loreCategory": "BESTIARY_MOB",
+      "zoneId": "NH_Z2_KarstBridge",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_TULOU",
+      "poem": "四角峥嵘踏雾来，铁蹄敲火裂苍崖。\n世人皆畏山禽恶，谁问荒蹊草自哀。",
+      "chronicle": "昆仑雨雾石林间多生异兽土蝼，形类巨羊而头生四弯玄角，脊背覆青岩鳞甲，奔行于千仞窄桥之上如履平地。性暴烈而目直，闻凡尘烟火之气便低角疾冲，蹄铁过处碎石迸火，山谷回响若奔雷。",
+      "anecdote": "药童青囊腰间常悬一枚半寸断角。老辈人言，土蝼虽悍，幼时却喜啃石缝嫩蓟；只因山门久绝烟火、草木尽枯，这群荒山遗兽才学会了以血肉充饥。"
+    },
+    {
+      "entryId": "MON_FLAME_CONSTRUCT",
+      "name": "炎火焚偶",
+      "title": "玄武熔铁 · 烽台司火傀",
+      "loreCategory": "BESTIARY_MOB",
+      "zoneId": "NH_Z4_FlameBeacon",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_FLAME_CONSTRUCT",
+      "poem": "玄石为躯炭作心，烽烟长照旧炉阴。\n可怜百炼千锤骨，只替云端守冷金。",
+      "chronicle": "炎火之山终年不熄，昔年兜率司匠就火山玄武岩铸成焚偶，腹腔贯以赤铜炉芯，行走间熔渣簌簌坠地，焦烟蔽目。凡有未录仙籍者踏近烽台，炉芯便应符骤燃，挥铁臂如巨锤砸落。",
+      "anecdote": "老匠赤冶酒酣时曾指一具废炉冷笑：这批焚偶胸口原刻着「护山」二字，三百年前天吏重錾符箓，硬生生改作了「绝人」。铁不会说话，可烧裂的炉膛里，夜夜都听得见焦铁哀鸣。"
+    },
+    {
+      "entryId": "MON_FROST_CONSTRUCT",
+      "name": "寒雪霜偶",
+      "title": "玄冰古甲 · 绝岭封雪傀",
+      "loreCategory": "BESTIARY_MOB",
+      "zoneId": "NH_Z5_FrostPeak",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_FROST_CONSTRUCT",
+      "poem": "白雪封眉甲凝霜，千年孤立断碑旁。\n人间犹盼春风度，此处寒宵未见阳。",
+      "chronicle": "第五重寒峰积雪百丈，风如削骨。霜偶以万年阴冰裹青铜残甲而成，呼吸间吐出刺骨白岚，足踏处石阶立凝坚冰。它不知寒暖，亦不辨善恶，唯将一切尚存体温的来客冻作阶前孤碑。",
+      "anecdote": "雪亭残魂霜客在未寄玉简边缘记下寥寥八字：「冰傀无情，犹胜金殿。」盖因风雪虽冷，至少不曾假托慈悲，哄人跪下受死。"
+    },
+    {
+      "entryId": "MON_THUNDER_CONSTRUCT",
+      "name": "劫雷玄偶",
+      "title": "铜枢引电 · 悬圃镇雷傀",
+      "loreCategory": "BESTIARY_MOB",
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_THUNDER_CONSTRUCT",
+      "poem": "身负青铜引九霄，紫电翻澜照寂寥。\n莫笑泥胎充敕令，天威半借此身骄。",
+      "chronicle": "雷部于悬圃泽畔立双柱天罡阵，并以铜锡合铸劫雷玄偶巡游水沼。其背负残缺八卦铜盘，能纳穹顶散雷于双臂，挥击之时电蛇贴水疾走，照得整片墨泽亮如白昼。",
+      "anecdote": "辞官雷吏震虚观此傀一甲子，终悟其理：玄偶引雷虽猛，却须借大地水泽回流；天地间从无只劈不落的雷，正如从无只压不反的势。"
+    },
+    {
+      "entryId": "MON_CELESTIAL_GUARD",
+      "name": "天阶巡卫",
+      "title": "鎏金执戟 · 上三重戍卒",
+      "loreCategory": "BESTIARY_MOB",
+      "zoneId": "NH_Z7_JadeCourt",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_CELESTIAL_GUARD",
+      "poem": "金戈列影冷云台，风卷残旌雪满腮。\n久戍琼楼忘旧姓，唯余铁甲映尘埃。",
+      "chronicle": "自第七门玉槛丹庭以上，石偶退场，改由天庭正籍巡卫持戟值守。其甲胄按唐宋明光古制锻造，经高天寒风洗炼已失浮华金光，唯余冷硬青铜本色。队列森严，进退无声，宛如三十三天冷铁铸就的列桩。",
+      "anecdote": "玉槛旧仆云袖偶见年轻巡卫在无人处摩挲腰间褪色红绳——那是下界亲人临别所系。仙籍换来了长生，也换走了再不敢提起的故乡姓名。"
+    },
+    {
+      "entryId": "MON_CELESTIAL_ELITE",
+      "name": "天庭骁将",
+      "title": "玄铁重铠 · 阊阖禁军校",
+      "loreCategory": "BESTIARY_MOB",
+      "zoneId": "NH_Z8_VermilionGallery",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_CELESTIAL_ELITE",
+      "poem": "重铠横枪镇朱廊，千军无语立寒霜。\n功名尽入凌霄簿，谁记当年血未凉。",
+      "chronicle": "镇守朱廊纪事与阊阖外阙的精锐校尉，身披三层玄铁札甲，丈二长戟挥舞间风雷随行。皆由历代立功天将中拔擢而出，深谙合击阵势，常以沉默与铁壁令闯阶者望而生畏。",
+      "anecdote": "纪史老吏墨尘曾替三位战死沙场的骁将修传，可卷宗呈至凌霄不过三日，便被朱笔删成「值守尽职」四字。从那以后，朱廊里的长戟便比冰雪更沉。"
+    },
+    {
+      "entryId": "MON_TULOU_ALPHA",
+      "name": "苍角土蝼首",
+      "title": "断崖恶首 · 四髓煞骨主",
+      "loreCategory": "BESTIARY_MINIBOSS",
+      "zoneId": "NH_Z2_KarstBridge",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_TULOU_ALPHA",
+      "poem": "独角曾折绝壁霜，玄岩披甲啸苍茫。\n三百载前医者血，犹凝石桥冷月光。",
+      "chronicle": "蛰伏于石林暗窟深处的上古土蝼之王，体逾巨象，四只玄角之中左主锋犹留一道三百年前崩裂的旧缺。昔年它截断索桥，逼得求雨随行医者孤身诱其撞壁折角而共坠云渊；此后三百载，它愈发暴戾，颈下怀「土角煞骨」，踏过之处崖石尽碎。",
+      "anecdote": "坊间唯传此兽嗜血无度，却鲜有人知：每逢清明雨夜，苍角土蝼首常独卧断桥边一株野蓟旁不动。或许困死在这座封山绝谷里的，不止是折翼的凡人。"
+    },
+    {
+      "entryId": "MON_QINYUAN_MATRIARCH",
+      "name": "玄尾钦原王",
+      "title": "蚀木毒母 · 建木高冠主",
+      "loreCategory": "BESTIARY_MINIBOSS",
+      "zoneId": "NH_Z3_JianmuForest",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_QINYUAN_MATRIARCH",
+      "poem": "玄尾垂雾锁通天，翼动阴风百鸟迁。\n昔日众帝攀枝处，今朝毒巢蔽云烟。",
+      "chronicle": "盘踞建木最高树冠的钦原母王，翼展逾两丈，羽色深青泛紫铜幽光，尾针蕴聚上古「青木毒髓」。三百年前建木灵暗助凡人登阶后，母王奉天瘴而生，以腐毒缠绕巨树心脉，令昔日众帝上下之通天古木日渐枯朽。",
+      "anecdote": "枯荣老翁言，母王巢底竟衔着半截凡人草鞋与碎玉简。毒物亦怕孤寒，它死守高冠不肯离去，不过是把那片离天最近的枯枝，当作了最后一座不会倾塌的巢。"
+    },
+    {
+      "entryId": "MON_BIFANG_WARDEN",
+      "name": "炎山火灵·毕方影",
+      "title": "独足讹火 · 烽塔焚霄禽",
+      "loreCategory": "BESTIARY_MINIBOSS",
+      "zoneId": "NH_Z4_FlameBeacon",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_BIFANG_WARDEN",
+      "poem": "青羽赤文独足鸣，一翅掀开百丈烽。\n莫怪讹火焚山骨，原是寒心铸赤铜。",
+      "chronicle": "《山海经》载：「有鸟焉，其状如鹤，一足，赤文青质而白喙，名曰毕方，见则其邑有讹火。」此影非真身亲降，乃炎火之山千年地脉怨焰与老匠赤冶昔年砸裂的丹炉余火交感所化。振翅间熔岩飞溅，喙中衔「讹火真砂」，令整座烽火古塔化作炼狱。",
+      "anecdote": "赤冶曾独对残塔饮酒叹息：当年我一锤砸碎锁魂丹胚，那一炉不甘熄灭的烈火跑进了山腹，化作独足火鹤日夜悲鸣。它烧的哪是过路人，分明是这三百年闷在山里的怨气。"
+    },
+    {
+      "entryId": "MON_KUI_THUNDER",
+      "name": "夔影·雷泽巨兽",
+      "title": "独足无角 · 紫泽震天灵",
+      "loreCategory": "BESTIARY_MINIBOSS",
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_KUI_THUNDER",
+      "poem": "苍身无角独蹄行，出入云涛日月惊。\n一吼雷泽千峰动，不向凌霄借鼓声。",
+      "chronicle": "《山海经·大荒东经》有载：「状如牛，苍身而无角，一足，出入水则必风雨，其光如日月，其声如雷，其名曰夔。」镇伏于悬圃偏坛的乃上古夔灵遗影，体如玄铁巨山，独蹄震水则紫电冲霄，胸臆深藏「天雷古芯」，狂傲不驯，连天庭雷部亦只敢借阵困之、不敢近身。",
+      "anecdote": "昔年黄帝剥夔皮为鼓以威天下；震虚却在残碑旁写下一句反语：「鼓可借声，却借不走雷泽里的野风。」若无真正敢与天地争锋的筋骨，连听它一声怒吼的资格也没有。"
+    },
+    {
+      "entryId": "MON_JULINGSHEN_BOSS",
+      "name": "巨灵神",
+      "title": "镇门先锋 · 断斧守阙将",
+      "loreCategory": "BESTIARY_FINAL_BOSS",
+      "zoneId": "NH_Z9_ChangheGate",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_JULINGSHEN_BOSS",
+      "poem": "宣花铁斧镇云关，风雨千年甲未干。\n莫问门中谁设席，孤身立尽九重寒。",
+      "chronicle": "天庭镇门先锋，身高三倍于常人，披暗金斑驳重铠，掌玄铁宣花双刃大斧，独镇昆仑第九重《阊阖双阙》。世人多轻其为阶前武夫，千年风雨里，他一斧接一斧拦下无数叩关傲骨，也亲眼看着无名凡灵倒在距白玉南天门仅余一步的雨地里。",
+      "anecdote": "他在第九卷《九门断史》亲书破绽压入石隙，非为叛天，唯因三百年前那位断骨求雨者临终一问「门里可有你的席位」，令他彻夜难眠。直至暴雨夜玄铁巨斧断作两截，这位镇门千年的铁汉单膝跪地，反倒露出一生最痛快的笑意——「门里比外头更冷。大圣，莫让他们把你写进名册里。」"
+    },
+    {
+      "entryId": "MON_UNDERWORLD_BOSS",
+      "name": "鬼门锁魂判官",
+      "title": "幽冥镇关使 · 铁链勾魂吏",
+      "loreCategory": "BESTIARY_ACT1_BOSS",
+      "zoneId": "Underworld_URP_Candidate",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_UNDERWORLD_BOSS",
+      "poem": "乌纱染墨立寒津，铁锁千钧断旧尘。\n莫道朱毫唯记死，幽关尽处亦看人。",
+      "chronicle": "幽冥司驻守鬼门关的镇关判官，身逾一丈，披玄墨官袍而内衬青铜札甲，左手缠玄铁锁魂重链，右手执朱砂狼毫长戈。自上界降旨「未入仙籍而擅修长生者一例勾销」，鬼门关外便再无一缕孤魂能凭傲骨还阳。寻常恶鬼见其青铜魂灯便膝软伏地，唯独遇着不认名册的石猴，千年铁链方第一次崩出火星。",
+      "anecdote": "十殿案牍早将这位镇关使的原名抹作空白。旧鬼卒私下传言，他三百年前也曾是人间铁面直官，只因不肯替权贵篡改冤簿而被贬幽冥，日日替别人守着这本他自己也不信的生死簿。铁链崩碎倒地那刻，他望着猴影踏碎冷雾走上昆仑石阶，沙哑道出一句：「簿子烧了，可上头的账，才刚起笔。」"
+    }
+  ],
+  "npcs": [
+    {
+      "entryId": "npc_t1_warden",
+      "name": "玄衡",
+      "title": "松阴旧吏 · 留缝守阶人",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z1_PineGate",
+      "unlockCondition": "MEET_NPC:npc_t1_warden",
+      "poem": "青墨残简隐松烟，半寸门开三百年。\n甘贬昆仑看落雪，不随玉笏拜云巅。",
+      "chronicle": "原为三十三天星官司录小吏，三百年前私替十二求雨凡灵在第一重石门留了半寸门缝，事发被削去仙阶，贬守松门古阶。如今披一袭洗得发白的青灰道袍，整日独坐石狮旁扫叶烹茶，言语淡泊如水，双目却仍藏星官旧明。",
+      "anecdote": "他从不劝登阶者回头，只在递茶时轻叩三下石案——那是当年十二凡灵过门时的暗号。门可以锁三百年，可只要还有人肯抬脚，那半寸缝便从未真正合上。"
+    },
+    {
+      "entryId": "npc_t2_herb_boy",
+      "name": "青囊",
+      "title": "断索遗孤 · 石林采药童",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z2_KarstBridge",
+      "unlockCondition": "MEET_NPC:npc_t2_herb_boy",
+      "poem": "半篓苦草挂寒崖，雾里寻踪问旧鞋。\n未识亲颜唯识药，逢春石缝亦花开。",
+      "chronicle": "三百年前石林断后医者坠崖前留下的襁褓遗孤，由第七门云袖暗中抚养成人，长大后仍执意回到父亲坠落的雨雾崖桥旁采药制药。身背旧竹药篓，识遍九重毒瘴与草木药性，虽年纪尚轻，说话却带着与山石相伴已久的沉稳。",
+      "anecdote": "他至今不知自己与那位舍命折断土蝼一角的无名医者乃父子，只觉每次踏上断桥石阶，耳畔山风总像有人低声叮嘱「踩稳青苔，莫看深渊」。"
+    },
+    {
+      "entryId": "npc_z3_jianmu_elder",
+      "name": "枯荣老翁",
+      "title": "建木残灵 · 问帝古树魂",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z3_JianmuForest",
+      "unlockCondition": "MEET_NPC:npc_z3_jianmu_elder",
+      "poem": "昔日通天托帝车，今朝毒蔓锁枯槎。\n树心留得虚空缝，待有金瞳照旧霞。",
+      "chronicle": "上古通天建木一丝不灭树灵所化，须发皆似青灰垂藤，半身已与巨树焦皮相融。自三百年前撑开根道护送凡灵过林，便遭钦原毒藤日夜勒根，生机将绝，唯凭一口不服气撑到现在。",
+      "anecdote": "老翁心口那道肉眼不可见的虚空石缝里，藏着十二求雨者托付的最后半卷原始青词。他等了三百年，只等一双能烧穿天庭假象的火眼金睛回来启封。"
+    },
+    {
+      "entryId": "npc_t4_smith",
+      "name": "赤冶",
+      "title": "折炉名匠 · 炎山打铁翁",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z4_FlameBeacon",
+      "unlockCondition": "MEET_NPC:npc_t4_smith",
+      "poem": "一锤砸裂锁魂胚，甘入炎山守烬灰。\n世上顽铁谁堪炼，唯待八卦真火开。",
+      "chronicle": "昔年兜率天外司炉首席铁匠，因拒为天庭私锻镇压凡人的锁魂铁枷，当殿砸裂丹胚，自请贬谪炎火烽台。虬髯焦黑，赤膊挥锤，脾气如火山爆烈，却独敬一身硬骨的真豪杰。",
+      "anecdote": "他贴身藏着半片当年从巨灵神旧斧崩落的宣花古铁。若遇能集齐四髓煞灵的后来者，他愿亲手重开暗炉，合铸《宣花聚灵葫芦》——只为给那扇冷冰冰的南天门，添一件硌手的物件。"
+    },
+    {
+      "entryId": "npc_t5_frost_wanderer",
+      "name": "霜客",
+      "title": "雪亭残魂 · 求雨领路人",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z5_FrostPeak",
+      "unlockCondition": "MEET_NPC:npc_t5_frost_wanderer",
+      "poem": "三百年前雪满衣，孤灯欲尽墨成冰。\n未竟四重天上路，托君带向春雨城。",
+      "chronicle": "三百年前率领十二凡灵攀登昆仑求雨的领队书生，历经石林断桥、建木毒瘴与炎山焦土，终究力竭坐化于第五重寒峰避风亭中。其一缕执念借炭炉余温未散，每逢风雪大作便执僵笔在冻玉简上反复书写未竟之名。",
+      "anecdote": "他从未奢求成仙长生，临终前托付给后来者的唯一心愿，不过是「帮我上去看看——天上到底冷不冷，若有机会，把这未尽之名带去有春雨的地方」。"
+    },
+    {
+      "entryId": "npc_t6_thunder_sage",
+      "name": "震虚",
+      "title": "辞官雷吏 · 八卦导雷翁",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "unlockCondition": "MEET_NPC:npc_t6_thunder_sage",
+      "poem": "挂印雷曹一甲子，孤身泽畔画乾坤。\n休言九霄天威重，落入尘泥皆可分。",
+      "chronicle": "原天庭雷部执电小吏，因不忍目睹双柱天罡雷阵劈杀赤手空拳的求雨凡人，当场掷印辞官，结庐悬圃泽畔。耗费六十年推演「北坎、东震、南离、西兑」四正导雷法，专为后来者拆解天威。",
+      "anecdote": "震虚每逢暴雨便立于高岩迎风而笑。雷部同僚骂他疯魔，他只回一句：「你们管这叫天罚，我倒想看看，当这雷被凡人借进掌心时，上头还笑不笑得出来。」"
+    },
+    {
+      "entryId": "npc_z7_jade_keeper",
+      "name": "云袖",
+      "title": "素衣旧娥 · 玉槛炼丹人",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z7_JadeCourt",
+      "unlockCondition": "MEET_NPC:npc_z7_jade_keeper",
+      "poem": "瑶池锦匣锁仙丸，不救人间疾苦寒。\n宁褪云裳守残井，一炉微火济孤鸾。",
+      "chronicle": "昔年瑶池侍药仙娥，三百年前擅开白玉丹炉救治闯过雷泽的垂死凡灵，并暗中托孤抚养青囊，因此被削去瑶池仙籍，永镇第七门玉槛丹庭。素衣粗簪，眉宇清冷温婉，手下却仍留着一手足以起死回生的丹火造诣。",
+      "anecdote": "她曾亲见瑶池核对蟠桃请柬名册的冷酷模样，深知三十三天最伤人的从不是刀斧，而是把活人剔出名册时那副云淡风轻的体面。"
+    },
+    {
+      "entryId": "npc_t8_chronicler",
+      "name": "墨尘",
+      "title": "删史老吏 · 朱廊藏卷人",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z8_VermilionGallery",
+      "unlockCondition": "MEET_NPC:npc_t8_chronicler",
+      "poem": "朱笔千秋涂旧骨，孤亭研墨候风雷。\n敢将真史拆九卷，留待狂人拼一回。",
+      "chronicle": "执掌九门记碑三千载的史官老吏，生性看似怯懦谨慎，实则藏着文人最硬的一寸脊梁。当年奉旨篡改《九门正志》、抹去十二求雨者姓名时，他暗将真史拆作九卷，悄然藏入昆仑九重松石冰雪之间。",
+      "anecdote": "墨尘案角常摆一枚不合时宜的青铜旧马铃。他早已听闻太白金星替大圣拟的招安文书，只借那一声清冷铃响提醒后来者：莫把锦绣笼子，错认作青天。"
+    },
+    {
+      "entryId": "npc_t9_julingshen",
+      "name": "巨灵神（断斧遗言）",
+      "title": "折斧先锋 · 敬雄守门将",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z9_ChangheGate",
+      "unlockCondition": "DEFEAT_OR_DISCOVER:MON_JULINGSHEN_BOSS",
+      "poem": "百战未曾低铁首，今朝折斧笑沧溟。\n南天玉阙高千丈，冷过昆仑九重冰。",
+      "chronicle": "暴雨双阙一战落幕后，昔日不可一世的镇门先锋拄着半截断斧单膝跪于积水之中。铠甲裂痕斑驳，神色却前所未有地释然——这是三百年来第一个凭真本事正面砸断他宣花大斧、且未曾向天规低头的豪杰。",
+      "anecdote": "巨灵神并未祈求饶命，反以镇门千年的血泪留下临别赠言。半截断斧拄地，这位守关千载的铁汉终究替三百年来折戟门前的孤魂，向大圣拱手送行。"
+    },
+    {
+      "entryId": "npc_t9_taibai_envoy",
+      "name": "引路星官",
+      "title": "太白遣使 · 捧诏候门官",
+      "loreCategory": "CHARACTER_NPC",
+      "zoneId": "NH_Z9_ChangheGate",
+      "unlockCondition": "MEET_NPC:npc_t9_taibai_envoy",
+      "poem": "鹤氅临风捧玉笺，言辞温润意难全。\n莫道招安皆恶意，棋盘之上少晴天。",
+      "chronicle": "太白金星麾下遣赴第九门的接引星官，衣袂飘举，措辞恭谨得体。双阙战罢即现身云阶，奉上招安金诏，邀大圣暂息雷霆之怒、登南天门领受天庭官爵。",
+      "anecdote": "老辣的旅人能从他微不可察的叹息里听出一丝真切忧虑——太白一脉深知凌霄雷霆之狠辣，这纸看似轻慢的招安诏书，或许本是老星君在森严天律下，替桀骜者留出的一线回旋。"
+    }
+  ],
+  "nineDoors": [
+    {
+      "entryId": "NH_Z1_PineGate",
+      "name": "第一门 · 松风启阶",
+      "title": "昆仑初阙 · 忘名古碑",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z1_PineGate",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z1_PineGate",
+      "poem": "云锁苍松第一关，青苔掩尽旧碑寒。\n人间若问登天路，半寸残缝犹未删。",
+      "chronicle": "昆仑九重古天梯的起点，石狮雄踞，古松虬结于寒雾之间。自三十三天降下「绝地天通」金谕，九道古禁自此落锁，将靠双脚登天的野路彻底隔绝于仙籍正途之外。",
+      "anecdote": "石阶缝隙里至今留着三百年前十二双草鞋踏雪而过的浅痕。凡尘若有人不肯低头，总得先推开这第一重覆满青苔的石门。"
+    },
+    {
+      "entryId": "NH_Z2_KarstBridge",
+      "name": "第二门 · 断索石林",
+      "title": "雨雾绝壁 · 问药孤桥",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z2_KarstBridge",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z2_KarstBridge",
+      "poem": "千仞危桥悬雨雾，铁索锈绝野花孤。\n当年折角坠云客，留得青囊济世途。",
+      "chronicle": "穿出松门便是千仞险峰石林，孤峰如剑刺入阴云，唯有一线青苔古桥凌空架于深渊之上。终年湿雾弥漫，土蝼横行，断索悬于峭壁之间随风轻晃。",
+      "anecdote": "三百年前的求雨队在此折损第一人——随行医者引苍角土蝼首撞壁折角，以命换通半座断桥。桥栏石柱上至今可见一排深浅不一的指痕。"
+    },
+    {
+      "entryId": "NH_Z3_JianmuForest",
+      "name": "第三门 · 建木森罗",
+      "title": "都广古木 · 众帝旧阶",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z3_JianmuForest",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z3_JianmuForest",
+      "poem": "建木参天接九霄，藤缠朽骨听风潮。\n可叹昔日登仙树，翻作今朝断路桥。",
+      "chronicle": "遮天蔽日的上古神木遗脉，树干粗逾百丈，曾是远古众帝往来天地的天然阶梯。如今枝干枯黑缠满毒藤，钦原群蜂盘旋高冠，唯有树心深处仍隐约跳动着一丝温热古脉。",
+      "anecdote": "有人说斩断建木的是天劫，可树灵枯荣最清楚：真正令古木枯朽的，从来是那些登高坐稳金殿、反手断梯的尊神。"
+    },
+    {
+      "entryId": "NH_Z4_FlameBeacon",
+      "name": "第四门 · 炎火烽台",
+      "title": "熔岩玄武 · 折炉古冶",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z4_FlameBeacon",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z4_FlameBeacon",
+      "poem": "玄武千峰赤焰流，残炉铁屑映孤舟。\n莫言凡骨禁不得，真金偏自烈火求。",
+      "chronicle": "自森罗古林骤转酷烈火山地界，青铜巨型烽火台矗立于裂岩焦土之上，地缝熔岩昼夜翻涌，焦炭与火星随热风盘旋升空。此地乃兜率外冶旧址，亦是淬炼筋骨的天然火狱。",
+      "anecdote": "当年老匠赤冶一锤砸碎锁魂铁枷后，火山的火势便再未平息。每一块被烧得通红的玄武岩，都在替这位不肯折腰的老匠记着那一锤旧誓。"
+    },
+    {
+      "entryId": "NH_Z5_FrostPeak",
+      "name": "第五门 · 寒峰雪亭",
+      "title": "风雪孤岭 · 未寄绝笔",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z5_FrostPeak",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z5_FrostPeak",
+      "poem": "雪埋九阶人迹绝，孤亭残炭照苍山。\n玉简冻墨难成字，犹向南天问冷暖。",
+      "chronicle": "翻过炎山骤入极寒冰岭，暴雪横飞，百步不见人影。悬崖之巅立有一座唐宋飞檐避风石亭，亭内青铜炭炉微火将熄，孤灯残焰映雪，令过往登阶者皆驻足久立。",
+      "anecdote": "三百年前的十二求雨者，过半倒在这片无边暴雪里。后来者若在亭前驻足片刻，仿佛仍能听见炉火噼啪轻响，与一声遥远而温柔的嘱托。"
+    },
+    {
+      "entryId": "NH_Z6_ThunderMarsh",
+      "name": "第六门 · 雷泽八卦",
+      "title": "悬圃紫电 · 四正破阵",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z6_ThunderMarsh",
+      "poem": "墨泽浮云裂紫芒，铜坛八卦镇苍茫。\n谁言天雷唯俯首，引电归尘亦可狂。",
+      "chronicle": "悬圃之巅积水成泽，黑镜般的水面之上矗立着残破的巨型青铜八卦古坛。雷部所设双柱天罡雷阵常年降下紫白劫雷，专击一切不循仙籍、试图御风越阶的生灵。",
+      "anecdote": "老吏震虚用六十年光阴在湿冷石壁上刻下导雷四正方位——九霄雷霆再烈，终究也逃不过天地阴阳的流转。"
+    },
+    {
+      "entryId": "NH_Z7_JadeCourt",
+      "name": "第七门 · 玉槛丹庭",
+      "title": "九井琼栏 · 素衣丹炉",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z7_JadeCourt",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z7_JadeCourt",
+      "poem": "白玉九井锁寒烟，金阁无尘月自圆。\n莫羡丹庭长生药，人间烟火最难全。",
+      "chronicle": "踏入上三重第一关，荒山野岭骤化白玉雕栏与九口通幽古井。琼楼虽美，却冷清得听不见半分鸟鸣，空气中终年飘散着淡苦的炉烟与沉水香。",
+      "anecdote": "云袖在此私开白玉丹炉，救活了仅存的两名求雨凡人；这一炉违禁丹火，倒比瑶池万年长明灯更暖三分。"
+    },
+    {
+      "entryId": "NH_Z8_VermilionGallery",
+      "name": "第八门 · 朱廊纪事",
+      "title": "八角藏史 · 千载删碑",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z8_VermilionGallery",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z8_VermilionGallery",
+      "poem": "朱廊百丈列残碑，半纸真名半纸灰。\n风雨难消青史骨，亭前独候铁衣归。",
+      "chronicle": "蜿蜒千尺的暗朱宫廊盘旋云海之上，廊侧石碑林立，铭刻着天庭钦定的《九门正志》。细看之下，无数碑文皆有重凿涂抹的深痕，唯余廊心一座八角老亭昼夜墨香不绝。",
+      "anecdote": "铁门尚可锤破，最难洗雪的是被涂抹的旧史。墨尘守在亭中三千年，只盼世间仍留一页真字，叫那些无名之辈终有重见青天之日。"
+    },
+    {
+      "entryId": "NH_Z9_ChangheGate",
+      "name": "第九门 · 阊阖双阙",
+      "title": "暴雨终阶 · 遥望南天",
+      "loreCategory": "NINE_DOORS",
+      "zoneId": "NH_Z9_ChangheGate",
+      "unlockCondition": "DISCOVER_ZONE:NH_Z9_ChangheGate",
+      "poem": "双阙巍峨压墨云，宣花一斧断风云。\n此去南天无退路，唯凭孤棒问乾坤。",
+      "chronicle": "昆仑九重天尽头，两座高耸入云的黑金唐宋双阙耸立于倾盆暴雨与滚滚雷海之中。推开这道最后的天关，脚下便是万里云海翻涌，抬眼所见，赫然已是白玉龙柱巍峨蔽日的三十三天南天门。",
+      "anecdote": "三百年前最后一名无名求雨者曾在此折戟，临终一问令巨灵神彻夜难眠。三百年后，黑金大圣踏破双阙暴雨，横棒唤云——九重天已尽，前头便是南天门。"
+    }
+  ]
+}

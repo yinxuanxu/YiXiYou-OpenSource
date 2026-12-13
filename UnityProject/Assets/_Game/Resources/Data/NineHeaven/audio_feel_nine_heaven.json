@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "九重天全音频与打击感事件映射表，全部 resourcePath 均已与 Assets/_Game/Resources/ 下 77 个真实音频文件精确校验（去扩展名供 Resources.Load<AudioClip> 直接加载）。100% 兼容 UnityEngine.JsonUtility。",
+  "tierAmbience": [
+    { "zoneId": "NH_Z1_PineGate", "ambiencePath": "NineHeavenAudio/Amb_01_CloudIsland", "exploreBgmPath": "NineHeavenAudio/Exp_Act1_Ascend_01", "footstepPrefix": "NineHeavenAudio/SFX_Step_Stone_", "footstepCount": 3, "volume": 0.65 },
+    { "zoneId": "NH_Z2_KarstBridge", "ambiencePath": "NineHeavenAudio/Amb_02_StoneStairs", "exploreBgmPath": "NineHeavenAudio/Exp_Act1_Ascend_02", "footstepPrefix": "NineHeavenAudio/SFX_Step_Stone_", "footstepCount": 3, "volume": 0.68 },
+    { "zoneId": "NH_Z3_JianmuForest", "ambiencePath": "NineHeavenAudio/Amb_07_GiantForest", "exploreBgmPath": "NineHeavenAudio/Exp_Act1_Ascend_02", "footstepPrefix": "NineHeavenAudio/SFX_Step_Forest_", "footstepCount": 3, "volume": 0.70 },
+    { "zoneId": "NH_Z4_FlameBeacon", "ambiencePath": "NineHeavenAudio/Amb_04_Volcano", "exploreBgmPath": "NineHeavenAudio/Exp_Act2_Trials_01", "footstepPrefix": "NineHeavenAudio/SFX_Step_Volcano_", "footstepCount": 3, "volume": 0.72 },
+    { "zoneId": "NH_Z5_FrostPeak", "ambiencePath": "NineHeavenAudio/Amb_05_SnowPeak", "exploreBgmPath": "NineHeavenAudio/Exp_Act2_Trials_01", "footstepPrefix": "NineHeavenAudio/SFX_Step_Snow_", "footstepCount": 3, "volume": 0.68 },
+    { "zoneId": "NH_Z6_ThunderMarsh", "ambiencePath": "NineHeavenAudio/Amb_06_Thunderstorm", "exploreBgmPath": "NineHeavenAudio/Exp_Act2_Trials_02", "footstepPrefix": "NineHeavenAudio/SFX_Step_Stone_", "footstepCount": 3, "volume": 0.75 },
+    { "zoneId": "NH_Z7_JadeCourt", "ambiencePath": "NineHeavenAudio/Amb_03_CloudPalace", "exploreBgmPath": "NineHeavenAudio/Exp_Act3_Summit_01", "footstepPrefix": "NineHeavenAudio/SFX_Step_Stone_", "footstepCount": 3, "volume": 0.62 },
+    { "zoneId": "NH_Z8_VermilionGallery", "ambiencePath": "NineHeavenAudio/Amb_08_HeavenPavilion", "exploreBgmPath": "NineHeavenAudio/Exp_Act3_Summit_01", "footstepPrefix": "NineHeavenAudio/SFX_Step_Stone_", "footstepCount": 3, "volume": 0.64 },
+    { "zoneId": "NH_Z9_ChangheGate", "ambiencePath": "NineHeavenAudio/Amb_09_GoldenSummit", "exploreBgmPath": "NineHeavenAudio/Exp_Act3_Summit_02", "footstepPrefix": "NineHeavenAudio/SFX_Step_Stone_", "footstepCount": 3, "volume": 0.72 }
+  ],
+  "combatBgm": {
+    "skirmishLoop": "NineHeavenAudio/BGM_Skirmish_Loop",
+    "bossPhase1": "NineHeavenAudio/BGM_Boss_Phase1",
+    "bossPhase2": "NineHeavenAudio/BGM_Boss_Phase2",
+    "bossVictory": "NineHeavenAudio/SFX_Boss_Victory",
+    "underworldCavern": "NineHeavenAudio/Amb_Underworld_Cavern"
+  },
+  "combatFeelEvents": [
+    { "eventKey": "StaffLightHit", "clips": ["StaffAudio/Light0", "StaffAudio/Light1", "StaffAudio/Light2"], "volume": 0.85, "pitchJitter": 0.08, "hitstopSec": 0.035, "cameraShake": 0.12 },
+    { "eventKey": "StaffHeavyHit", "clips": ["StaffAudio/Heavy0", "StaffAudio/Heavy1", "StaffAudio/Heavy2"], "volume": 0.95, "pitchJitter": 0.06, "hitstopSec": 0.065, "cameraShake": 0.28 },
+    { "eventKey": "StaffSwing", "clips": ["StaffAudio/Swing0", "StaffAudio/Swing1", "StaffAudio/Swing2", "StaffAudio/Swing3", "StaffAudio/Swing4"], "volume": 0.70, "pitchJitter": 0.10, "hitstopSec": 0.0, "cameraShake": 0.0 },
+    { "eventKey": "StaffSmashImpact", "clips": ["CombatAudio/StaffSmashImpact", "CombatAudio/StaffComboSmashImpact"], "volume": 1.0, "pitchJitter": 0.04, "hitstopSec": 0.085, "cameraShake": 0.45 },
+    { "eventKey": "GuardStoneBreak", "clips": ["StaffAudio/Stone", "CombatAudio/StaffSmashImpact"], "volume": 0.95, "pitchJitter": 0.05, "hitstopSec": 0.09, "cameraShake": 0.42 },
+    { "eventKey": "EnemyDeath", "clips": ["CombatAudio/EnemyDeath0", "CombatAudio/EnemyDeath1", "CombatAudio/EnemyDeath2"], "volume": 0.88, "pitchJitter": 0.07, "hitstopSec": 0.04, "cameraShake": 0.15 },
+    { "eventKey": "BossDeath", "clips": ["CombatAudio/BossDeath", "NineHeavenAudio/SFX_Boss_Victory"], "volume": 1.0, "pitchJitter": 0.0, "hitstopSec": 0.14, "cameraShake": 0.65 },
+    { "eventKey": "CloudSummonAndGlide", "clips": ["CombatAudio/CloudSomersault"], "volume": 0.82, "pitchJitter": 0.05, "hitstopSec": 0.0, "cameraShake": 0.08 },
+    { "eventKey": "CloudSlamLanding", "clips": ["CombatAudio/FireDemonLand", "CombatAudio/StaffSmashImpact"], "volume": 1.0, "pitchJitter": 0.03, "hitstopSec": 0.075, "cameraShake": 0.50 },
+    { "eventKey": "FieryEyesCharge", "clips": ["CombatAudio/EyeCharge", "CombatAudio/EyePulse"], "volume": 0.85, "pitchJitter": 0.02, "hitstopSec": 0.0, "cameraShake": 0.06 },
+    { "eventKey": "SeventyTwoTransform", "clips": ["CombatAudio/SeventyTwo"], "volume": 0.90, "pitchJitter": 0.02, "hitstopSec": 0.02, "cameraShake": 0.10 }
+  ],
+  "worldInteractSfx": [
+    { "interactTag": "SkyGateWaypointIgnite", "clipPath": "NineHeavenAudio/SFX_RealmGate_Bell", "volume": 0.95, "radiusM": 40.0, "alertEcology": true },
+    { "interactTag": "BronzeBellHit", "clipPath": "NineHeavenAudio/SFX_RealmGate_Bell", "volume": 1.0, "radiusM": 55.0, "alertEcology": true },
+    { "interactTag": "DistantThunderWarn", "clipPath": "Audio/MainMenu/SFX_MainMenu_DistantThunder", "volume": 0.88, "radiusM": 80.0, "alertEcology": false },
+    { "interactTag": "TreeShakeOrRockBreak", "clipPath": "StaffAudio/Stone", "volume": 0.85, "radiusM": 30.0, "alertEcology": true },
+    { "interactTag": "AchievementUnlocked", "clipPath": "NineHeavenAudio/SFX_Boss_Victory", "volume": 0.80, "radiusM": 0.0, "alertEcology": false }
+  ]
+}

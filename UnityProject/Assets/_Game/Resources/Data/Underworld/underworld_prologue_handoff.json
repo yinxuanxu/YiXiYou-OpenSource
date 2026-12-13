@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "地府序章 → 九重天第一重（还阳松崖）无缝承接契约。严守生态区隔：勾死人、阴兵、十殿冥差仅属于地府，踏出还阳古洞进入九重天后不再刷出阴兵。100% 兼容 UnityEngine.JsonUtility 与 UnifiedSaveData。",
+  "realmId": "Underworld",
+  "targetHandoffRealmId": "NineHeaven",
+  "targetHandoffZoneId": "NH_Z1_PineGate",
+  "targetHandoffAnchorId": "T1_A01_CaveExit",
+  "targetHandoffCutsceneId": "CS_NH_01_EXIT_UNDERWORLD",
+  "zones": [
+    {
+      "zoneId": "UW_Z1_GhostGate",
+      "displayName": "幽冥 · 鬼门关",
+      "order": 1,
+      "ambiencePath": "NineHeavenAudio/Amb_Underworld_Cavern",
+      "flightRule": "NoFly_Underworld",
+      "exclusiveMobs": ["MON_UW_GOUSIREN", "MON_UW_YINBING"],
+      "anchorHints": ["UW_A01_WakePlaza", "UW_A02_GhostGateArch"]
+    },
+    {
+      "zoneId": "UW_Z2_SenluoHall",
+      "displayName": "幽冥 · 森罗宝殿",
+      "order": 2,
+      "ambiencePath": "NineHeavenAudio/Amb_Underworld_Cavern",
+      "flightRule": "NoFly_Underworld",
+      "exclusiveMobs": ["MON_UW_YINBING", "MON_UW_PAN_GUAN"],
+      "anchorHints": ["UW_A03_LifeBookDesk", "UW_A04_TenKingsCourt"]
+    },
+    {
+      "zoneId": "UW_Z3_ReturnCavern",
+      "displayName": "幽冥 · 还阳古洞",
+      "order": 3,
+      "ambiencePath": "NineHeavenAudio/Amb_Underworld_Cavern",
+      "flightRule": "NoFly_Underworld",
+      "exclusiveMobs": ["MON_UW_YINBING"],
+      "anchorHints": ["UW_A05_BrokenWheel", "UW_A06_AscentTunnelExit"]
+    }
+  ],
+  "prologueQuests": [
+    {
+      "id": "MQ_UW_01",
+      "title": "拘魂误索 · 闹鬼门",
+      "zoneId": "UW_Z1_GhostGate",
+      "summary": "大圣醉卧花果山，魂魄竟被两个勾死人拿批文错索幽冥。震断勾魂锁，杀穿鬼门关阴兵阵，直闯森罗宝殿讨个说法。",
+      "unlockFlags": ["FLAG_UW_Z1_CLEARED"]
+    },
+    {
+      "id": "MQ_UW_02",
+      "title": "强销死籍 · 勾猴属",
+      "zoneId": "UW_Z2_SenluoHall",
+      "summary": "威慑十殿阎王，强取生死簿，一笔勾去花果山猴属之名，砸碎判官墨案。",
+      "unlockFlags": ["FLAG_UW_LIFEBOOK_ERASED", "FLAG_YAMA_REPORTED_TO_HEAVEN"]
+    },
+    {
+      "id": "MQ_UW_03",
+      "title": "砸断转轮 · 出还阳洞",
+      "zoneId": "UW_Z3_ReturnCavern",
+      "summary": "十王暗遣阴差上表天庭。大圣一路打出森罗殿，跨过还阳古洞，迎面撞见直通高穹的昆仑九重登天古道！",
+      "unlockFlags": ["FLAG_UW_COMPLETED", "FLAG_ENTERED_NH_Z1"]
+    }
+  ],
+  "carryOverSaveContract": {
+    "preserveInventory": true,
+    "preserveEssence": true,
+    "initialWorldEra": "Recruitment",
+    "setFlagsOnExit": ["FLAG_UW_COMPLETED", "FLAG_YAMA_REPORTED_TO_HEAVEN", "FLAG_ENTERED_NH_Z1"],
+    "autoStartQuestId": "MQ_NH_01",
+    "narrativeBridgeNote": "十殿阎王向玉帝递交的状表，正是九重天第九重引路星官与南天门后太白金星招安剧情的直接导火索。"
+  }
+}

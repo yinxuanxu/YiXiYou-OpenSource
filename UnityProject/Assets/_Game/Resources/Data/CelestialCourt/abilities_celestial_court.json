@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "大圣三大招牌神通（定身法/火眼金睛/七十二变）+ 天马驾驭在天庭大世界与九重天回访中的完整战斗与探索交互规则。abilityKey 严格对齐 UnifiedSaveData.AbilityUnlockData。100% 兼容 UnityEngine.JsonUtility。",
+  "abilities": [
+    {
+      "abilityKey": "immobilize",
+      "displayName": "定身法",
+      "unlockQuestId": "MQ_CC_04",
+      "unlockZoneId": "CC_Z3_PeachGardenYaochi",
+      "cooldownSec": 14.0,
+      "spiritCost": 28,
+      "combatEffect": "指向锁定单体敌人定身 3.2 秒（对 Boss 缩短至 1.8 秒且受击 2 次后提前碎裂并触发 1.25× 破冰脆伤）；用于精准打断高危蓄力招式。",
+      "explorationHooks": [
+        "蟠桃园剧情定住采桃七仙女触发偷桃潜行分支",
+        "定住高速巡逻的瑶池执灯仙官或机关摆锤",
+        "回访九重天可轻松定住俯冲钦原与冲锋土蝼"
+      ],
+      "sfxPath": "CombatAudio/EyePulse",
+      "vfxStyle": "克制哑金篆文‘定’字虚影贴身收束 + 细碎金尘停滞（绝非花哨荧光大球）"
+    },
+    {
+      "abilityKey": "seventyTwoTransform",
+      "displayName": "七十二变",
+      "unlockQuestId": "MQ_CC_05",
+      "unlockZoneId": "CC_Z3_PeachGardenYaochi",
+      "cooldownSec": 18.0,
+      "spiritCost": 35,
+      "combatEffect": "战斗中可瞬化青雀/金蝉脱壳闪避必杀技，或于二郎神 Boss 战触发《西游记》第六回经典「变化相克」QTE 对决（雀→鹰、鱼→鸬鹚、花鸨等）。",
+      "explorationHooks": [
+        "化作赤脚大仙或天兵巡卒混入瑶池宝阁偷饮仙酒",
+        "化作飞虫钻过兜率宫丹房锁闭窗棂",
+        "化作石狮/石灯躲避反天期凌霄殿巡城天兵搜捕"
+      ],
+      "sfxPath": "CombatAudio/SeventyTwo",
+      "vfxStyle": "一缕青烟金叶旋散即完成变身，遵循写实微光特效标准"
+    },
+    {
+      "abilityKey": "fieryEyes",
+      "displayName": "火眼金睛",
+      "unlockQuestId": "MQ_CC_08",
+      "unlockZoneId": "CC_Z5_TushitaPalace",
+      "cooldownSec": 12.0,
+      "spiritCost": 20,
+      "combatEffect": "开启 8 秒真视态：高亮显示 Boss 隐藏破防弱点与幻影真身（王灵官分身、二郎神变化真身、李靖宝塔阵眼），期间精准闪避窗口延长 35%。",
+      "explorationHooks": [
+        "识破天庭隐形结界与假墙密室（兜率宫丹阁暗藏紫金丹匣）",
+        "回访九重天第 3 重建木古林开启预埋虚妄石缝（MECH_NH_Z3_SECRET_HOLLOW）！",
+        "透视全地图未发现的秘境异兽气息与灵光轨迹"
+      ],
+      "sfxPath": "CombatAudio/EyeCharge",
+      "vfxStyle": "双眸燃起克制暖金火丝 + 世界微褪为青墨水墨感、唯真身与隐藏机关透出暖金脉络"
+    },
+    {
+      "abilityKey": "celestialSteed",
+      "displayName": "天马御驰",
+      "unlockQuestId": "SQ_CC_01_STABLES_RACE",
+      "unlockZoneId": "CC_Z2_HeavenStreetStables",
+      "cooldownSec": 4.0,
+      "spiritCost": 0,
+      "combatEffect": "仅限天街与云桥宽阔区域呼唤龙驹疾驰，撞散路障并快速穿梭御马监与蟠桃园之间。",
+      "explorationHooks": [
+        "天街星桥竞速试炼",
+        "招安期巡查千匹龙驹牧场"
+      ],
+      "sfxPath": "CombatAudio/CloudSomersault",
+      "vfxStyle": "蹄踏淡白清云微尘，不遮挡视野"
+    }
+  ]
+}

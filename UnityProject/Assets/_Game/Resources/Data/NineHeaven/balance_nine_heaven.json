@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v2-sim-tuned",
+  "extensibleNotes": "九重天 1–9 重统一数值平衡表（经 Python 全流程 TTK/灵光经济仿真调优：提升巨灵神二阶段终局压迫感、4 只可选秘境异兽挑战感，并将灵光上限由 20 扩至 32 完美承接主支线 20 + 成就 12）。100% 兼容 UnityEngine.JsonUtility，零字段删改。",
+  "flightBalance": {
+    "baseMaxCloudPower": 100.0,
+    "powerPerSpiritLight": 12.0,
+    "maxSpiritLightCap": 32,
+    "cruiseDrainPerSec": 5.5,
+    "boostDrainPerSec": 22.0,
+    "windOverCeilingDrainPerSec": 34.0,
+    "groundRegenPerSec": 38.0,
+    "slamBaseDamage": 36.0,
+    "slamDamagePerSpiritLight": 3.0,
+    "slamRadius": 6.2
+  },
+  "tierProgression": [
+    { "activeOrder": 1, "zoneId": "NH_Z1_PineGate", "recommendedLevel": 1, "playerTargetHp": 120, "playerTargetAtk": 16, "mobHpMultiplier": 1.0, "mobAtkMultiplier": 1.0 },
+    { "activeOrder": 2, "zoneId": "NH_Z2_KarstBridge", "recommendedLevel": 2, "playerTargetHp": 140, "playerTargetAtk": 20, "mobHpMultiplier": 1.15, "mobAtkMultiplier": 1.1 },
+    { "activeOrder": 3, "zoneId": "NH_Z3_JianmuForest", "recommendedLevel": 3, "playerTargetHp": 160, "playerTargetAtk": 24, "mobHpMultiplier": 1.3, "mobAtkMultiplier": 1.2 },
+    { "activeOrder": 4, "zoneId": "NH_Z4_FlameBeacon", "recommendedLevel": 4, "playerTargetHp": 185, "playerTargetAtk": 28, "mobHpMultiplier": 1.45, "mobAtkMultiplier": 1.3 },
+    { "activeOrder": 5, "zoneId": "NH_Z5_FrostPeak", "recommendedLevel": 5, "playerTargetHp": 210, "playerTargetAtk": 32, "mobHpMultiplier": 1.55, "mobAtkMultiplier": 1.38 },
+    { "activeOrder": 6, "zoneId": "NH_Z6_ThunderMarsh", "recommendedLevel": 6, "playerTargetHp": 235, "playerTargetAtk": 36, "mobHpMultiplier": 1.7, "mobAtkMultiplier": 1.48 },
+    { "activeOrder": 7, "zoneId": "NH_Z7_JadeCourt", "recommendedLevel": 7, "playerTargetHp": 265, "playerTargetAtk": 41, "mobHpMultiplier": 1.85, "mobAtkMultiplier": 1.58 },
+    { "activeOrder": 8, "zoneId": "NH_Z8_VermilionGallery", "recommendedLevel": 8, "playerTargetHp": 295, "playerTargetAtk": 46, "mobHpMultiplier": 2.0, "mobAtkMultiplier": 1.68 },
+    { "activeOrder": 9, "zoneId": "NH_Z9_ChangheGate", "recommendedLevel": 9, "playerTargetHp": 330, "playerTargetAtk": 52, "mobHpMultiplier": 2.2, "mobAtkMultiplier": 1.8 }
+  ],
+  "monsterStats": [
+    { "monsterId": "MON_STONE_CONSTRUCT", "maxHealth": 85.0, "attackDamage": 11.0, "moveSpeed": 3.4, "detectRange": 15.0, "loseRange": 26.0, "staggerVulnMultiplier": 1.4, "isOptional": false },
+    { "monsterId": "MON_QINYUAN", "maxHealth": 65.0, "attackDamage": 10.0, "moveSpeed": 7.5, "detectRange": 18.0, "loseRange": 30.0, "staggerVulnMultiplier": 1.65, "isOptional": false },
+    { "monsterId": "MON_TULOU", "maxHealth": 120.0, "attackDamage": 15.0, "moveSpeed": 4.8, "detectRange": 16.0, "loseRange": 28.0, "staggerVulnMultiplier": 1.55, "isOptional": false },
+    { "monsterId": "MON_FLAME_CONSTRUCT", "maxHealth": 145.0, "attackDamage": 18.0, "moveSpeed": 3.3, "detectRange": 15.0, "loseRange": 26.0, "staggerVulnMultiplier": 1.4, "isOptional": false },
+    { "monsterId": "MON_FROST_CONSTRUCT", "maxHealth": 165.0, "attackDamage": 19.0, "moveSpeed": 3.2, "detectRange": 15.0, "loseRange": 26.0, "staggerVulnMultiplier": 1.5, "isOptional": false },
+    { "monsterId": "MON_THUNDER_CONSTRUCT", "maxHealth": 185.0, "attackDamage": 22.0, "moveSpeed": 3.8, "detectRange": 16.0, "loseRange": 28.0, "staggerVulnMultiplier": 1.45, "isOptional": false },
+    { "monsterId": "MON_CELESTIAL_GUARD", "maxHealth": 205.0, "attackDamage": 24.0, "moveSpeed": 4.4, "detectRange": 17.0, "loseRange": 30.0, "staggerVulnMultiplier": 1.4, "isOptional": false },
+    { "monsterId": "MON_CELESTIAL_ELITE", "maxHealth": 290.0, "attackDamage": 29.0, "moveSpeed": 4.2, "detectRange": 18.0, "loseRange": 30.0, "staggerVulnMultiplier": 1.45, "isOptional": false },
+    { "monsterId": "MON_TULOU_ALPHA", "maxHealth": 480.0, "attackDamage": 28.0, "moveSpeed": 5.2, "detectRange": 18.0, "loseRange": 32.0, "staggerVulnMultiplier": 1.75, "isOptional": true },
+    { "monsterId": "MON_QINYUAN_MATRIARCH", "maxHealth": 580.0, "attackDamage": 31.0, "moveSpeed": 8.0, "detectRange": 20.0, "loseRange": 34.0, "staggerVulnMultiplier": 1.8, "isOptional": true },
+    { "monsterId": "MON_BIFANG_WARDEN", "maxHealth": 760.0, "attackDamage": 36.0, "moveSpeed": 5.6, "detectRange": 20.0, "loseRange": 34.0, "staggerVulnMultiplier": 1.65, "isOptional": true },
+    { "monsterId": "MON_KUI_THUNDER", "maxHealth": 1020.0, "attackDamage": 44.0, "moveSpeed": 4.8, "detectRange": 20.0, "loseRange": 36.0, "staggerVulnMultiplier": 1.75, "isOptional": true },
+    { "monsterId": "MON_JULINGSHEN_BOSS", "maxHealth": 2400.0, "attackDamage": 54.0, "moveSpeed": 4.6, "detectRange": 26.0, "loseRange": 48.0, "staggerVulnMultiplier": 1.8, "isOptional": false }
+  ],
+  "optionalBossAchievements": [
+    { "achievementId": "ACH_NH_OPT_TULOU", "title": "石林驯角", "monsterId": "MON_TULOU_ALPHA", "zoneId": "NH_Z2_KarstBridge", "bonusEssence": 100, "bonusSpiritLight": 2, "rewardDesc": "击败第二重断崖秘境《苍角土蝼首》" },
+    { "achievementId": "ACH_NH_OPT_QINYUAN", "title": "建木清毒", "monsterId": "MON_QINYUAN_MATRIARCH", "zoneId": "NH_Z3_JianmuForest", "bonusEssence": 120, "bonusSpiritLight": 2, "rewardDesc": "击败第三重建木高冠毒巢《玄尾钦原王》" },
+    { "achievementId": "ACH_NH_OPT_BIFANG", "title": "熄讹火", "monsterId": "MON_BIFANG_WARDEN", "zoneId": "NH_Z4_FlameBeacon", "bonusEssence": 150, "bonusSpiritLight": 2, "rewardDesc": "击败第四重熔岩暗炉台《毕方影》" },
+    { "achievementId": "ACH_NH_OPT_KUI", "title": "雷泽伏夔", "monsterId": "MON_KUI_THUNDER", "zoneId": "NH_Z6_ThunderMarsh", "bonusEssence": 180, "bonusSpiritLight": 3, "rewardDesc": "击败第六重古雷云偏坛《夔影》" },
+    { "achievementId": "ACH_NH_OPT_ALL_FOUR", "title": "昆仑四秘破", "monsterId": "", "zoneId": "NH_Z9_ChangheGate", "bonusEssence": 400, "bonusSpiritLight": 3, "rewardDesc": "集齐击败九重天全部 4 位秘境异兽彩蛋 Boss" }
+  ],
+  "alchemyRecipes": [
+    { "recipeId": "REC_XIAOHUAN", "outputItemId": 1, "outputCount": 1, "herbItemId": 92, "herbCount": 1, "catalystItemId": 0, "catalystCount": 0, "essenceCost": 20, "healAmount": 45 },
+    { "recipeId": "REC_NINGSHEN", "outputItemId": 2, "outputCount": 1, "herbItemId": 92, "herbCount": 1, "catalystItemId": 93, "catalystCount": 1, "essenceCost": 35, "healAmount": 0 },
+    { "recipeId": "REC_HUIYUAN", "outputItemId": 3, "outputCount": 1, "herbItemId": 92, "herbCount": 2, "catalystItemId": 93, "catalystCount": 1, "essenceCost": 50, "healAmount": 120 }
+  ]
+}

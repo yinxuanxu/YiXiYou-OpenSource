@@ -1,0 +1,1303 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-06-s-tier-v3-logic-audited",
+  "extensibleNotes": "《忆西游》上篇 S 级逻辑根治版对话全库（10 NPC · 19 段对话 · 58 节点）。100% 保留原有全部 ID/Action/QuestHook/Flag 契约，彻底根治主线vs秘境Boss矛盾、消除按键出戏词与系统公告、织通三百年前求雨登阶队暗线、融入四煞灵髓合铸【宣花聚灵葫芦】与 6 颗天庭中下篇伏笔。",
+  "actionTypes": [
+    "None",
+    "AcceptQuest",
+    "CompleteQuest",
+    "GiveItem",
+    "OpenAlchemy",
+    "OpenUpgrade",
+    "SetFlag",
+    "Close"
+  ],
+  "npcs": [
+    {
+      "id": "npc_t1_warden",
+      "name": "玄衡",
+      "title": "昆仑守阶星官",
+      "zoneId": "NH_Z1_PineGate",
+      "anchorId": "T1_A02_LionForecourt",
+      "role": "GuideAndQuestGiver",
+      "appearanceHint": "清癯修长的青墨道袍星官残影，冠戴玉白星轨额冠、手持星纹玉简，周身泛淡青星雾（避开土地公意象，凸显昆仑仙道气质）。",
+      "defaultDialogueId": "dlg_t1_warden_intro",
+      "questDialogueHooks": [
+        {
+          "questId": "MQ_NH_01",
+          "questState": "Active",
+          "dialogueId": "dlg_t1_warden_intro"
+        },
+        {
+          "questId": "SQ_NH_Z1_01",
+          "questState": "ReadyToTurnIn",
+          "dialogueId": "dlg_t1_warden_sq1_done"
+        },
+        {
+          "questId": "MQ_NH_09",
+          "questState": "Completed",
+          "dialogueId": "dlg_t1_warden_post_cloud"
+        }
+      ],
+      "ext": []
+    },
+    {
+      "id": "npc_t2_herb_boy",
+      "name": "青囊",
+      "title": "瑶台采药道童",
+      "zoneId": "NH_Z2_KarstBridge",
+      "anchorId": "T2_A02_BridgeHead",
+      "role": "QuestGiverAndHint",
+      "appearanceHint": "青灰道袍束双髻的少年道童，背负竹编药篓与油纸雨伞，蹲守在石桥头躲雨。",
+      "defaultDialogueId": "dlg_t2_boy_intro",
+      "questDialogueHooks": [
+        {
+          "questId": "SQ_NH_Z2_01",
+          "questState": "ReadyToTurnIn",
+          "dialogueId": "dlg_t2_boy_herb_done"
+        }
+      ],
+      "ext": []
+    },
+    {
+      "id": "npc_z3_jianmu_elder",
+      "name": "枯荣老翁",
+      "title": "建木司木灵",
+      "zoneId": "NH_Z3_JianmuForest",
+      "anchorId": "Z3_A02_ElderShrine",
+      "role": "LoreAndQuestGiver",
+      "appearanceHint": "身形瘦高、须发如垂蔓、披苔藓旧木蓑衣的古老树灵，半倚在盘根神龛石旁。",
+      "defaultDialogueId": "dlg_z3_elder_intro",
+      "questDialogueHooks": [
+        {
+          "questId": "SQ_NH_Z3_01",
+          "questState": "ReadyToTurnIn",
+          "dialogueId": "dlg_z3_elder_sq_done"
+        }
+      ],
+      "ext": []
+    },
+    {
+      "id": "npc_t4_smith",
+      "name": "赤冶",
+      "title": "昆仑铸烽老匠",
+      "zoneId": "NH_Z4_FlameBeacon",
+      "anchorId": "T4_A02_SmithCamp",
+      "role": "QuestGiver",
+      "appearanceHint": "赤膊披焦黑皮围裙的粗犷老匠残魂，肩扛铸铜长钳，守在烽台前冷却玄武岩旁。",
+      "defaultDialogueId": "dlg_t4_smith_intro",
+      "questDialogueHooks": [
+        {
+          "questId": "SQ_NH_Z4_01",
+          "questState": "ReadyToTurnIn",
+          "dialogueId": "dlg_t4_smith_sq_done"
+        }
+      ],
+      "ext": []
+    },
+    {
+      "id": "npc_t5_frost_wanderer",
+      "name": "霜客",
+      "title": "止步寒峰的散修",
+      "zoneId": "NH_Z5_FrostPeak",
+      "anchorId": "T5_A02_ShelterPavilion",
+      "role": "QuestGiver",
+      "appearanceHint": "身披积雪蓑衣、戴斗笠的孤寂旅人残魂，抱膝烤着避风亭内残存的微火。",
+      "defaultDialogueId": "dlg_t5_wanderer_intro",
+      "questDialogueHooks": [
+        {
+          "questId": "SQ_NH_Z5_01",
+          "questState": "ReadyToTurnIn",
+          "dialogueId": "dlg_t5_wanderer_sq_done"
+        }
+      ],
+      "ext": []
+    },
+    {
+      "id": "npc_t6_thunder_sage",
+      "name": "震虚",
+      "title": "观雷散仙",
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "anchorId": "T6_A03_BaguaPlatform",
+      "role": "PuzzleGuideAndQuestGiver",
+      "appearanceHint": "黛青鹤氅、手持古铜罗盘的白眉道人，立于西侧八卦石台旁观云测雷。",
+      "defaultDialogueId": "dlg_t6_sage_intro",
+      "questDialogueHooks": [
+        {
+          "questId": "SQ_NH_Z6_01",
+          "questState": "ReadyToTurnIn",
+          "dialogueId": "dlg_t6_sage_sq_done"
+        }
+      ],
+      "ext": []
+    },
+    {
+      "id": "npc_z7_jade_keeper",
+      "name": "云袖",
+      "title": "玉槛丹庭旧仆",
+      "zoneId": "NH_Z7_JadeCourt",
+      "anchorId": "Z7_A02_MoonScreen",
+      "role": "AlchemyGuideAndQuestGiver",
+      "appearanceHint": "素青玉色宽袖仙衣、腰悬青釉药瓶的温婉仙仆残影，立于真圆月洞照壁前。",
+      "defaultDialogueId": "dlg_z7_keeper_intro",
+      "questDialogueHooks": [
+        {
+          "questId": "SQ_NH_Z7_01",
+          "questState": "ReadyToTurnIn",
+          "dialogueId": "dlg_z7_keeper_sq_done"
+        }
+      ],
+      "ext": []
+    },
+    {
+      "id": "npc_t8_chronicler",
+      "name": "墨尘",
+      "title": "九门记碑史官",
+      "zoneId": "NH_Z8_VermilionGallery",
+      "anchorId": "T8_A04_ChroniclerPavilion",
+      "role": "CollectorAndLoreMaster",
+      "appearanceHint": "青衫博带、案前铺着墨迹未干的竹简与拓纸的文士残魂，坐镇朱廊八角亭。",
+      "defaultDialogueId": "dlg_t8_chronicler_intro",
+      "questDialogueHooks": [
+        {
+          "questId": "SQ_NH_BOOK_ALL",
+          "questState": "ReadyToTurnIn",
+          "dialogueId": "dlg_t8_chronicler_book_done"
+        }
+      ],
+      "ext": []
+    },
+    {
+      "id": "npc_t9_julingshen",
+      "name": "巨灵神",
+      "title": "天庭镇门先锋大将",
+      "zoneId": "NH_Z9_ChangheGate",
+      "anchorId": "T9_A03_TwinQueArena",
+      "role": "BossPreFight",
+      "appearanceHint": "身高约 4.8 米、披青铜鎏金山文重甲、手持巨型宣花开山板斧的天庭先锋巨将，立于第九重云顶双阙高台。",
+      "defaultDialogueId": "dlg_t9_julingshen_confront",
+      "questDialogueHooks": [],
+      "ext": []
+    },
+    {
+      "id": "npc_t9_taibai_envoy",
+      "name": "引路星官",
+      "title": "南天门外候诏仙使",
+      "zoneId": "NH_Z9_ChangheGate",
+      "anchorId": "T9_A04_SouthGateOverlook",
+      "role": "ChapterEpilogue",
+      "appearanceHint": "素袍拂尘、立于云海断崖尽头的温和老星官（衔接原著第四回太白金星招安之局）。",
+      "defaultDialogueId": "dlg_t9_envoy_epilogue",
+      "questDialogueHooks": [],
+      "ext": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dlg_t1_warden_intro",
+      "npcId": "npc_t1_warden",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "玄衡",
+          "speakerTitle": "昆仑守阶星官",
+          "text": "这股压不住的石灵清气……你便是方才在森罗殿强销死籍、一棒砸裂转轮轴心的花果山石猴？",
+          "mood": "Surprised",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "正是俺老孙。那十殿阎王趁俺松下醉卧，平白拿铁链勾俺魂魄。俺勾了生死簿杀出鬼门关，怎的还阳洞尽头没回花果山，倒撞进这条通天石梯？连本命筋斗云都沉得唤不出来！",
+          "mood": "Bold",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "玄衡",
+          "speakerTitle": "昆仑守阶星官",
+          "text": "十王硬拘不住你，临逃前合动镇魂阴印，将你的还阳地脉强行改道引来了昆仑底座——这里便是「绝地天通」后被天庭封锁千年的增城九重古天梯。你肉身仍在花果山松下沉睡，真魂却被阴煞与九道天门古禁联手锁在此间。",
+          "mood": "Serious",
+          "voicePath": "",
+          "nextNodeId": "n4",
+          "choices": []
+        },
+        {
+          "nodeId": "n4",
+          "speaker": "玄衡",
+          "speakerTitle": "昆仑守阶星官",
+          "text": "唯有一步步踏破九道天门、借星官云台涤尽阴煞，你被压住的本源神通才会逐重重忆归元；待破尽第九重古禁、唤回筋斗云，真魂方能穿云归体，顺道拦下十王递向南天门的黑状。前庭两尊古道石傀已被你的灵气惊醒，先清退它们，点亮第一座星官云台——凡亮过的云台，星轨自记于怀中舆图，随时可借云光往返。",
+          "mood": "Helpful",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "绝地天通千年，为何偏偏是你一人守在这冷清松崖？",
+              "nextNodeId": "n_lore",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T1_MET_WARDEN",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            },
+            {
+              "label": "左侧望云亭那边立着一块残碑，有何来历？（接支线：望云寻铭）",
+              "nextNodeId": "n_sq1",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z1_01",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z1_01",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "云松台老松上怎么总盘旋着毒蜂鸟？（接支线：老松惊果）",
+              "nextNodeId": "n_sq2",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z1_02",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z1_02",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "十王敢断俺归路，俺便砸穿这九重天！",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T1_MET_WARDEN",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_lore",
+          "speaker": "玄衡",
+          "speakerTitle": "昆仑守阶星官",
+          "text": "三百年前，老夫奉金谕落锁九门。可那一年，亲眼见着十二个凡灵为天下大旱踏雪而来……老夫于心不忍，暗留了第一道门缝，自此便被罚永守此崖。九重之上即是南天门外，你走上去便知，这石阶上埋着的，远不止你一桩冤账。",
+          "mood": "Wise",
+          "voicePath": "",
+          "nextNodeId": "n4",
+          "choices": []
+        },
+        {
+          "nodeId": "n_sq1",
+          "speaker": "玄衡",
+          "speakerTitle": "昆仑守阶星官",
+          "text": "望云亭里立着《绝地天通断碑》，亭外另有观云台。你若不急着赶路，登亭拨开松崖云雾，看一眼整条登天来路，老夫另有一缕灵光相赠。",
+          "mood": "Friendly",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "好，顺路登亭瞧瞧。",
+              "nextNodeId": "",
+              "actionType": "Close",
+              "actionParam": "",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_sq2",
+          "speaker": "玄衡",
+          "speakerTitle": "昆仑守阶星官",
+          "text": "那是昆仑毒蜂鸟「钦原」，最嗜灵松果。大圣挥棒轻震树干，果落鸟惊，正好借它们舒展一下僵了半晌的筋骨。",
+          "mood": "Playful",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "正合俺意，拿它们醒醒棍。",
+              "nextNodeId": "",
+              "actionType": "Close",
+              "actionParam": "",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t1_warden_sq1_done",
+      "npcId": "npc_t1_warden",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "玄衡",
+          "speakerTitle": "昆仑守阶星官",
+          "text": "松崖百年迷雾竟真被你一眼望散了。这缕灵光收好——它本是昔年登阶者遗落的星髓，等日后唤回筋斗云，灵光越厚，腾云越远。",
+          "mood": "Happy",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "多谢星官！（交付：望云寻铭）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "SQ_NH_Z1_01",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t1_warden_post_cloud",
+      "npcId": "npc_t1_warden",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "玄衡",
+          "speakerTitle": "昆仑守阶星官",
+          "text": "九道古禁崩解那一刻，连第一重断碑上的冰霜都融了。巨灵神镇门千载，终究还是让你踏碎了双阙！如今筋斗云重归，下三重云海边几座无路可通的孤峰，你一翻筋斗便能上去寻回旧宝；各重偏境里那四尊古煞异兽，也可随时回去会会。",
+          "mood": "Excited",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "正好试试重归的筋斗云！（接回访任务：乘云回访）",
+              "nextNodeId": "",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_REVISIT_CLOUD",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_REVISIT_CLOUD",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "俺老孙先四处逛逛，改日再来讨茶。",
+              "nextNodeId": "",
+              "actionType": "Close",
+              "actionParam": "",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t2_boy_intro",
+      "npcId": "npc_t2_herb_boy",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "青囊",
+          "speakerTitle": "瑶台采药道童",
+          "text": "前头那位黑金毛发的猴爷留步！石林冷雨滑得很，券石古桥前正游荡着几头狂躁的四角土蝼，撞起来连石栏都能掀翻！",
+          "mood": "Anxious",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "几头山野角羊，也敢挡俺老孙的路？小道童，这荒山冷雨里，你独自蹲在桥头守着药篓作甚？",
+          "mood": "Confident",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "青囊",
+          "speakerTitle": "瑶台采药道童",
+          "text": "小道奉第七重玉槛丹庭云袖姑姑之命，下山采炼「回元丹」的石林灵草。偏偏西边草岛的索桥绞盘锈死了，东边崖阶又滚碎石。对了大圣——桥前主路只需清退拦路土蝼便能直上第二重天门；至于西侧断崖暗窟里蛰伏的那头「苍角土蝼首」，凶烈无比、怀着上古土角煞骨，初见千万别硬闯，留待日后有把握再寻它！",
+          "mood": "Helpful",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "西侧草岛的灵草，俺替你修桥采来。（接支线：断索采灵草）",
+              "nextNodeId": "n_accept_herb",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z2_01",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z2_01",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "东边贴崖绕行阶上有什么？（接支线：雨崖观云）",
+              "nextNodeId": "n_accept_overlook",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z2_02",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z2_02",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "多谢提醒，俺先去打发桥前那几头土蝼！",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T2_MET_HERB_BOY",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_accept_herb",
+          "speaker": "青囊",
+          "speakerTitle": "瑶台采药道童",
+          "text": "真叫大圣费心！听说三百年前，我素未谋面的师祖就是在这座断桥头引开土蝼、坠崖护送同行人上山的……桥头绞盘在西侧岔口，拧紧绳索便能过岛采两株灵草。上了玉槛丹庭配一盏云露，能亲手炼回元丹救命！",
+          "mood": "Relieved",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "原来如此。你守好伞，灵草包在俺身上。",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T2_MET_HERB_BOY",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_accept_overlook",
+          "speaker": "青囊",
+          "speakerTitle": "瑶台采药道童",
+          "text": "东侧贴崖窄阶藏着前人凿的避雨碑与观云台，雨天偶有碎石滚落，听风闪避即可登顶，看得清整片石林云路。",
+          "mood": "Informative",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "知道了，顺路去望一眼。",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T2_MET_HERB_BOY",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t2_boy_herb_done",
+      "npcId": "npc_t2_herb_boy",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "青囊",
+          "speakerTitle": "瑶台采药道童",
+          "text": "断了三百年的索桥竟让您几下拧稳了！这两株灵草大圣千万自留，再收下这两颗凝神丹。待您登上第七重玉槛丹庭，报青囊的名字寻云袖姑姑开炉便是——姑姑见了肯帮人修桥的过客，定会欢喜！",
+          "mood": "Grateful",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "记下了，小道童好生避雨！（交付：断索采灵草）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "SQ_NH_Z2_01",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_z3_elder_intro",
+      "npcId": "npc_z3_jianmu_elder",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "枯荣老翁",
+          "speakerTitle": "建木司木灵",
+          "text": "嘶……三百年了，总算又听见不带半分奴颜的脚步踩在建木古根上。古籍云「建木在都广，众帝所自上下」，可自打他们踩着树干坐稳了凌霄金殿，便反手砍断来时枝，纵容毒藤勒死了这片老根。",
+          "mood": "Solemn",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "好大的架子——过河拆桥还拆到天上来了！老树公，前头根桥缠满黑刺毒藤，半空还嗡嗡盘旋着一群毒蜂鸟，怎么过林上山？",
+          "mood": "Alert",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "枯荣老翁",
+          "speakerTitle": "建木司木灵",
+          "text": "三百年前老朽替十二位求雨凡人撑开过一次根道，事后便遭这群「钦原」毒蜂鸟日夜啃噬。大圣只需挥棒砸断桥头三处腐毒荆棘障、驱散拦路毒蜂，建木自会重舒筋骨送你登上中三重悬圃。至于高冠深处巢穴里的「玄尾钦原王」，怀着百年青木毒髓，不挡主路——大圣若想取它灵髓，待日后唤回筋斗云凌空再战也不迟。",
+          "mood": "Pleading",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "蕈岩幽谷那边泛着微光，林中可还藏着什么？（接支线：蕈岩灵光）",
+              "nextNodeId": "n_sq",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z3_01",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z3_01",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "待俺砸断毒藤、驱散蜂群，让老树喘口气！",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_Z3_MET_ELDER",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_sq",
+          "speaker": "枯荣老翁",
+          "speakerTitle": "建木司木灵",
+          "text": "林间蕈岩聚着建木垂露凝成的灵光，主树干高枝还结着醒神秘果，震落可得。另外……树心深处藏着一道虚空石缝，寻常肉眼只见死木。世人总被金玉皮囊迷了眼——待大圣日后修成一双看穿真假的火眼，记得回来看看。",
+          "mood": "Mysterious",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "看穿真假的火眼？这话俺记在心里了。",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_Z3_MET_ELDER",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_z3_elder_sq_done",
+      "npcId": "npc_z3_jianmu_elder",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "枯荣老翁",
+          "speakerTitle": "建木司木灵",
+          "text": "枯叶落尽，老根竟久违地回暖了半分。这颗回元丹你带在身侧——出了建木便是炎火、寒峰、雷泽三道悬圃险关，上头的风，比下三重硬得多。",
+          "mood": "Warm",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "谢老树公护送！（交付：蕈岩灵光）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "SQ_NH_Z3_01",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t4_smith_intro",
+      "npcId": "npc_t4_smith",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "赤冶",
+          "speakerTitle": "昆仑铸烽老匠",
+          "text": "且慢！脚下玄武岩刚被地火烘透——嗯？好一根沉手笔直的牛血漆铁棒！好一块天生地养、没被规矩磨软骨头的真铁坯子！",
+          "mood": "Fierce",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "老匠好眼力！只是这山火扑面、螭首火盆喷得像开了炉膛，前头崖门还守着两尊通体冒火的炎岩傀，怎么过去？",
+          "mood": "Bold",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "赤冶",
+          "speakerTitle": "昆仑铸烽老匠",
+          "text": "地火风门卡死了，暴焰泄不出去才惊醒了守门炎岩傀。你先登烽台扳正螭首火盆风门、压住地缝火浪，再砸碎那两尊炎岩傀点亮崖门！对了——偏路熔岩暗炉台还盘着一只单足火鹤「毕方影」，身上凝着极罕见的讹火真砂，不挡正道，手痒了再去拔它毛！",
+          "mood": "Serious",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "听老匠口气，倒像是替天庭掌过神炉的行家？",
+              "nextNodeId": "n_lore",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T4_MET_SMITH",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            },
+            {
+              "label": "熔岩侧崖的火砂与烽台古钟有何用处？（接支线：玄岩采火砂与古钟鸣）",
+              "nextNodeId": "n_sq",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z4_01",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z4_01",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "明白了，先压地火再砸炎岩傀！",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T4_MET_SMITH",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_lore",
+          "speaker": "赤冶",
+          "speakerTitle": "昆仑铸烽老匠",
+          "text": "老夫昔年原是兜率天外司炉匠！三百年前上头命我给闯阶凡灵私铸锁魂铁枷，老夫一锤砸裂丹胚、自请贬守这炎火之山。嘿，小子，寻常山火只烤皮毛——你这身顽铁筋骨，眼下还缺了太清八卦大炉里文武真火走一遭，火候差着一丝呐！另外告诉你个秘密：炉台底下还压着半片巨灵神昔年崩断的宣花古铁，若你能凑齐九重四秘境异兽（土蝼首、钦原王、毕方影、夔影）的四股古煞灵髓，借我烽火淬胆、再请云袖丹炉纳灵，便能合铸一件聚气回魂的奇宝【宣花聚灵葫芦】！",
+          "mood": "Wise",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n_sq",
+          "speaker": "赤冶",
+          "speakerTitle": "昆仑铸烽老匠",
+          "text": "侧崖冷却岩缝里结着「炽焰火砂」，带去玉槛丹炉能炼好丹；烽台边那口镇火古钟，你拎铁棒狠敲三响，震散岩烟便能震开老夫藏在石隙里的补给匣。",
+          "mood": "Hearty",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "听着带劲，顺路敲它三棒！",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T4_MET_SMITH",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t4_smith_sq_done",
+      "npcId": "npc_t4_smith",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "赤冶",
+          "speakerTitle": "昆仑铸烽老匠",
+          "text": "铛铛铛三声钟响，震得老夫胸口发烫，满山浊烟也散干净了！火砂留着炼丹，这缕灵光归你——过了炎火便是极寒雪峰，记得替避风亭里那位老友添把火。",
+          "mood": "Hearty",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "记下了，老匠保重！（交付：玄岩采火砂与古钟鸣）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "SQ_NH_Z4_01",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t5_wanderer_intro",
+      "npcId": "npc_t5_frost_wanderer",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "霜客",
+          "speakerTitle": "止步寒峰的求雨人",
+          "text": "呼……火盆快熄了三百年，竟又有人替这避风亭重新点亮了暖灯。从炎火之山一步跨进碎骨暴雪，你连眉梢都没挂半寸霜，真好。",
+          "mood": "Weary",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "区区风雪，冻不住俺老孙一身铁骨。道友，前头崖壁被厚冰帘封得密不透风，上第六重的路藏在哪儿？",
+          "mood": "Curious",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "霜客",
+          "speakerTitle": "止步寒峰的求雨人",
+          "text": "古人沿山腹凿的冰梯就在悬崖冰帘背后，直通暖灯苔石堡与第六重雷泽。洞口立着两尊覆霜寒岩傀，冰甲厚重，轻击难伤，须以重棍连砸震碎冰壳。",
+          "mood": "Serious",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "这寒峰酷烈如刀，你当年为何执意要爬上来？",
+              "nextNodeId": "n_lore",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T5_MET_WANDERER",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            },
+            {
+              "label": "崖边老雪松枝上，似乎封着你的旧物？（接支线：寒松震雪）",
+              "nextNodeId": "n_sq",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z5_01",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z5_01",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "烤着火歇会儿，俺这就去砸碎冰甲开路。",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T5_MET_WANDERER",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_lore",
+          "speaker": "霜客",
+          "speakerTitle": "止步寒峰的求雨人",
+          "text": "三百年前，人间大旱三年，饿殍遍野，求雨青词烧尽千卷而天门不开。我们十二人结伴逆登九重古道，不为求长生仙籍，只愿拼一条残命爬上去当面问玉帝一句——为何不肯落半寸雨？我撑过了石林、撑过了炎火，终究折在这片雪亭里。只剩一缕残魂守着火盆，盼着真有不怕天规的后来者，替我上去看看……天上，到底冷不冷。",
+          "mood": "Melancholic",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n_sq",
+          "speaker": "霜客",
+          "speakerTitle": "止步寒峰的求雨人",
+          "text": "崖边老雪松的枝桠上，卡着我当年写给故乡与天庭的求雨玉简，早被厚雪埋死了。大圣挥棍震落积雪便能取回；冰帘支路另凝有两份玄峰冰露，正好带去丹庭配火砂炼丹。",
+          "mood": "Hopeful",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "这简俺一定替你震下来，连同你的话一起带上去。",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T5_MET_WANDERER",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t5_wanderer_sq_done",
+      "npcId": "npc_t5_frost_wanderer",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "霜客",
+          "speakerTitle": "止步寒峰的求雨人",
+          "text": "玉简重见天日，墨字竟还未散……大圣，我走不完上面那四重了。冰露与这缕灵光赠你——若是哪日你真站到了南天门前，替我问一句，这苍生三年的旱，天上究竟听见没有。",
+          "mood": "Peaceful",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "放心。这笔账，俺老孙替你一并上去问清楚！（交付：寒松震雪）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "SQ_NH_Z5_01",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t6_sage_intro",
+      "npcId": "npc_t6_thunder_sage",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "震虚",
+          "speakerTitle": "辞官观雷散仙",
+          "text": "慢着！此处乃悬圃之巅「雷泽罡风」，雷部特设双柱天罡阵封锁高空——莫说你此刻神通尚受古禁压制，纵使全盛驾云闯入，也要被这无情紫电劈落尘埃！",
+          "mood": "Focused",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "哼，好霸道的雷阵！前头双柱引雷台立着两尊雷纹石傀，而外侧乌云偏坛里还传出震天雷吼，听着像一头独脚巨兽——那又是何方妖物？",
+          "mood": "Alert",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "震虚",
+          "speakerTitle": "辞官观雷散仙",
+          "text": "主路拦关的是雷部铸造的「雷纹石傀」，只要先在西侧这座后天八卦石盘上，依「北坎 → 东震 → 南离 → 西兑」四正之序踩亮导雷卦位、将紫电导入大地泄压，石傀的护体雷盾便会立解，大圣趁机破门启台即可穿云上天！至于外侧偏坛蛰伏的那头独足青牛「夔影」，乃东海神兽雷影，怀着至纯天雷古芯——不挡登天主路，大圣若欲取其雷芯合铸奇宝，务必泄雷之后再赴偏坛一战！",
+          "mood": "Instructing",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "道长既通雷部阵法，怎会反过来教俺老孙拆雷阵？",
+              "nextNodeId": "n_lore",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T6_MET_SAGE",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            },
+            {
+              "label": "路旁那株焦黑雷击枯木看着有些古怪？（接支线：雷击枯木取雷芯）",
+              "nextNodeId": "n_sq",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z6_01",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z6_01",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "北坎、东震、南离、西兑——记下了，看俺泄雷破门！",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T6_MET_SAGE",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_lore",
+          "speaker": "震虚",
+          "speakerTitle": "辞官观雷散仙",
+          "text": "贫道昔年原是雷部司阵小吏。三百年前亲眼看着天罡阵活活劈死了两位只为求雨的凡人，心里那根弦便断了。于是辞去仙箓，隐于此地耗一甲子推演卸雷卦法。天威并非不可撼，只是世人跪得太久，忘了九霄惊雷劈下来，终究也要落回尘土里！过了第六重穿云升降台，便能冲破百丈雷云，真正踏入「上三重 · 上天」。",
+          "mood": "Awed",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n_sq",
+          "speaker": "震虚",
+          "speakerTitle": "辞官观雷散仙",
+          "text": "那株枯木挨了千年紫电不腐，树芯凝成一截「天雷芯木」。贫道劈它不开，大圣只需三记重棍破开焦壳取芯交予贫道稳固八卦阵眼，贫道愿以灵光与凝神丹相谢。",
+          "mood": "Eager",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "顺手三棒劈了便是。",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_T6_MET_SAGE",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t6_sage_sq_done",
+      "npcId": "npc_t6_thunder_sage",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "震虚",
+          "speakerTitle": "辞官观雷散仙",
+          "text": "好纯正的天雷芯木，连罗盘指针都在颤鸣！此物足保八卦泄雷台百年不坏。这些凝神丹与灵光大圣拿好——去吧，把这百丈黑云给贫道撞出个晴空来！",
+          "mood": "Pleased",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "多谢道长借势！（交付：雷击枯木取雷芯）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "SQ_NH_Z6_01",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_z7_keeper_intro",
+      "npcId": "npc_z7_jade_keeper",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "云袖",
+          "speakerTitle": "玉槛丹庭旧仆",
+          "text": "云海尽伏于足下，雷声已远在脚底。三百年前曾有两位浑身焦伤的凡人爬进这扇真圆月洞，自那以后……能站在这玉槛瑶台前的，你是头一个。",
+          "mood": "Calm",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "好一座清冷白玉庭！姐姐便是青囊小道童口中的云袖姑姑罢？他托俺报个平安，说索桥已修稳，灵草也采齐了。这月洞门后，便是天庭地界了？",
+          "mood": "Curious",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "云袖",
+          "speakerTitle": "玉槛丹庭旧仆",
+          "text": "青囊那孩子倒是信得过人——他原是当年在石林断后那位医者的遗孤，奴家收在身边教他认草。穿过月洞便是九井玉台，自这第七重起已是天庭外围门户，先遣巡阶天兵已持戟列阵。刚才听路过仙娥低语，瑶池又在核对今年蟠桃盛会的请柬名册了……天庭的旧规森严得很，不在名册上的人，哪怕踏破九重，也只配吃闭门羹。开战前若需整备，右侧白玉丹炉火候正稳；若你日后凑齐四秘境异兽的灵髓与赤冶老匠的宣花古铁，奴家还能助你在此炉纳灵合铸奇宝【宣花聚灵葫芦】。",
+          "mood": "Graceful",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "俺身上正带着石林灵草，请姑姑教俺开炉炼丹！（接支线：白玉炉初炼回元）",
+              "nextNodeId": "n_alchemy",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z7_01",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z7_01",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "月洞背面那尊铜盘有何玄机？（接支线：映月破虚龛）",
+              "nextNodeId": "n_mirror",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_Z7_02",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_Z7_02",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "前往白玉丹炉开炉炼丹",
+              "nextNodeId": "",
+              "actionType": "OpenAlchemy",
+              "actionParam": "Z7_A03_AlchemyCourt",
+              "conditionFlag": "FLAG_SQ_NH_Z7_01_DONE",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            },
+            {
+              "label": "蟠桃名册？哼，俺老孙倒要见识见识前头巡阶天兵的本事！",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_Z7_MET_KEEPER",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_alchemy",
+          "speaker": "云袖",
+          "speakerTitle": "玉槛丹庭旧仆",
+          "text": "当年奴家便是因为私开这口炉，炼回元丹救了那两位凡人，才被削去瑶池仙籍。药柜里尚留一盏云露，取两株石林灵草配一盏云露入炉，三息便成——仙丹若只锁在锦匣里给不病不死的尊神佐酒，倒不如救一个肯往高处走的人。",
+          "mood": "Gentle",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "说得好！俺这就去开炉试手。",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_Z7_MET_KEEPER",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_mirror",
+          "speaker": "云袖",
+          "speakerTitle": "玉槛丹庭旧仆",
+          "text": "那是「映月铜盘」。将镜面转正、令清辉穿过月洞圆心，玉台石壁里封存的一座旧玉匣便会现身。",
+          "mood": "Mysterious",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "有趣，俺去转转看。",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_Z7_MET_KEEPER",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_z7_keeper_sq_done",
+      "npcId": "npc_z7_jade_keeper",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "云袖",
+          "speakerTitle": "玉槛丹庭旧仆",
+          "text": "丹香清正，火候竟拿捏得如此沉稳。青囊没看走眼！带着这颗回元丹往前走吧——第八重天街朱廊里，老史官墨尘还在等着有人替他拼回九页被抹去的真史。",
+          "mood": "Pleased",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "谢姑姑成全！（交付：白玉炉初炼回元）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "SQ_NH_Z7_01",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t8_chronicler_intro",
+      "npcId": "npc_t8_chronicler",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "墨尘",
+          "speakerTitle": "九门记碑史官",
+          "text": "青瓦朱廊，桃花落肩……在下掌九门记碑三千载，受敕令将历代凭双脚走上来的凡灵与旧仙尽数涂墨销名，一概以「妖邪犯禁，伏诛」六字蔽之。直到今日，总算亲眼见着一位连天兵都拦不住的活人走进了八角亭。",
+          "mood": "Scholarly",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "涂黑名册、篡改旧史？好手段，跟地府那本破生死簿倒是一脉相承！老先生，隔着朱廊俺已望见第九重双阙高台，上面守门的是谁？",
+          "mood": "Eager",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "墨尘",
+          "speakerTitle": "九门记碑史官",
+          "text": "乃是奉托塔天王军令、镇守南天门外千载的天庭先锋——「巨灵神」！身逾四丈八尺，手抡宣花开山巨斧，力可裂山。大圣莫以为天庭里全是顺民：百年前也有两位不服天命的少年，一个削骨还父、闹翻东海，如今却披上了天庭最亮的红甲；一个劈山救母、听调不听宣，独守灌江口不肯踏进凌霄半步。在下生性怯懦，不敢当殿抗旨，唯将真史拆作九卷《九门断史》散埋九重——你若集齐九卷交予在下合璧，在下便为你揭开巨灵神藏在石缝里三百年的秘密！",
+          "mood": "Earnest",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "这八角亭檐上的鎏金编铃有何讲究？",
+              "nextNodeId": "n_chime",
+              "actionType": "None",
+              "actionParam": "",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            },
+            {
+              "label": "九卷被抹去的真史，俺老孙替你一页页捡回来！（接收集任务：九门天书残卷）",
+              "nextNodeId": "",
+              "actionType": "AcceptQuest",
+              "actionParam": "SQ_NH_BOOK_ALL",
+              "conditionFlag": "",
+              "conditionQuestId": "SQ_NH_BOOK_ALL",
+              "conditionQuestState": "NotStarted"
+            },
+            {
+              "label": "削骨的少年，劈山的孤将……哼，且先去中亭望望双阙！",
+              "nextNodeId": "",
+              "actionType": "Close",
+              "actionParam": "",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        },
+        {
+          "nodeId": "n_chime",
+          "speaker": "墨尘",
+          "speakerTitle": "九门记碑史官",
+          "text": "那是昔年迎宾旧铃，旁侧案角还丢着一枚巡阶天兵落下的青铜马铃——听他们窃窃私语，说太白老星君正拟招安文书，多半打算封个御马监不入流小吏哄着大圣呢。呵呵，恶战之前，不妨轻敲一记编铃，赏一场朱廊桃花雨，顺顺胸口这股气。",
+          "mood": "Warm",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        }
+      ]
+    },
+    {
+      "id": "dlg_t8_chronicler_book_done",
+      "npcId": "npc_t8_chronicler",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "墨尘",
+          "speakerTitle": "九门记碑史官",
+          "text": "九卷合璧！三百年前那些被涂黑的名字，终于重新拼回青天之下了！大圣请看这第九卷落款——竟盖着巨灵神自己的先锋大印！三百年前他在双阙斩杀最后一名求雨凡人后彻夜难眠，竟亲手将自己宣花大斧「凤穿花」三连重劈后斧刃沉地三息、斧柄中段最脆的破绽刻进石隙，留字说「若真有盖世豪杰破吾斧势，不必留情，替吾进去看看」！这根精良盘龙棍与两缕灵光一并赠你——去赴他三百年的约吧！",
+          "mood": "Triumphant",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "好一条铁骨汉子！多谢史官，俺这便登台！（交付：九门天书残卷）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "SQ_NH_BOOK_ALL",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t9_julingshen_confront",
+      "npcId": "npc_t9_julingshen",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "巨灵神",
+          "speakerTitle": "天庭镇门先锋大将",
+          "text": "来者止步！吾乃托塔天王麾下先锋巨灵神！冥司十王表文已呈灵霄，南天门奉旨戒严。三百年前吾在此地拦下最后一位走上九重的人，今日倒等来一只闯过冰雪雷霆、满身不屈火气的石猴。吾生来只识「守门」二字，绝不放水——你若想踏出双阙、替那些无名魂魄进去看看，先接得住吾这柄宣花开山巨斧再说！",
+          "mood": "Majestic",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "好个顶天立地的巨将，倒比下头那些只会涂改账本的鼠辈像样得多！你既守你的道，俺老孙便砸俺的门——棒名如意，斧号宣花，来战！",
+          "mood": "Fierce",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "拔棒迎战！",
+              "nextNodeId": "",
+              "actionType": "SetFlag",
+              "actionParam": "FLAG_JULINGSHEN_FIGHT_STARTED",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_t9_envoy_epilogue",
+      "npcId": "npc_t9_taibai_envoy",
+      "nodes": [
+        {
+          "nodeId": "n1",
+          "speaker": "引路星官",
+          "speakerTitle": "南天门外候诏仙使",
+          "text": "宣花斧折，九门古禁应声瓦解——连脚下沉寂千年的九重星灯都随你一并亮起来了。大圣，恭喜本命筋斗云重归于身。",
+          "mood": "Serene",
+          "voicePath": "",
+          "nextNodeId": "n2",
+          "choices": []
+        },
+        {
+          "nodeId": "n2",
+          "speaker": "孙悟空",
+          "speakerTitle": "美猴王",
+          "text": "哈哈，脚底这股踏云破风的轻快劲儿总算回来了！原想着破了禁便回花果山归体大睡……可这一路走过九重风雪，云海尽头那座碧沉沉、明幌幌的琉璃大牌坊，便是南天门罢？",
+          "mood": "Elated",
+          "voicePath": "",
+          "nextNodeId": "n3",
+          "choices": []
+        },
+        {
+          "nodeId": "n3",
+          "speaker": "引路星官",
+          "speakerTitle": "南天门外候诏仙使",
+          "text": "正是三十三天南天门。十殿冥王的状表已呈玉帝，太白星君正力排众议、拟以招安相请，已在门内候驾多时。只是老朽多嘴一句：门内金碧辉煌，规矩却比外头这九重风雪更冷——巨灵神方才临退时托老朽转告大圣，莫让他们把你写进那本名册里。如今筋斗云既已重归，大圣不妨先纵云回访下三重孤峰与四方秘境；待整备既妥，便随老朽入南天门，亲手叩开天庭大幕！",
+          "mood": "Respectful",
+          "voicePath": "",
+          "nextNodeId": "",
+          "choices": [
+            {
+              "label": "规矩？南天门，俺老孙记下了！（完成：阊阖破禁）",
+              "nextNodeId": "",
+              "actionType": "CompleteQuest",
+              "actionParam": "MQ_NH_09",
+              "conditionFlag": "",
+              "conditionQuestId": "",
+              "conditionQuestState": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

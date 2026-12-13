@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-04-v2",
+  "extensibleNotes": "九重天生态重构版（v2）：① 彻底移除下三重阴兵/勾死人（归还地府专属），改用古道石傀+昆仑灵兽；② 精选 4 只《山海经》异兽置于各重偏路秘境作为可选彩蛋 Boss（初见可跳过、通关驾筋斗云可回访，击败得特殊奖励与成就）；③ 上三重（7–8重）切入天庭先遣巡阶天兵/金甲仙卫，自然铺垫第 9 重唯一主线终局 Boss 巨灵神，出双阙直抵南天门。100% 兼容 BestiaryCatalog.cs。",
+  "legacyReplacementMap": [
+    {
+      "legacyName": "巫鹰",
+      "newMonsterId": "MON_JULINGSHEN_BOSS",
+      "newDisplayName": "巨灵神",
+      "note": "九重天唯一必打终局 Boss（原著第四回单持宣花大板斧天庭先锋大将；增长天王等留至南天门后天庭大世界）"
+    },
+    {
+      "legacyName": "乌鸦",
+      "newMonsterId": "MON_QINYUAN",
+      "newDisplayName": "钦原",
+      "note": "全线飞行小怪，替换 crow_rigged.fbx 设定与命名"
+    }
+  ],
+  "monsters": [
+    {
+      "id": "MON_STONE_CONSTRUCT",
+      "name": "古道石傀",
+      "title": "下三重守阶石卫",
+      "tierRole": "Mob",
+      "zones": [
+        "NH_Z1_PineGate",
+        "NH_Z2_KarstBridge"
+      ],
+      "sourceBook": "原创昆仑登天古道石雕守卫（取代下三重阴兵/勾死人，与地府彻底区隔）",
+      "sourceQuote": "古阶千载无人行，唯苔石古傀应灵而醒。",
+      "quoteVerified": true,
+      "visualDirection": "高约 2.0 米的风化青灰玄武岩雕像石卫，关节石缝渗出微弱玉青灵光，肩腰缠暗铜符带，表面覆山崖青苔，手持厚重风化石戟，沉稳古朴绝非阴间鬼卒。",
+      "heightM": 2.0,
+      "combatRole": "下三重基础近战步兵（持石戟/持石盾两型），用于第 1–2 重教学普攻连段、闪避与重击破架。",
+      "moves": [
+        "石戟竖劈",
+        "石盾前撞",
+        "裂石横扫"
+      ],
+      "weakness": "蓄力重击可震裂石甲触发硬直",
+      "drops": [
+        {
+          "itemId": 1,
+          "chance": 0.25,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ],
+      "essenceReward": 18,
+      "ext": [
+        { "key": "aiArchetype", "value": "MeleeGrunt" },
+        { "key": "isOptional", "value": "false" }
+      ]
+    },
+    {
+      "id": "MON_QINYUAN",
+      "name": "钦原",
+      "title": "昆仑毒蜂鸟",
+      "tierRole": "Mob",
+      "zones": [
+        "NH_Z1_PineGate",
+        "NH_Z2_KarstBridge",
+        "NH_Z3_JianmuForest",
+        "NH_Z4_FlameBeacon",
+        "NH_Z6_ThunderMarsh"
+      ],
+      "sourceBook": "《山海经·西山经》",
+      "sourceQuote": "有鸟焉，其状如蜂，大如鸳鸯，名曰钦原，蠚鸟兽则死，蠚木则枯。",
+      "quoteVerified": true,
+      "visualDirection": "翼展约 1.4 米的猛禽与胡蜂混合古兽：暗褐金属光泽羽翅、细长蜂腰、尾部带青黑倒钩毒刺、琥珀复眼，盘旋在崖边古树与石峰间。",
+      "heightM": 0.95,
+      "combatRole": "替代旧版乌鸦的全线飞行小怪：成群盘旋、亮尾预警后斜向俯冲蜇击，俯冲落低后留出棍击反打与击落窗口。",
+      "moves": [
+        "盘旋锁定",
+        "毒尾俯冲（落地停顿 0.8s）",
+        "低空毒刺散射"
+      ],
+      "weakness": "俯冲收招极易被挑空或重击击落倒地",
+      "drops": [
+        {
+          "itemId": 91,
+          "chance": 0.3,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ],
+      "essenceReward": 20,
+      "ext": [
+        { "key": "aiArchetype", "value": "FlyingSwoop" },
+        { "key": "replaces", "value": "crow_rigged" },
+        { "key": "isOptional", "value": "false" }
+      ]
+    },
+    {
+      "id": "MON_TULOU",
+      "name": "土蝼",
+      "title": "昆仑四角凶兽",
+      "tierRole": "Mob",
+      "zones": [
+        "NH_Z2_KarstBridge",
+        "NH_Z3_JianmuForest"
+      ],
+      "sourceBook": "《山海经·西山经》",
+      "sourceQuote": "有兽焉，其状如羊而四角，名曰土蝼，是食人。",
+      "quoteVerified": true,
+      "visualDirection": "肩高约 1.5 米的粗壮岩羊巨兽，四只盘曲黑褐粗角如枯铁，背披厚重灰褐长毛与碎岩结痂，蹄踏青石火花四溅。",
+      "heightM": 1.65,
+      "combatRole": "第 2–3 重主路重装冲撞怪：蓄力刨蹄后沿石阶直线冲锋，诱其撞崖壁可触发 2.5s 撞晕。",
+      "moves": [
+        "刨蹄直线冲撞",
+        "四角上挑",
+        "前蹄震地"
+      ],
+      "weakness": "诱使其撞崖壁触发 2.5s 眩晕",
+      "drops": [
+        {
+          "itemId": 91,
+          "chance": 0.4,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ],
+      "essenceReward": 32,
+      "ext": [
+        { "key": "aiArchetype", "value": "HeavyCharger" },
+        { "key": "isOptional", "value": "false" }
+      ]
+    },
+    {
+      "id": "MON_FLAME_CONSTRUCT",
+      "name": "炎岩傀",
+      "title": "炎火之山熔岩石卫",
+      "tierRole": "Mob",
+      "zones": [
+        "NH_Z4_FlameBeacon"
+      ],
+      "sourceBook": "原创炎火之山火山岩构装守卫",
+      "sourceQuote": "炎火烽台千载炙烤，玄岩凝火自生灵性。",
+      "quoteVerified": true,
+      "visualDirection": "高约 2.1 米的焦黑玄武岩巨傀，石甲裂隙透出暗红余烬微光，持焦铁重锤或火盆长斧。",
+      "heightM": 2.1,
+      "combatRole": "第四重主路常驻敌人：缓慢重击附带小范围余烬震荡，不卡主路，节奏硬朗。",
+      "moves": [
+        "余烬重砸",
+        "熔岩横挥",
+        "火石前踏"
+      ],
+      "weakness": "收招极慢，侧闪绕背即可连段输出",
+      "drops": [
+        {
+          "itemId": 201,
+          "chance": 0.35,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ],
+      "essenceReward": 38,
+      "ext": [
+        { "key": "aiArchetype", "value": "MeleeHeavy" },
+        { "key": "isOptional", "value": "false" }
+      ]
+    },
+    {
+      "id": "MON_FROST_CONSTRUCT",
+      "name": "寒岩傀",
+      "title": "寒峰冰阶石卫",
+      "tierRole": "Mob",
+      "zones": [
+        "NH_Z5_FrostPeak"
+      ],
+      "sourceBook": "原创寒峰覆霜古石卫",
+      "sourceQuote": "寒峰风雪覆古石，凝霜结甲守冰阶。",
+      "quoteVerified": true,
+      "visualDirection": "高约 2.15 米的覆霜青灰石卫，肩臂凝结粗粝淡蓝玄冰棱刺，胸口嵌冷白寒石，动作沉稳带霜雾。",
+      "heightM": 2.15,
+      "combatRole": "第五重冰帘暗阶主路守卫（第五重不设 Boss，留作氛围与解谜喘息段）：重击连续打碎冰臂护甲即可快速击溃。",
+      "moves": [
+        "寒霜盾冲",
+        "冰棱砸地",
+        "雪雾横扫"
+      ],
+      "weakness": "重击破冰甲后受击硬直极长",
+      "drops": [
+        {
+          "itemId": 202,
+          "chance": 0.4,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ],
+      "essenceReward": 42,
+      "ext": [
+        { "key": "aiArchetype", "value": "MeleeHeavy" },
+        { "key": "isOptional", "value": "false" }
+      ]
+    },
+    {
+      "id": "MON_THUNDER_CONSTRUCT",
+      "name": "雷纹石傀",
+      "title": "雷泽引雷古卫",
+      "tierRole": "Mob",
+      "zones": [
+        "NH_Z6_ThunderMarsh"
+      ],
+      "sourceBook": "原创雷泽铜纹古石卫",
+      "sourceQuote": "八卦台周铜纹引电，古卫借雷气巡行。",
+      "quoteVerified": true,
+      "visualDirection": "高约 2.15 米、嵌满暗铜雷纹与避雷石环的古卫，武器尖端跳动细微银青电弧。",
+      "heightM": 2.15,
+      "combatRole": "第六重八卦台外围巡守小怪：攻击附带短距雷弧，借八卦泄压或闪避反击即可清理。",
+      "moves": [
+        "引雷直刺",
+        "雷环震击",
+        "铜戟连扫"
+      ],
+      "weakness": "精准闪避雷刺后可打断其蓄电",
+      "drops": [
+        {
+          "itemId": 203,
+          "chance": 0.3,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ],
+      "essenceReward": 48,
+      "ext": [
+        { "key": "aiArchetype", "value": "MeleeMidChain" },
+        { "key": "isOptional", "value": "false" }
+      ]
+    },
+    {
+      "id": "MON_CELESTIAL_GUARD",
+      "name": "巡阶天兵",
+      "title": "天庭先遣巡阶卫",
+      "tierRole": "Mob",
+      "zones": [
+        "NH_Z7_JadeCourt",
+        "NH_Z8_VermilionGallery"
+      ],
+      "sourceBook": "《西游记》第四回（天庭巡防天兵）",
+      "sourceQuote": "南天门外天丁力士，金甲执戟巡防云阶。",
+      "quoteVerified": true,
+      "visualDirection": "身高约 1.95 米的唐宋写实天庭先遣兵卒：哑金青铜山文札甲、朱红战带与红缨盔、古铜长戟与圆盾，造型与第 9 重巨灵神一脉相承，标志玩家已踏入天庭门户。",
+      "heightM": 1.95,
+      "combatRole": "第 7–8 重主路主力天兵：枪盾配合有序、招式规整有章法，彻底将画风从荒山异兽过渡到庄严天庭军阵。",
+      "moves": [
+        "长戟突刺",
+        "持盾格挡反推",
+        "双兵交叉合刺"
+      ],
+      "weakness": "重击破盾或精准闪避突刺",
+      "drops": [
+        {
+          "itemId": 2,
+          "chance": 0.25,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ],
+      "essenceReward": 55,
+      "ext": [
+        { "key": "aiArchetype", "value": "CelestialSoldier" },
+        { "key": "isOptional", "value": "false" }
+      ]
+    },
+    {
+      "id": "MON_CELESTIAL_ELITE",
+      "name": "金甲仙卫",
+      "title": "天街值阶精锐",
+      "tierRole": "Mob",
+      "zones": [
+        "NH_Z8_VermilionGallery"
+      ],
+      "sourceBook": "《西游记》第四回（南天门外精锐天丁）",
+      "sourceQuote": "金甲重盔立云阙，长戟如林护天街。",
+      "quoteVerified": true,
+      "visualDirection": "身高约 2.15 米的高阶天庭重甲卫士：暗金饕餮肩甲、朱红战袍披风、双手重长戈，站姿威严如唐宋神将雕塑。",
+      "heightM": 2.15,
+      "combatRole": "第 8 重朱廊冲天大阶精锐守卫（2 名，无冗余 Boss 拖沓）：为第 9 重巨灵神战做节奏预热。",
+      "moves": [
+        "重戈二连斜劈",
+        "踏步裂地直戳",
+        "金甲霸体横扫"
+      ],
+      "weakness": "二连劈后收戈空隙大，可重砸打断",
+      "drops": [
+        {
+          "itemId": 3,
+          "chance": 0.4,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ],
+      "essenceReward": 75,
+      "ext": [
+        { "key": "aiArchetype", "value": "CelestialElite" },
+        { "key": "isOptional", "value": "false" }
+      ]
+    },
+    {
+      "id": "MON_TULOU_ALPHA",
+      "name": "苍角土蝼首",
+      "title": "石林断崖秘境霸主",
+      "tierRole": "MiniBoss",
+      "zones": [
+        "NH_Z2_KarstBridge"
+      ],
+      "sourceBook": "《山海经·西山经》（土蝼精英首领 · 可选秘境彩蛋）",
+      "sourceQuote": "其状如羊而四角，名曰土蝼，是食人。",
+      "quoteVerified": true,
+      "visualDirection": "肩高 2.4 米的巨型岩羊头领，四根巨角缠绕风化苔藓与断索残链，额间有石纹骨甲。",
+      "heightM": 2.5,
+      "combatRole": "【可选秘境彩蛋 Boss ①】藏在第二重断索桥侧边崖窟，不挡主路！初见可绕过，随时可回头挑战，诱其撞壁触发 2.5s 撞晕破防。",
+      "moves": [
+        "震岩狂冲",
+        "回旋四连顶",
+        "裂地踏震（触发头顶碎石预警）"
+      ],
+      "weakness": "诱使其撞击岩壁触发 2.5s 眩晕破防",
+      "drops": [
+        {
+          "itemId": 11,
+          "chance": 1.0,
+          "minCount": 1,
+          "maxCount": 1
+        },
+        {
+          "itemId": 401,
+          "chance": 1.0,
+          "minCount": 2,
+          "maxCount": 2
+        }
+      ],
+      "essenceReward": 180,
+      "ext": [
+        { "key": "aiArchetype", "value": "MiniBossCharger" },
+        { "key": "isOptional", "value": "true" },
+        { "key": "secretAreaAnchor", "value": "T2_A07_SecretTulouCave" },
+        { "key": "achievementId", "value": "ACH_NH_OPT_TULOU" },
+        { "key": "achievementTitle", "value": "石林驯角" },
+        { "key": "specialRewardNote", "value": "镔铁棍 + 灵光×2 + 成就《石林驯角》" }
+      ]
+    },
+    {
+      "id": "MON_QINYUAN_MATRIARCH",
+      "name": "玄尾钦原王",
+      "title": "建木高冠秘境巢主",
+      "tierRole": "MiniBoss",
+      "zones": [
+        "NH_Z3_JianmuForest"
+      ],
+      "sourceBook": "《山海经·西山经》（钦原变体 · 可选秘境彩蛋）",
+      "sourceQuote": "蠚鸟兽则死，蠚木则枯（盘踞枯萎的建木高冠毒巢）。",
+      "quoteVerified": true,
+      "visualDirection": "翼展 3.6 米的巨型钦原母兽，翅缘覆青绿腐木苔藓，尾针泛暗青微光，腹下悬挂半透明枯木毒囊。",
+      "heightM": 2.4,
+      "combatRole": "【可选秘境彩蛋 Boss ②】盘踞建木古林主路之外的高冠毒巢，初见从树下主路可安全掠过；通关拿到筋斗云后飞回树冠挑战尤为畅快。",
+      "moves": [
+        "双翼狂风（吹落周围树叶）",
+        "三连俯冲蜇刺",
+        "枯木毒雾圈",
+        "巢群呼唤"
+      ],
+      "weakness": "重砸或上挑打碎毒囊后坠地倒地",
+      "drops": [
+        {
+          "itemId": 31,
+          "chance": 1.0,
+          "minCount": 1,
+          "maxCount": 1
+        },
+        {
+          "itemId": 401,
+          "chance": 1.0,
+          "minCount": 2,
+          "maxCount": 2
+        }
+      ],
+      "essenceReward": 220,
+      "ext": [
+        { "key": "aiArchetype", "value": "MiniBossAerial" },
+        { "key": "isOptional", "value": "true" },
+        { "key": "secretAreaAnchor", "value": "Z3_A07_SecretCanopyNest" },
+        { "key": "achievementId", "value": "ACH_NH_OPT_QINYUAN" },
+        { "key": "achievementTitle", "value": "建木清毒" },
+        { "key": "specialRewardNote", "value": "青木护符 + 灵光×2 + 成就《建木清毒》" }
+      ]
+    },
+    {
+      "id": "MON_BIFANG_WARDEN",
+      "name": "炎山火灵 · 毕方影",
+      "title": "炎火暗炉秘境异兽",
+      "tierRole": "MiniBoss",
+      "zones": [
+        "NH_Z4_FlameBeacon"
+      ],
+      "sourceBook": "《山海经·西山经》（章莪之山毕方 · 可选秘境彩蛋）",
+      "sourceQuote": "有鸟焉，其状如鹤，一足，赤文青质而白喙，名曰毕方，其鸣自叫也，见则其邑有讹火。",
+      "quoteVerified": true,
+      "visualDirection": "高约 3.2 米的单足巨鹤灵兽，苍青羽色绘赤红火纹、象牙白长喙，足踏暗红余烬气旋，振翅溅起火星。",
+      "heightM": 3.2,
+      "combatRole": "【可选秘境彩蛋 Boss ③】栖息在第四重偏离主路的熔岩暗炉台，不挡登天主线；操控余烬引爆地裂，击败可得珍贵火砂与灵光。",
+      "moves": [
+        "白喙穿刺",
+        "讹火引燃（顺序引爆地面裂隙）",
+        "单足旋风火羽"
+      ],
+      "weakness": "火缝熄灭间隙防御大开",
+      "drops": [
+        {
+          "itemId": 201,
+          "chance": 1.0,
+          "minCount": 3,
+          "maxCount": 3
+        },
+        {
+          "itemId": 401,
+          "chance": 1.0,
+          "minCount": 2,
+          "maxCount": 2
+        }
+      ],
+      "essenceReward": 260,
+      "ext": [
+        { "key": "aiArchetype", "value": "MiniBossFireRanged" },
+        { "key": "isOptional", "value": "true" },
+        { "key": "secretAreaAnchor", "value": "T4_A07_SecretLavaFurnace" },
+        { "key": "achievementId", "value": "ACH_NH_OPT_BIFANG" },
+        { "key": "achievementTitle", "value": "熄讹火" },
+        { "key": "specialRewardNote", "value": "炽焰火砂×3 + 灵光×2 + 成就《熄讹火》" }
+      ]
+    },
+    {
+      "id": "MON_KUI_THUNDER",
+      "name": "夔影 · 雷泽巨兽",
+      "title": "雷云偏坛秘境神兽",
+      "tierRole": "MiniBoss",
+      "zones": [
+        "NH_Z6_ThunderMarsh"
+      ],
+      "sourceBook": "《山海经·大荒东经》（东海流波山夔 · 可选秘境彩蛋）",
+      "sourceQuote": "其上有兽，状如牛，苍身而无角，一足，出入水则必风雨，其光如日月，其声如雷，其名为夔。",
+      "quoteVerified": true,
+      "visualDirection": "高约 3.8 米的苍青独足神牛巨兽，无角厚颅、身披乌云状电弧纹路、足踏石台便引雷鸣，背脊嵌古铜导雷石环。",
+      "heightM": 3.8,
+      "combatRole": "【可选秘境彩蛋 Boss ④】蛰伏在第六重八卦台外侧的古雷云偏坛，不卡主路；借周边导雷桩卸去雷盾后可展开爽快高难对决。",
+      "moves": [
+        "独足震雷",
+        "雷光日月闪（高亮前摇需背身/躲柱后）",
+        "连环落雷阵"
+      ],
+      "weakness": "引雷卸盾后胸腹易伤",
+      "drops": [
+        {
+          "itemId": 203,
+          "chance": 1.0,
+          "minCount": 2,
+          "maxCount": 2
+        },
+        {
+          "itemId": 32,
+          "chance": 1.0,
+          "minCount": 1,
+          "maxCount": 1
+        },
+        {
+          "itemId": 401,
+          "chance": 1.0,
+          "minCount": 3,
+          "maxCount": 3
+        }
+      ],
+      "essenceReward": 320,
+      "ext": [
+        { "key": "aiArchetype", "value": "MiniBossThunder" },
+        { "key": "isOptional", "value": "true" },
+        { "key": "secretAreaAnchor", "value": "T6_A06_SecretThunderAltar" },
+        { "key": "achievementId", "value": "ACH_NH_OPT_KUI" },
+        { "key": "achievementTitle", "value": "雷泽伏夔" },
+        { "key": "specialRewardNote", "value": "天雷芯木×2 + 玉符 + 灵光×3 + 成就《雷泽伏夔》" }
+      ]
+    },
+    {
+      "id": "MON_JULINGSHEN_BOSS",
+      "name": "巨灵神",
+      "title": "天庭镇门先锋大将",
+      "tierRole": "FinalBoss",
+      "zones": [
+        "NH_Z9_ChangheGate"
+      ],
+      "sourceBook": "《西游记》第四回",
+      "sourceQuote": "托塔天王点起三军，著巨灵神为先锋……巨灵神得令，结束整齐，抡著宣花斧……棒名如意，斧号宣花。",
+      "quoteVerified": true,
+      "visualDirection": "身高约 4.8 米的唐宋神将雕塑风魁梧天将：青铜玄铁山文重甲、暗金凤翅兜鍪与红缨、云纹兽首肩甲、朱红战带与披帛，双手紧握巨型玄铁鎏金《宣花开山大板斧》（严格按原著单柄宣花大斧，绝不用双锤，与第九重夕阳双阙华表气势浑然一体）。",
+      "heightM": 4.8,
+      "combatRole": "【九重天唯一必打终局 Boss】彻底取代巫鹰，二阶段人形巨神武斗：一阶段大开大合的宣花斧劈砍、横扫与踏地裂岩波；二阶段“开山镇岳”蓄力引云海罡风附斧（若集齐九卷天书残页，墨尘会提前点破其蓄力斧柄空门，重砸打断触发 4 秒大破防，呼应原著“轻轻一棒把宣花斧柄打为两截”）。击败后九重古禁彻底瓦解、筋斗云重归，推开双阙直面南天门！",
+      "moves": [
+        "【一阶段】宣花开山劈（竖劈大前摇，闪避后大反打窗）",
+        "【一阶段】横扫千军（宽幅旋斩，可后撤或跃起躲避）",
+        "【一阶段】镇岳踏地（震出碎石冲击环）",
+        "【二阶段】凤穿花三连斩（呼应原著“斧来犹似凤穿花”）",
+        "【二阶段】罡风裂云斧（远程弧形风刃）",
+        "【二阶段】巨灵镇门斩（终极大招蓄力，重砸打断斧柄破防）"
+      ],
+      "weakness": "二阶段大招蓄力或三连斩收招时斧身沉重滞地，重砸直击斧柄/胸口可触发 4 秒大硬直",
+      "drops": [
+        {
+          "itemId": 91,
+          "chance": 1.0,
+          "minCount": 5,
+          "maxCount": 5
+        },
+        {
+          "itemId": 401,
+          "chance": 1.0,
+          "minCount": 3,
+          "maxCount": 3
+        }
+      ],
+      "essenceReward": 600,
+      "ext": [
+        { "key": "aiArchetype", "value": "FinalBossGiantVanguard" },
+        { "key": "replaces", "value": "巫鹰" },
+        { "key": "weapon", "value": "宣花大板斧（原著第四回，非双锤）" },
+        { "key": "unlockAbilityOnDefeat", "value": "cloudSomersault" },
+        { "key": "isOptional", "value": "false" },
+        { "key": "achievementId", "value": "ACH_NH_MAIN_JULINGSHEN" },
+        { "key": "achievementTitle", "value": "断斧破九重" }
+      ]
+    }
+  ]
+}

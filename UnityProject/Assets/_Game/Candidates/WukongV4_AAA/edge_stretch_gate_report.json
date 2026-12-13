@@ -1,0 +1,571 @@
+{
+  "max_allowed_ratio": 1.85,
+  "passes": [
+    {
+      "pass": 1,
+      "per_mesh": {
+        "Body_ChestStrap_Jade": {
+          "max_ratio": 1.016,
+          "max_len_m": 0.0686,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_InnerTrousers": {
+          "max_ratio": 7.276,
+          "max_len_m": 0.3478,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 225
+        },
+        "Body_LeopardWrap": {
+          "max_ratio": 1.685,
+          "max_len_m": 0.0554,
+          "where": "WK_V4_06_Jump_Somersault:f27",
+          "bad_verts": 0
+        },
+        "Body_OuterSkirt": {
+          "max_ratio": 3.206,
+          "max_len_m": 0.1345,
+          "where": "WK_V4_18_Ruyi_Tier3_Poxiao:f36",
+          "bad_verts": 491
+        },
+        "Body_Scarf": {
+          "max_ratio": 1.092,
+          "max_len_m": 0.0577,
+          "where": "WK_V4_21_Hit_Light:f12",
+          "bad_verts": 0
+        },
+        "Body_ScarfDrape": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0591,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Body_Tail": {
+          "max_ratio": 5.545,
+          "max_len_m": 0.0702,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 52
+        },
+        "Body_Tunic": {
+          "max_ratio": 4.669,
+          "max_len_m": 0.0566,
+          "where": "WK_V4_21_Hit_Light:f12",
+          "bad_verts": 45
+        },
+        "Body_WaistSash_Ribbons": {
+          "max_ratio": 2.622,
+          "max_len_m": 0.076,
+          "where": "WK_V4_06_Jump_Somersault:f27",
+          "bad_verts": 169
+        },
+        "Wukong_Cape_Cloth": {
+          "max_ratio": 1.771,
+          "max_len_m": 0.0581,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Wukong_Head_Face": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0,
+          "where": "",
+          "bad_verts": 0
+        }
+      }
+    },
+    {
+      "pass": 2,
+      "per_mesh": {
+        "Body_ChestStrap_Jade": {
+          "max_ratio": 1.016,
+          "max_len_m": 0.0686,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_InnerTrousers": {
+          "max_ratio": 7.273,
+          "max_len_m": 0.3421,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 144
+        },
+        "Body_LeopardWrap": {
+          "max_ratio": 1.685,
+          "max_len_m": 0.0554,
+          "where": "WK_V4_06_Jump_Somersault:f27",
+          "bad_verts": 0
+        },
+        "Body_OuterSkirt": {
+          "max_ratio": 4.53,
+          "max_len_m": 0.0593,
+          "where": "WK_V4_18_Ruyi_Tier3_Poxiao:f36",
+          "bad_verts": 216
+        },
+        "Body_Scarf": {
+          "max_ratio": 1.092,
+          "max_len_m": 0.0577,
+          "where": "WK_V4_21_Hit_Light:f12",
+          "bad_verts": 0
+        },
+        "Body_ScarfDrape": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0591,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Body_Tail": {
+          "max_ratio": 1.52,
+          "max_len_m": 0.0612,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_Tunic": {
+          "max_ratio": 2.29,
+          "max_len_m": 0.0552,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 8
+        },
+        "Body_WaistSash_Ribbons": {
+          "max_ratio": 3.561,
+          "max_len_m": 0.0596,
+          "where": "WK_V4_18_Ruyi_Tier3_Poxiao:f36",
+          "bad_verts": 91
+        },
+        "Wukong_Cape_Cloth": {
+          "max_ratio": 1.771,
+          "max_len_m": 0.0581,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Wukong_Head_Face": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0,
+          "where": "",
+          "bad_verts": 0
+        }
+      }
+    },
+    {
+      "pass": 3,
+      "per_mesh": {
+        "Body_ChestStrap_Jade": {
+          "max_ratio": 1.016,
+          "max_len_m": 0.0686,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_InnerTrousers": {
+          "max_ratio": 7.403,
+          "max_len_m": 0.3482,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 120
+        },
+        "Body_LeopardWrap": {
+          "max_ratio": 1.685,
+          "max_len_m": 0.0554,
+          "where": "WK_V4_06_Jump_Somersault:f27",
+          "bad_verts": 0
+        },
+        "Body_OuterSkirt": {
+          "max_ratio": 4.472,
+          "max_len_m": 0.0626,
+          "where": "WK_V4_28_Skill_G_CloudSomersault:f48",
+          "bad_verts": 167
+        },
+        "Body_Scarf": {
+          "max_ratio": 1.092,
+          "max_len_m": 0.0577,
+          "where": "WK_V4_21_Hit_Light:f12",
+          "bad_verts": 0
+        },
+        "Body_ScarfDrape": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0591,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Body_Tail": {
+          "max_ratio": 1.52,
+          "max_len_m": 0.0612,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_Tunic": {
+          "max_ratio": 1.994,
+          "max_len_m": 0.059,
+          "where": "WK_V4_16_Ruyi_Tier1_Weilan:f10",
+          "bad_verts": 2
+        },
+        "Body_WaistSash_Ribbons": {
+          "max_ratio": 3.725,
+          "max_len_m": 0.0623,
+          "where": "WK_V4_18_Ruyi_Tier3_Poxiao:f36",
+          "bad_verts": 44
+        },
+        "Wukong_Cape_Cloth": {
+          "max_ratio": 1.771,
+          "max_len_m": 0.0581,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Wukong_Head_Face": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0,
+          "where": "",
+          "bad_verts": 0
+        }
+      }
+    },
+    {
+      "pass": 4,
+      "per_mesh": {
+        "Body_ChestStrap_Jade": {
+          "max_ratio": 1.016,
+          "max_len_m": 0.0686,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_InnerTrousers": {
+          "max_ratio": 7.465,
+          "max_len_m": 0.3511,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 114
+        },
+        "Body_LeopardWrap": {
+          "max_ratio": 1.685,
+          "max_len_m": 0.0554,
+          "where": "WK_V4_06_Jump_Somersault:f27",
+          "bad_verts": 0
+        },
+        "Body_OuterSkirt": {
+          "max_ratio": 3.678,
+          "max_len_m": 0.0663,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 122
+        },
+        "Body_Scarf": {
+          "max_ratio": 1.092,
+          "max_len_m": 0.0577,
+          "where": "WK_V4_21_Hit_Light:f12",
+          "bad_verts": 0
+        },
+        "Body_ScarfDrape": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0591,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Body_Tail": {
+          "max_ratio": 1.52,
+          "max_len_m": 0.0612,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_Tunic": {
+          "max_ratio": 1.978,
+          "max_len_m": 0.0585,
+          "where": "WK_V4_16_Ruyi_Tier1_Weilan:f10",
+          "bad_verts": 2
+        },
+        "Body_WaistSash_Ribbons": {
+          "max_ratio": 3.757,
+          "max_len_m": 0.0564,
+          "where": "WK_V4_28_Skill_G_CloudSomersault:f48",
+          "bad_verts": 43
+        },
+        "Wukong_Cape_Cloth": {
+          "max_ratio": 1.771,
+          "max_len_m": 0.0581,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Wukong_Head_Face": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0,
+          "where": "",
+          "bad_verts": 0
+        }
+      }
+    },
+    {
+      "pass": 5,
+      "per_mesh": {
+        "Body_ChestStrap_Jade": {
+          "max_ratio": 1.016,
+          "max_len_m": 0.0686,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_InnerTrousers": {
+          "max_ratio": 7.52,
+          "max_len_m": 0.3537,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 108
+        },
+        "Body_LeopardWrap": {
+          "max_ratio": 1.685,
+          "max_len_m": 0.0554,
+          "where": "WK_V4_06_Jump_Somersault:f27",
+          "bad_verts": 0
+        },
+        "Body_OuterSkirt": {
+          "max_ratio": 3.507,
+          "max_len_m": 0.0632,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 94
+        },
+        "Body_Scarf": {
+          "max_ratio": 1.092,
+          "max_len_m": 0.0577,
+          "where": "WK_V4_21_Hit_Light:f12",
+          "bad_verts": 0
+        },
+        "Body_ScarfDrape": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0591,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Body_Tail": {
+          "max_ratio": 1.52,
+          "max_len_m": 0.0612,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_Tunic": {
+          "max_ratio": 1.973,
+          "max_len_m": 0.0583,
+          "where": "WK_V4_16_Ruyi_Tier1_Weilan:f10",
+          "bad_verts": 2
+        },
+        "Body_WaistSash_Ribbons": {
+          "max_ratio": 3.361,
+          "max_len_m": 0.0562,
+          "where": "WK_V4_18_Ruyi_Tier3_Poxiao:f36",
+          "bad_verts": 26
+        },
+        "Wukong_Cape_Cloth": {
+          "max_ratio": 1.771,
+          "max_len_m": 0.0581,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Wukong_Head_Face": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0,
+          "where": "",
+          "bad_verts": 0
+        }
+      }
+    },
+    {
+      "pass": 6,
+      "per_mesh": {
+        "Body_ChestStrap_Jade": {
+          "max_ratio": 1.016,
+          "max_len_m": 0.0686,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_InnerTrousers": {
+          "max_ratio": 7.568,
+          "max_len_m": 0.3559,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 106
+        },
+        "Body_LeopardWrap": {
+          "max_ratio": 1.685,
+          "max_len_m": 0.0554,
+          "where": "WK_V4_06_Jump_Somersault:f27",
+          "bad_verts": 0
+        },
+        "Body_OuterSkirt": {
+          "max_ratio": 3.397,
+          "max_len_m": 0.0612,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 84
+        },
+        "Body_Scarf": {
+          "max_ratio": 1.092,
+          "max_len_m": 0.0577,
+          "where": "WK_V4_21_Hit_Light:f12",
+          "bad_verts": 0
+        },
+        "Body_ScarfDrape": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0591,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Body_Tail": {
+          "max_ratio": 1.52,
+          "max_len_m": 0.0612,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_Tunic": {
+          "max_ratio": 1.971,
+          "max_len_m": 0.0583,
+          "where": "WK_V4_16_Ruyi_Tier1_Weilan:f10",
+          "bad_verts": 2
+        },
+        "Body_WaistSash_Ribbons": {
+          "max_ratio": 2.525,
+          "max_len_m": 0.0569,
+          "where": "WK_V4_18_Ruyi_Tier3_Poxiao:f36",
+          "bad_verts": 27
+        },
+        "Wukong_Cape_Cloth": {
+          "max_ratio": 1.771,
+          "max_len_m": 0.0581,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Wukong_Head_Face": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0,
+          "where": "",
+          "bad_verts": 0
+        }
+      }
+    },
+    {
+      "pass": 7,
+      "per_mesh": {
+        "Body_ChestStrap_Jade": {
+          "max_ratio": 1.016,
+          "max_len_m": 0.0686,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_InnerTrousers": {
+          "max_ratio": 7.601,
+          "max_len_m": 0.3575,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 104
+        },
+        "Body_LeopardWrap": {
+          "max_ratio": 1.685,
+          "max_len_m": 0.0554,
+          "where": "WK_V4_06_Jump_Somersault:f27",
+          "bad_verts": 0
+        },
+        "Body_OuterSkirt": {
+          "max_ratio": 4.124,
+          "max_len_m": 0.0665,
+          "where": "WK_V4_28_Skill_G_CloudSomersault:f48",
+          "bad_verts": 76
+        },
+        "Body_Scarf": {
+          "max_ratio": 1.092,
+          "max_len_m": 0.0577,
+          "where": "WK_V4_21_Hit_Light:f12",
+          "bad_verts": 0
+        },
+        "Body_ScarfDrape": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0591,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Body_Tail": {
+          "max_ratio": 1.52,
+          "max_len_m": 0.0612,
+          "where": "WK_V4_07_Dodge_Backflip:f10",
+          "bad_verts": 0
+        },
+        "Body_Tunic": {
+          "max_ratio": 1.97,
+          "max_len_m": 0.0583,
+          "where": "WK_V4_16_Ruyi_Tier1_Weilan:f10",
+          "bad_verts": 2
+        },
+        "Body_WaistSash_Ribbons": {
+          "max_ratio": 2.58,
+          "max_len_m": 0.0582,
+          "where": "WK_V4_18_Ruyi_Tier3_Poxiao:f36",
+          "bad_verts": 27
+        },
+        "Wukong_Cape_Cloth": {
+          "max_ratio": 1.771,
+          "max_len_m": 0.0581,
+          "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+          "bad_verts": 0
+        },
+        "Wukong_Head_Face": {
+          "max_ratio": 1.0,
+          "max_len_m": 0.0,
+          "where": "",
+          "bad_verts": 0
+        }
+      }
+    }
+  ],
+  "final_per_mesh": {
+    "Body_ChestStrap_Jade": {
+      "max_ratio": 1.016,
+      "max_len_m": 0.0686,
+      "where": "WK_V4_07_Dodge_Backflip:f10",
+      "bad_verts": 0
+    },
+    "Body_InnerTrousers": {
+      "max_ratio": 7.601,
+      "max_len_m": 0.3575,
+      "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+      "bad_verts": 104
+    },
+    "Body_LeopardWrap": {
+      "max_ratio": 1.685,
+      "max_len_m": 0.0554,
+      "where": "WK_V4_06_Jump_Somersault:f27",
+      "bad_verts": 0
+    },
+    "Body_OuterSkirt": {
+      "max_ratio": 4.124,
+      "max_len_m": 0.0665,
+      "where": "WK_V4_28_Skill_G_CloudSomersault:f48",
+      "bad_verts": 76
+    },
+    "Body_Scarf": {
+      "max_ratio": 1.092,
+      "max_len_m": 0.0577,
+      "where": "WK_V4_21_Hit_Light:f12",
+      "bad_verts": 0
+    },
+    "Body_ScarfDrape": {
+      "max_ratio": 1.0,
+      "max_len_m": 0.0591,
+      "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+      "bad_verts": 0
+    },
+    "Body_Tail": {
+      "max_ratio": 1.52,
+      "max_len_m": 0.0612,
+      "where": "WK_V4_07_Dodge_Backflip:f10",
+      "bad_verts": 0
+    },
+    "Body_Tunic": {
+      "max_ratio": 1.97,
+      "max_len_m": 0.0583,
+      "where": "WK_V4_16_Ruyi_Tier1_Weilan:f10",
+      "bad_verts": 2
+    },
+    "Body_WaistSash_Ribbons": {
+      "max_ratio": 2.58,
+      "max_len_m": 0.0582,
+      "where": "WK_V4_18_Ruyi_Tier3_Poxiao:f36",
+      "bad_verts": 27
+    },
+    "Wukong_Cape_Cloth": {
+      "max_ratio": 1.771,
+      "max_len_m": 0.0581,
+      "where": "WK_V4_12_Light_Combo5_LeapHeavySmash:f29",
+      "bad_verts": 0
+    },
+    "Wukong_Head_Face": {
+      "max_ratio": 1.0,
+      "max_len_m": 0.0,
+      "where": "",
+      "bad_verts": 0
+    }
+  },
+  "gate_passed": false
+}

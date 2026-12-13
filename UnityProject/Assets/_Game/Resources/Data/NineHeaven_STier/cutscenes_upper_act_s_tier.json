@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 3,
+  "contentRevision": "2026-12-06-s-tier-v3-logic-audited",
+  "extensibleNotes": "《忆西游》上篇电影演出总剧本 v3：完整纳入 3 支 L3 电影级视频（VID_L3_00 57.5s 完整世界观冷开场主题大片 + VID_L3_01 44s 地府序章影集回溯 + VID_L3_02 终章大片《断斧唤云 · 遥望南天门》）与 9 场 L2 实机多机位过场，100% 锁定最新 V6 黑金毛发+战损红披风俊朗冷峻大圣形象与逻辑闭环。",
+  "l3StoryVideos": [
+    {
+      "id": "VID_L3_00_THEME_OVERTURE_MAINMENU",
+      "title": "忆西游 · 完整世界观主题序幕大片（方案一冷开场直化活体主界面）",
+      "realmId": "GlobalBoot",
+      "triggerEvent": "ON_FIRST_LAUNCH_COLD_OPEN",
+      "videoResourcePath": "StreamingAssets/Cinematics/YiXiYou_ColdOpen_ToMainMenu_1080p.mp4",
+      "loopHandoffVideoPath": "StreamingAssets/Cinematics/YiXiYou_LivingMainMenu_Loop_1080p.mp4",
+      "durationSec": 57.5,
+      "aspectMask": "2.20:1 -> 16:9 Full-Bleed Open at 38.6s",
+      "skippableAfterSec": 2.0,
+      "handoffScene": "MainMenu_LivingLoop",
+      "handoffAnchorId": "UI_3A_MainMenu",
+      "voiceScript": [
+        {
+          "startSec": 0.3,
+          "endSec": 6.75,
+          "speaker": "沧桑旁白",
+          "text": "世间万物，生来皆有定数。纵使修得长生，阴司名册上，却早已注定了寿终之日。"
+        },
+        {
+          "startSec": 11.55,
+          "endSec": 16.37,
+          "speaker": "沧桑旁白",
+          "text": "可若这名册本就是枷锁，那便一笔勾尽——今番，不伏你管！"
+        },
+        {
+          "startSec": 16.7,
+          "endSec": 24.2,
+          "speaker": "沧桑旁白",
+          "text": "销尽阴司籍，前路却非坦途。昆仑九重天，步步是风雪，步步是被抹去的旧史。"
+        },
+        {
+          "startSec": 32.15,
+          "endSec": 37.96,
+          "speaker": "沧桑旁白",
+          "text": "踏碎天关，破云而上。那扇高悬云端的门，终于近在咫尺。"
+        },
+        {
+          "startSec": 39.05,
+          "endSec": 49.51,
+          "speaker": "沧桑旁白",
+          "text": "世人只记得，那场大闹天宫的火。却没人问过——在戴上那道金箍之前，他曾为什么，一步步走上这九重天。"
+        }
+      ]
+    },
+    {
+      "id": "VID_L3_01_PROLOGUE_SENLUO",
+      "title": "松阴错勾 · 闹森罗销生死（地府章回回溯片）",
+      "realmId": "Underworld",
+      "triggerEvent": "ON_UNDERWORLD_CHAPTER_ARCHIVE",
+      "videoResourcePath": "StreamingAssets/Cinematics/YiXiYou_Prologue01_DirectorCut_1080p.mp4",
+      "durationSec": 44.0,
+      "aspectMask": "2.20:1",
+      "skippableAfterSec": 2.0,
+      "handoffScene": "Underworld_Travel",
+      "handoffAnchorId": "UW_A01_WakePlaza",
+      "voiceScript": [
+        {
+          "startSec": 0.25,
+          "endSec": 6.67,
+          "speaker": "沧桑旁白",
+          "text": "世间万物，生来皆有定数。纵使修得长生，阴司名册上，却早已注定了寿终之日。"
+        },
+        {
+          "startSec": 6.8,
+          "endSec": 11.52,
+          "speaker": "幽冥判官",
+          "text": "花果山石猴……该寿三百四十二岁，阳寿已尽！"
+        },
+        {
+          "startSec": 15.65,
+          "endSec": 20.44,
+          "speaker": "沧桑旁白",
+          "text": "可若这名册本就是枷锁，那便一笔勾尽——今番，不伏你管！"
+        },
+        {
+          "startSec": 28.85,
+          "endSec": 35.9,
+          "speaker": "沧桑旁白",
+          "text": "一笔销尽阴司籍，棒碎转轮出幽冥。前路十八折，天光……在云端。"
+        }
+      ]
+    },
+    {
+      "id": "VID_L3_02_CLOUD_RETURN_SOUTHGATE",
+      "title": "断斧唤云 · 遥望南天门（上篇终章电影大片）",
+      "realmId": "NineHeaven",
+      "triggerEvent": "ON_BOSS_JULINGSHEN_DEFEATED",
+      "videoResourcePath": "StreamingAssets/Cinematics/YiXiYou_Ending02_CloudSouthGate_1080p.mp4",
+      "durationSec": 50.0,
+      "aspectMask": "2.20:1",
+      "skippableAfterSec": 3.0,
+      "handoffScene": "NineHeaven_VNext_T3_to_T9",
+      "handoffAnchorId": "T9_A04_SouthGateOverlook",
+      "voiceScript": [
+        {
+          "startSec": 0.45,
+          "endSec": 9.47,
+          "speaker": "巨灵神",
+          "text": "好棒法……吾守了千年门，头一回见着不肯低头也能过门的人。门里，比外头更冷。走吧。"
+        },
+        {
+          "startSec": 10.65,
+          "endSec": 17.29,
+          "speaker": "沧桑旁白",
+          "text": "巨斧既折，九门古禁应声而碎。三百年旧火，重燃云海。"
+        },
+        {
+          "startSec": 19.95,
+          "endSec": 26.09,
+          "speaker": "沧桑旁白",
+          "text": "浊煞既尽，本源重归。沉寂已久的筋斗云——破雾而来。"
+        },
+        {
+          "startSec": 33.45,
+          "endSec": 40.97,
+          "speaker": "沧桑旁白",
+          "text": "十万八千里轻风归足。金阙森严——三十三天南天门，终在眼前。"
+        },
+        {
+          "startSec": 42.2,
+          "endSec": 48.2,
+          "speaker": "终章落款",
+          "text": "上篇 · 终 —— 既见天门，何妨一叩。"
+        }
+      ]
+    }
+  ],
+  "cutscenes": [
+    {
+      "id": "CS_UW_02_KARMA_MIRROR",
+      "title": "寒渊照镜 · 补天顽石",
+      "zoneId": "UW_Z2_SenluoHall",
+      "triggerFlag": "FLAG_UW_KARMA_MIRROR_INSPECTED",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 12.0,
+      "bgmPath": "NineHeavenAudio/Amb_Underworld_Cavern",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 4.0,
+          "anchorId": "UW_A03_LifeBookDesk",
+          "cameraMove": "SlowPushOverShoulderToMirror",
+          "fov": 38,
+          "wukongAnim": "WalkSlowCalm",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "旁白",
+          "subtitle": "乌铜孽镜映尽众生前世善恶，唯独对这石猴，寒雾散尽却不见皮囊身影。",
+          "voicePath": "Voice/Cutscene/CS_UW_02_s1",
+          "sfxPath": ""
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 4.5,
+          "anchorId": "UW_A03_LifeBookDesk",
+          "cameraMove": "CloseUpMirrorStarfieldStone",
+          "fov": 34,
+          "wukongAnim": "IdleLookSlightlyUp",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "旁白",
+          "subtitle": "镜面深处，唯悬一块补天顽石与漫天星河——非无因果，乃因果未定。",
+          "voicePath": "Voice/Cutscene/CS_UW_02_s2",
+          "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell"
+        },
+        {
+          "shotIndex": 3,
+          "durationSec": 3.5,
+          "anchorId": "UW_A03_LifeBookDesk",
+          "cameraMove": "HeroCloseUpSmirkReturn",
+          "fov": 36,
+          "wukongAnim": "SmirkRestStaffShoulder",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "孙悟空",
+          "subtitle": "“既未定，便由俺老孙自己来写！”",
+          "voicePath": "Voice/Cutscene/CS_UW_02_s3",
+          "sfxPath": ""
+        }
+      ]
+    },
+    {
+      "id": "CS_NH_01_EXIT_UNDERWORLD",
+      "title": "破幽见天梯",
+      "zoneId": "NH_Z1_PineGate",
+      "triggerFlag": "FLAG_ENTERED_NH_Z1",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 15.5,
+      "bgmPath": "NineHeavenAudio/Exp_Act1_Ascend_01",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 4.0,
+          "anchorId": "T1_A01_CaveExit",
+          "cameraMove": "SlowDollyOutFromDarkCave",
+          "fov": 42,
+          "wukongAnim": "StepIntoLightShieldEyes",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "旁白",
+          "subtitle": "十八狱冥火渐远，破晓松风灌入石洞，久违的天光扑面而来。",
+          "voicePath": "Voice/Cutscene/CS_NH_01_s1",
+          "sfxPath": "NineHeavenAudio/Amb_01_CloudIsland"
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 5.0,
+          "anchorId": "T1_A04_FirstSkyGate",
+          "cameraMove": "GrandTiltUpCloudSeaNineTiers",
+          "fov": 54,
+          "wukongAnim": "TrySummonCloudFail",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "孙悟空",
+          "subtitle": "“怪哉！十王这阴印竟把俺还阳地脉改道引到这通天古阶来了——连本命筋斗云都沉得唤不出！”",
+          "voicePath": "Voice/Cutscene/CS_NH_01_s2",
+          "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell"
+        },
+        {
+          "shotIndex": 3,
+          "durationSec": 6.5,
+          "anchorId": "T1_A02_LionForecourt",
+          "cameraMove": "FocusOnXuanhengTurnAround",
+          "fov": 36,
+          "wukongAnim": "IdleAlertStaffReady",
+          "npcId": "npc_t1_warden",
+          "npcAnim": "TurnAroundSalute",
+          "speaker": "玄衡",
+          "subtitle": "“绝地天通千余载，十王借古禁锁你真魂。欲归花果山肉身、拦下天庭黑状，唯有一路破尽九道天门！”",
+          "voicePath": "Voice/Cutscene/CS_NH_01_s3",
+          "sfxPath": ""
+        }
+      ]
+    },
+    {
+      "id": "CS_NH_02_FIRST_GATE_IGNITE",
+      "title": "首门星光启",
+      "zoneId": "NH_Z1_PineGate",
+      "triggerFlag": "WP_NH_Z1_GATE",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 9.5,
+      "bgmPath": "",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 4.5,
+          "anchorId": "T1_A04_FirstSkyGate",
+          "cameraMove": "OrbitLowAngleSteleGlow",
+          "fov": 40,
+          "wukongAnim": "TapStaffOnAltar",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "旁白",
+          "subtitle": "玉青星纹自断碑刻痕层层亮起，沉睡千年的第一道古禁应声碎裂。",
+          "voicePath": "Voice/Cutscene/CS_NH_02_s1",
+          "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell"
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 5.0,
+          "anchorId": "T1_A06_KarstOverlook",
+          "cameraMove": "PanAcrossMistToTier2",
+          "fov": 52,
+          "wukongAnim": "LookTowardMistBridge",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "旁白",
+          "subtitle": "云海让出一线青路，远处石林冷雨与断崖古桥隐现尘烟。",
+          "voicePath": "Voice/Cutscene/CS_NH_02_s2",
+          "sfxPath": ""
+        }
+      ]
+    },
+    {
+      "id": "CS_NH_03_JIANMU_AWAKEN",
+      "title": "建木回春 · 众帝旧路",
+      "zoneId": "NH_Z3_JianmuForest",
+      "triggerFlag": "WP_NH_Z3_GATE",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 11.0,
+      "bgmPath": "",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 5.5,
+          "anchorId": "Z3_A03_RootBridge",
+          "cameraMove": "CraneUpThroughSunlitCanopy",
+          "fov": 50,
+          "wukongAnim": "ShakeStaffFlourish",
+          "npcId": "npc_z3_jianmu_elder",
+          "npcAnim": "BowGratitude",
+          "speaker": "枯荣老翁",
+          "subtitle": "“众帝昔年皆踩着建木登天，成帝之后却反手斩断了来时树……今日倒被一只石猴重踏通了。”",
+          "voicePath": "Voice/Cutscene/CS_NH_03_s1",
+          "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell"
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 5.5,
+          "anchorId": "Z3_A05_ThornHollow",
+          "cameraMove": "BriefGlanceSecretHollowForeshadow",
+          "fov": 40,
+          "wukongAnim": "SquintLookTreeCore",
+          "npcId": "npc_z3_jianmu_elder",
+          "npcAnim": "IdleWise",
+          "speaker": "枯荣老翁",
+          "subtitle": "“记住这处树心虚缝。日后大圣修成一双看破虚妄的真眼，记得回来看看。”",
+          "voicePath": "Voice/Cutscene/CS_NH_03_s2",
+          "sfxPath": ""
+        }
+      ]
+    },
+    {
+      "id": "CS_NH_04_FROST_LETTER",
+      "title": "雪亭未寄简",
+      "zoneId": "NH_Z5_FrostPeak",
+      "triggerFlag": "FLAG_SQ_NH_Z5_01_DONE",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 13.5,
+      "bgmPath": "",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 5.0,
+          "anchorId": "T5_A02_ShelterPavilion",
+          "cameraMove": "CloseUpLanternWarmthInSnow",
+          "fov": 36,
+          "wukongAnim": "HoldJadeSlipSilent",
+          "npcId": "npc_t5_frost_wanderer",
+          "npcAnim": "SitByFireSmileFading",
+          "speaker": "霜客",
+          "subtitle": "“三百年前，故乡大旱三年。我不是来求长生的……我只是想上天问一句，为何不肯降雨。”",
+          "voicePath": "Voice/Cutscene/CS_NH_04_s1",
+          "sfxPath": ""
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 4.5,
+          "anchorId": "T5_A02_ShelterPavilion",
+          "cameraMove": "TwoShotSnowfallQuiet",
+          "fov": 42,
+          "wukongAnim": "TuckSlipIntoSash",
+          "npcId": "npc_t5_frost_wanderer",
+          "npcAnim": "LookUpToSky",
+          "speaker": "霜客",
+          "subtitle": "“大圣脚力比我强得多。上了顶……替我看看，天上到底冷不冷。”",
+          "voicePath": "Voice/Cutscene/CS_NH_04_s2",
+          "sfxPath": ""
+        },
+        {
+          "shotIndex": 3,
+          "durationSec": 4.0,
+          "anchorId": "T5_A05_FrostGate",
+          "cameraMove": "BackHeroWalkIntoBlizzard",
+          "fov": 46,
+          "wukongAnim": "TurnStrideFirmlyUp",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "孙悟空",
+          "subtitle": "“放心。这笔账，俺老孙替你一并上去问清楚。”",
+          "voicePath": "Voice/Cutscene/CS_NH_04_s3",
+          "sfxPath": ""
+        }
+      ]
+    },
+    {
+      "id": "CS_NH_05_PIERCE_THUNDER_TO_JADE",
+      "title": "破云入玉槛",
+      "zoneId": "NH_Z7_JadeCourt",
+      "triggerFlag": "FLAG_NH_Z6_CLEARED",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 13.0,
+      "bgmPath": "NineHeavenAudio/Exp_Act3_Summit_01",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 6.0,
+          "anchorId": "Z7_A01_JadeEntry",
+          "cameraMove": "AscendThroughStormCloudLayer",
+          "fov": 56,
+          "wukongAnim": "StandTallOnRisingPlatform",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "旁白",
+          "subtitle": "穿云古台撕裂百丈黑雷——刹那晴空万里，滚滚白云海尽伏于足下！",
+          "voicePath": "Voice/Cutscene/CS_NH_05_s1",
+          "sfxPath": "Audio/MainMenu/SFX_MainMenu_DistantThunder"
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 7.0,
+          "anchorId": "Z7_A04_NineWellsTerrace",
+          "cameraMove": "TrackPatrolCelestialGuards",
+          "fov": 44,
+          "wukongAnim": "SpinStaffReadyStance",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "巡阶天兵",
+          "subtitle": "“何方毛猴擅闯玉槛外庭！传令双阙巨灵先锋——结阵拦住他！”",
+          "voicePath": "Voice/Cutscene/CS_NH_05_s2",
+          "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell"
+        }
+      ]
+    },
+    {
+      "id": "CS_NH_06_CHRONICLER_NINE_PAGES",
+      "title": "九卷合璧 · 断史重光",
+      "zoneId": "NH_Z8_VermilionGallery",
+      "triggerFlag": "FLAG_SKYBOOK_COMPLETE",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 13.0,
+      "bgmPath": "",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 6.5,
+          "anchorId": "T8_A04_ChroniclerPavilion",
+          "cameraMove": "CloseUpNineSlipsAlign",
+          "fov": 38,
+          "wukongAnim": "LeanOnStaffListen",
+          "npcId": "npc_t8_chronicler",
+          "npcAnim": "OpenScrollTremblingHands",
+          "speaker": "墨尘",
+          "subtitle": "“他们命我把所有走上古道的人都涂黑成‘妖邪犯禁’……可你看这第九卷的落款——竟是巨灵神自己藏下的！”",
+          "voicePath": "Voice/Cutscene/CS_NH_06_s1",
+          "sfxPath": ""
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 6.5,
+          "anchorId": "T8_A03_MidTower",
+          "cameraMove": "SlowPushThroughPetalsToTwinQue",
+          "fov": 48,
+          "wukongAnim": "LookUpToChangheGate",
+          "npcId": "npc_t8_chronicler",
+          "npcAnim": "PointTowardSummit",
+          "speaker": "墨尘",
+          "subtitle": "“‘若有一日来者真能破吾斧势，不必留情，替吾进去看看’——大圣，那巨将等你三百年了！”",
+          "voicePath": "Voice/Cutscene/CS_NH_06_s2",
+          "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell"
+        }
+      ]
+    },
+    {
+      "id": "CS_NH_07_JULINGSHEN_INTRO",
+      "title": "双阙镇门先锋",
+      "zoneId": "NH_Z9_ChangheGate",
+      "triggerFlag": "FLAG_T9_ARENA_ENTERED",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 17.5,
+      "bgmPath": "NineHeavenAudio/BGM_Boss_Phase1",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 4.5,
+          "anchorId": "T9_A01_HuabiaoRoad",
+          "cameraMove": "LowHeroWalkUpGoldenStairs",
+          "fov": 46,
+          "wukongAnim": "HeroWalkStaffOnShoulder",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "旁白",
+          "subtitle": "夕阳金霞染红阊阖双阙，华表尽头的圆台上，一道四丈八尺的铁塔巨影按斧而立。",
+          "voicePath": "Voice/Cutscene/CS_NH_07_s1",
+          "sfxPath": ""
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 5.5,
+          "anchorId": "T9_A03_TwinQueArena",
+          "cameraMove": "HeroLowAngleAxeSlam",
+          "fov": 34,
+          "wukongAnim": "BraceWindDust",
+          "npcId": "npc_t9_julingshen",
+          "npcAnim": "GiantAxeSlamGround",
+          "speaker": "巨灵神",
+          "subtitle": "“托塔天王麾下先锋巨灵神在此！吾生来只识‘守门’二字——棒名如意，斧号宣花，且让本将称一称你走过九重风雪的斤两！”",
+          "voicePath": "Voice/Cutscene/CS_NH_07_s2",
+          "sfxPath": "CombatAudio/StaffSmashImpact"
+        },
+        {
+          "shotIndex": 3,
+          "durationSec": 4.5,
+          "anchorId": "T9_A03_TwinQueArena",
+          "cameraMove": "OverShoulderWukongReady",
+          "fov": 40,
+          "wukongAnim": "TwirlStaffPointForward",
+          "npcId": "npc_t9_julingshen",
+          "npcAnim": "BattleGuardStance",
+          "speaker": "孙悟空",
+          "subtitle": "“哈哈，好个顶天立地的巨将！你既守你的道，俺老孙便砸俺的门——来战！！”",
+          "voicePath": "Voice/Cutscene/CS_NH_07_s3",
+          "sfxPath": ""
+        },
+        {
+          "shotIndex": 4,
+          "durationSec": 3.0,
+          "anchorId": "T9_A03_TwinQueArena",
+          "cameraMove": "SeamlessBlendToCombatCamera",
+          "fov": 55,
+          "wukongAnim": "CombatIdle",
+          "npcId": "npc_t9_julingshen",
+          "npcAnim": "CombatIdle",
+          "speaker": "",
+          "subtitle": "",
+          "voicePath": "",
+          "sfxPath": ""
+        }
+      ]
+    },
+    {
+      "id": "CS_NH_08_SOUTH_GATE_EPILOGUE",
+      "title": "南天门外 · 伏笔初启",
+      "zoneId": "NH_Z9_ChangheGate",
+      "triggerFlag": "FLAG_SOUTH_GATE_REVEALED",
+      "skippable": true,
+      "letterbox": true,
+      "totalDurationSec": 12.0,
+      "bgmPath": "NineHeavenAudio/Exp_Act3_Summit_01",
+      "shots": [
+        {
+          "shotIndex": 1,
+          "durationSec": 6.0,
+          "anchorId": "T9_A04_SouthGateOverlook",
+          "cameraMove": "GrandCraneRevealSouthHeavenGate",
+          "fov": 56,
+          "wukongAnim": "LookAtSouthGateHandOnBrow",
+          "npcId": "npc_t9_taibai_envoy",
+          "npcAnim": "BowWithWhisk",
+          "speaker": "引路星官",
+          "subtitle": "“十王状表已呈灵霄，太白星君已在门内候驾。只是门内规矩比外头风雪更冷——巨灵神托老朽提醒大圣，莫让他们把你写进那本名册里。”",
+          "voicePath": "Voice/Cutscene/CS_NH_08_s1",
+          "sfxPath": "NineHeavenAudio/SFX_RealmGate_Bell"
+        },
+        {
+          "shotIndex": 2,
+          "durationSec": 6.0,
+          "anchorId": "T9_A04_SouthGateOverlook",
+          "cameraMove": "WukongBackSilhouetteWide",
+          "fov": 48,
+          "wukongAnim": "RestStaffLaughProudly",
+          "npcId": "",
+          "npcAnim": "",
+          "speaker": "孙悟空",
+          "subtitle": "“规矩？俺老孙倒要进去瞧瞧，这天庭的规矩，究竟有多大！”",
+          "voicePath": "Voice/Cutscene/CS_NH_08_s2",
+          "sfxPath": ""
+        }
+      ]
+    }
+  ]
+}

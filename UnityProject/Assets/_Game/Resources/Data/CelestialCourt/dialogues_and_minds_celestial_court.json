@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "天庭主体大世界核心 NPC 对话与双时代活体心智配置（招安期/反天期动态切换台词与态度）。100% 兼容 UnityEngine.JsonUtility。",
+  "npcs": [
+    {
+      "id": "npc_cc_taibai",
+      "name": "太白金星",
+      "title": "长庚启明引路使",
+      "zoneId": "CC_Z1_SouthGate",
+      "anchorId": "CC1_A02_SouthGateArch",
+      "personality": "Warm",
+      "recruitmentLines": [
+        "大圣神威，既出九重、入南天门，玉帝已准老朽所奏，特旨招安！",
+        "天庭礼法繁复，大圣先赴御马监上任，凡有不顺心处且与老朽分说。"
+      ],
+      "rebellionLines": [
+        "哎呀大圣！老朽千叮咛万嘱咐，怎真把瑶池宴与兜率宫丹房掀了个底朝天！",
+        "如今十万天兵齐出，大圣切莫与二郎真君硬拼死斗啊！"
+      ]
+    },
+    {
+      "id": "npc_cc_stable_master",
+      "name": "御马监丞",
+      "title": "天马司典簿",
+      "zoneId": "CC_Z2_HeavenStreetStables",
+      "anchorId": "CC2_A03_StablesCourtyard",
+      "personality": "Timid",
+      "recruitmentLines": [
+        "参见弼马温大人！千匹天马在大人照料下膘肥体壮，实乃百年未有之奇观！",
+        "回大人话……这弼马温嘛，无品无阶，正是‘未入流’的养马小官……呀！大人息怒！"
+      ],
+      "rebellionLines": [
+        "天兵爷爷饶命！公案真是那齐天大圣一棒砸碎的，小官哪拦得住呀！"
+      ]
+    },
+    {
+      "id": "npc_cc_peach_maiden",
+      "name": "青衣仙女",
+      "title": "瑶池七仙女之一",
+      "zoneId": "CC_Z3_PeachGardenYaochi",
+      "anchorId": "CC3_A04_Orchard9000",
+      "personality": "Aloof",
+      "recruitmentLines": [
+        "奴家等奉王母娘娘懿旨采桃设宴，请的俱是西天佛老、五方五老与九曜星官……倒未曾听闻请了大圣。",
+        "呀！大圣使了什么妖法，怎教奴家动弹不得？！"
+      ],
+      "rebellionLines": [
+        "大圣闯祸太大，王母娘娘已赴灵霄宝殿面奏玉帝去了！"
+      ]
+    },
+    {
+      "id": "npc_cc_barefoot_immortal",
+      "name": "赤脚大仙",
+      "title": "散仙赴宴客",
+      "zoneId": "CC_Z3_PeachGardenYaochi",
+      "anchorId": "CC3_A05_YaochiCorridor",
+      "personality": "Bold",
+      "recruitmentLines": [
+        "哈哈！齐天大圣也在瑶池外候着？莫非玉帝改了章程，命老朽先去通明殿演礼？",
+        "既是玉帝新旨，老朽这就转去通明殿，多谢大圣相告！"
+      ],
+      "rebellionLines": [
+        "好你个机灵猴头！竟敢诓老朽跑空，害我背了个搅宴的浑名！"
+      ]
+    },
+    {
+      "id": "npc_cc_laojun",
+      "name": "太上老君",
+      "title": "离恨天兜率宫道祖",
+      "zoneId": "CC_Z5_TushitaPalace",
+      "anchorId": "CC5_A04_BaguaFurnaceChamber",
+      "personality": "Scholarly",
+      "recruitmentLines": [
+        "（丹房空寂，唯留玉简：‘今日燃灯讲道，金童看炉勿怠。’）"
+      ],
+      "rebellionLines": [
+        "那猴头吃了我五葫芦九转金丹，浑身炼成金刚之躯，须入八卦炉以文武火煅出丹来！",
+        "咄！七七四十九日已满——岂料这厮躲在巽宫风位，反炼就一双火眼金睛！"
+      ]
+    }
+  ]
+}

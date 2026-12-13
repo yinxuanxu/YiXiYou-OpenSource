@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "《忆西游》南天门后·天庭主体大世界五大云上区域总表。严守忠于《西游记》第 4–7 回原创改编（零 4399 线性天王殿走廊，零黑神话原创照搬），支持招安期(Recruitment)与反天期(Rebellion)双时代态动态演变。100% 兼容 UnityEngine.JsonUtility。",
+  "realmId": "CelestialCourt",
+  "entryFromNineHeaven": {
+    "fromZoneId": "NH_Z9_ChangheGate",
+    "fromAnchorId": "T9_A04_SouthGateOverlook",
+    "toZoneId": "CC_Z1_SouthGate",
+    "toAnchorId": "CC1_A01_JadeCloudBridge"
+  },
+  "dualEraSpec": [
+    {
+      "worldEra": "Recruitment",
+      "displayName": "招安期 · 初登天界",
+      "skyAtmosphere": "清朗金霞云海、仙鹤盘旋、礼乐庄严",
+      "guardBehavior": "巡逻天兵保持警戒但不主动攻击；可自由出入天街、御马监、蟠桃园外围，触发弼马温与巡园剧情",
+      "transitionTriggerFlag": "FLAG_CC_BANQUET_WRECKED"
+    },
+    {
+      "worldEra": "Rebellion",
+      "displayName": "反天期 · 大闹天宫",
+      "skyAtmosphere": "战云压顶、晚霞如血、天鼓雷鸣、仙旗猎猎",
+      "guardBehavior": "全天庭戒严！十万天兵与三十六雷将布阵截杀，通明殿与凌霄宝殿开启高潮 Boss 连战，兜率宫八卦炉开启火眼金睛觉醒线",
+      "transitionTriggerFlag": ""
+    }
+  ],
+  "regions": [
+    {
+      "zoneId": "CC_Z1_SouthGate",
+      "realmId": "CelestialCourt",
+      "order": 1,
+      "displayName": "南天门 · 碧色琉璃门楼",
+      "subtitle": "碧沉沉琉璃造就 · 明幌幌宝玉妆成 · 四大天王镇守",
+      "elevationM": 1080,
+      "flightRule": "FreeFlight_OutsideGate_NoFlyInside",
+      "primaryWaypointId": "WP_CC_Z1_SOUTHGATE",
+      "recruitmentState": "太白金星引荐入关，四大天王持兵注视，可切磋增长天王赢取天门威望",
+      "rebellionState": "魔礼青/增长天王领天门重兵合围封门，剑气琴音琵琶伞四象大阵启动",
+      "anchorHints": [
+        "CC1_A01_JadeCloudBridge",
+        "CC1_A02_SouthGateArch",
+        "CC1_A03_FourKingsPlaza",
+        "CC1_A04_WatchRampartEast",
+        "CC1_A05_WatchRampartWest",
+        "CC1_A06_HeavenAvenueEntry"
+      ],
+      "ext": [
+        { "key": "classicRef", "value": "西游记第四回：碧沉沉琉璃造就，明幌幌宝玉妆成……大门里许，增长天王领庞刘苟毕邓辛张陶一路大力天丁" },
+        { "key": "mapThemeColor", "value": "#3D7A6E" }
+      ]
+    },
+    {
+      "zoneId": "CC_Z2_HeavenStreetStables",
+      "realmId": "CelestialCourt",
+      "order": 2,
+      "displayName": "天街与御马监",
+      "subtitle": "星桥玉市 · 千匹龙驹 · 弼马温府邸",
+      "elevationM": 1160,
+      "flightRule": "FreeFlight",
+      "primaryWaypointId": "WP_CC_Z2_STABLES",
+      "recruitmentState": "大圣初任弼马温的主基地！可喂养驯服天马、在天街结交众仙官打探品级真相、解锁天马疾驰/御云竞速支线",
+      "rebellionState": "推倒公案反出御马监后，天街化为巷战长廊，哪吒三太子于星桥截击大圣",
+      "anchorHints": [
+        "CC2_A01_StarBridgePlaza",
+        "CC2_A02_CelestialMarket",
+        "CC2_A03_StablesCourtyard",
+        "CC2_A04_BimawenDesk",
+        "CC2_A05_DragonHorsePasture",
+        "CC2_A06_CloudStablesGate",
+        "CC2_A07_NezhaDuelBridge"
+      ],
+      "ext": [
+        { "key": "classicRef", "value": "西游记第四回：昼夜不睡，滋养马匹……忽问此官几品，得知未入流，遂推倒公案打出天门" },
+        { "key": "mapThemeColor", "value": "#B89352" }
+      ]
+    },
+    {
+      "zoneId": "CC_Z3_PeachGardenYaochi",
+      "realmId": "CelestialCourt",
+      "order": 3,
+      "displayName": "蟠桃园与瑶池宝阁",
+      "subtitle": "三千六千九千年仙桃三区 · 玉液琼浆瑶池宴",
+      "elevationM": 1280,
+      "flightRule": "FreeFlight_Garden_StealthYaochi",
+      "primaryWaypointId": "WP_CC_Z3_PEACHGARDEN",
+      "recruitmentState": "齐天大圣奉旨看管蟠桃园！三区仙桃各异，以【定身法】定住七仙女，以【七十二变】化赤脚大仙潜入瑶池偷饮御酒仙肴",
+      "rebellionState": "蟠桃宴已掀翻，瑶池烟雾弥漫，天兵封锁花架水榭，残存九千年古桃树下藏有秘境宝藏",
+      "anchorHints": [
+        "CC3_A01_PeachGate",
+        "CC3_A02_Orchard3000",
+        "CC3_A03_Orchard6000",
+        "CC3_A04_Orchard9000",
+        "CC3_A05_YaochiCorridor",
+        "CC3_A06_BanquetHall",
+        "CC3_A07_WineCellarVault"
+      ],
+      "ext": [
+        { "key": "classicRef", "value": "西游记第五回：前面一千二百株三千年一熟，中间一千二百株六千年一熟，后面一千二百株九千年一熟" },
+        { "key": "mapThemeColor", "value": "#C47A82" }
+      ]
+    },
+    {
+      "zoneId": "CC_Z4_LingxiaoPalace",
+      "realmId": "CelestialCourt",
+      "order": 4,
+      "displayName": "通明殿与凌霄宝殿",
+      "subtitle": "天规禁空 · 三十六雷将 · 丹墀龙柱决战",
+      "elevationM": 1460,
+      "flightRule": "NoFly_ImperialDecree",
+      "primaryWaypointId": "WP_CC_Z4_TONGMING",
+      "recruitmentState": "天规森严禁空，仅可在通明殿外阶听宣接旨，遥望金光万丈的凌霄宝殿",
+      "rebellionState": "大闹天宫终极高潮主战场！先破通明殿王灵官金鞭与三十六雷将合阵，再迎战托塔天王李靖、二郎神杨戬变化对决，直逼凌霄丹墀",
+      "anchorHints": [
+        "CC4_A01_ImperialGrandStair",
+        "CC4_A02_TongmingForecourt",
+        "CC4_A03_ThunderGeneralsRing",
+        "CC4_A04_DragonPillarPlaza",
+        "CC4_A05_LingxiaoThreshold",
+        "CC4_A06_LingxiaoThroneHall",
+        "CC4_A07_ErlangDuelCloudDeck"
+      ],
+      "ext": [
+        { "key": "classicRef", "value": "西游记第七回：一路打入通明殿里，灵霄殿外；佐使王灵官执金鞭挡住，调三十六员雷将围困" },
+        { "key": "mapThemeColor", "value": "#C99A3B" }
+      ]
+    },
+    {
+      "zoneId": "CC_Z5_TushitaPalace",
+      "realmId": "CelestialCourt",
+      "order": 5,
+      "displayName": "离恨天 · 兜率宫",
+      "subtitle": "三十三天最高处 · 紫金葫芦 · 八卦丹炉炼火眼",
+      "elevationM": 1680,
+      "flightRule": "FreeFlight_HighCloud",
+      "primaryWaypointId": "WP_CC_Z5_TUSHITA",
+      "recruitmentState": "醉闯离恨天偷吃五葫芦九转金丹，老君云游讲道不在宫中，丹房金童守炉",
+      "rebellionState": "八卦炉四十九日文武火炼狱试炼！大圣蜷身巽宫风位，破炉而出正式觉醒【火眼金睛】，踹倒丹炉引发天火奇观",
+      "anchorHints": [
+        "CC5_A01_ThirtyThirdCloudStair",
+        "CC5_A02_TushitaOuterCourt",
+        "CC5_A03_AlchemyPillHall",
+        "CC5_A04_BaguaFurnaceChamber",
+        "CC5_A05_XunWindSanctuary",
+        "CC5_A06_GoldenGourdTerrace",
+        "CC5_A07_OverlookAllHeavens"
+      ],
+      "ext": [
+        { "key": "classicRef", "value": "西游记第七回：将大圣推入八卦炉中，命看炉道人架火扇起；大圣钻在巽宫位下，巽乃风也，有风则无火，只是风搅得烟来，把一双眼熏红了，弄做个老害病眼，故唤作火眼金睛" },
+        { "key": "mapThemeColor", "value": "#7D6B91" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1183 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-04-v2",
+  "extensibleNotes": "100% 兼容 UnityEngine.JsonUtility。任务按 zoneId 与 anchorId 绑定，不硬编码场景坐标；abilityGate 与 ext 字段为未来筋斗云/火眼金睛/七十二变/天庭衔接预留。T1、T2、建木古林(v3 T3)、玉槛瑶台(旧T3/v3 T7)均为精做深度。",
+  "objectiveTypes": [
+    "ReachArea",
+    "TalkNpc",
+    "CollectItem",
+    "InteractMechanism",
+    "DefeatEnemy",
+    "HitProp",
+    "CraftItem",
+    "InspectLore"
+  ],
+  "quests": [
+    {
+      "id": "MQ_NH_01",
+      "category": "Main",
+      "zoneId": "NH_Z1_PineGate",
+      "detailLevel": "Polished",
+      "title": "破幽登阶 · 初见天梯",
+      "summary": "既已砸断转轮、杀出十八狱与鬼门关，魂魄却落脚于荒废的昆仑古天梯之下。先问过守阶星官玄衡，击退被灵气惊醒的古道石傀，点亮首座星官云台并登临第一道天门。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t1_warden",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq1_talk_warden",
+          "type": "TalkNpc",
+          "targetId": "npc_t1_warden",
+          "anchorId": "T1_A02_LionForecourt",
+          "count": 1,
+          "description": "在石狮前庭与守阶星官玄衡交谈，探明古天梯来历",
+          "optional": false
+        },
+        {
+          "id": "obj_mq1_defeat_chaser",
+          "type": "DefeatEnemy",
+          "targetId": "MON_STONE_CONSTRUCT",
+          "anchorId": "T1_A02_LionForecourt",
+          "count": 2,
+          "description": "击退前庭苏醒的古道石傀（2 名）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq1_activate_gate",
+          "type": "InteractMechanism",
+          "targetId": "WP_NH_Z1_GATE",
+          "anchorId": "T1_A04_FirstSkyGate",
+          "count": 1,
+          "description": "登上主阶，激活第一重天门星官云台（破除首道古禁）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq1_reach_exit",
+          "type": "ReachArea",
+          "targetId": "T1_A06_KarstOverlook",
+          "anchorId": "T1_A06_KarstOverlook",
+          "count": 1,
+          "description": "穿过云崖栈道与云松台，抵达石林前庭（通往第二重）",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 80,
+        "items": [{ "itemId": 1, "count": 2 }],
+        "unlockAbilities": ["SpiritDash"],
+        "unlockFlags": ["FLAG_NH_Z1_CLEARED", "FLAG_NH_MAP_UNLOCKED"]
+      },
+      "ext": [
+        { "key": "nextMainQuestId", "value": "MQ_NH_02" },
+        { "key": "narrativeBeat", "value": "地府阴暗→破晓天光→恢复身法" }
+      ]
+    },
+    {
+      "id": "SQ_NH_Z1_01",
+      "category": "Side",
+      "zoneId": "NH_Z1_PineGate",
+      "detailLevel": "Polished",
+      "title": "望云寻铭",
+      "summary": "守阶星官玄衡念叨望云亭里还立着一块刻有‘增城九重’旧事的古碑，登亭观云台可俯瞰整段松崖来路，拨开第一重云雾。",
+      "prereqQuestIds": [],
+      "prereqFlags": ["FLAG_T1_MET_WARDEN"],
+      "abilityGate": "",
+      "giverNpcId": "npc_t1_warden",
+      "turnInNpcId": "npc_t1_warden",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq11_stele",
+          "type": "InspectLore",
+          "targetId": "LORE_NH_Z1_STELE_01",
+          "anchorId": "T1_A03_WangyunPavilion",
+          "count": 1,
+          "description": "前往望云亭支路，研读《绝地天通断碑》",
+          "optional": false
+        },
+        {
+          "id": "obj_sq11_watchtower",
+          "type": "InteractMechanism",
+          "targetId": "WT_NH_Z1_WANGYUN",
+          "anchorId": "T1_A03_WangyunPavilion",
+          "count": 1,
+          "description": "激活望云观云台，点亮第一重完整舆图",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 60,
+        "items": [{ "itemId": 401, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z1_01_DONE"]
+      },
+      "ext": [{ "key": "rewardNote", "value": "灵光(401)后续用于提升云力上限" }]
+    },
+    {
+      "id": "SQ_NH_Z1_02",
+      "category": "Side",
+      "zoneId": "NH_Z1_PineGate",
+      "detailLevel": "Polished",
+      "title": "老松惊果",
+      "summary": "云松台上的古松枝叶间藏着灵松子，几只昆仑毒蜂鸟‘钦原’盘踞枝头。试着挥棍敲击古松树干震落松果，再清理惊起的钦原。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t1_warden",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq12_hit_pine",
+          "type": "HitProp",
+          "targetId": "PROP_NH_Z1_PINE_FRUIT",
+          "anchorId": "T1_A05_CloudPineTerrace",
+          "count": 2,
+          "description": "用金箍棒敲击云松台古松树干（2 棍），震落灵松果",
+          "optional": false
+        },
+        {
+          "id": "obj_sq12_defeat_qinyuan",
+          "type": "DefeatEnemy",
+          "targetId": "MON_QINYUAN",
+          "anchorId": "T1_A05_CloudPineTerrace",
+          "count": 2,
+          "description": "击退被惊动的钦原（2 只）",
+          "optional": false
+        },
+        {
+          "id": "obj_sq12_pickup",
+          "type": "CollectItem",
+          "targetId": "204",
+          "anchorId": "T1_A05_CloudPineTerrace",
+          "count": 1,
+          "description": "拾取掉落的《玄松灵果》",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 70,
+        "items": [{ "itemId": 204, "count": 1 }, { "itemId": 1, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z1_02_DONE"]
+      },
+      "ext": [{ "key": "gameplayHook", "value": "打树受击摇晃+落叶+掉落彩蛋教学" }]
+    },
+    {
+      "id": "MQ_NH_02",
+      "category": "Main",
+      "zoneId": "NH_Z2_KarstBridge",
+      "detailLevel": "Polished",
+      "title": "踏雨石林 · 破阶过桥",
+      "summary": "穿过石林雨雾，券石古桥前游荡着凶猛的四角土蝼。先与桥头采药道童青囊打听路况，清理拦路土蝼并点亮第二重天门（断崖侧洞另藏秘境异兽，初见可绕行）。",
+      "prereqQuestIds": ["MQ_NH_01"],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t2_herb_boy",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq2_talk_boy",
+          "type": "TalkNpc",
+          "targetId": "npc_t2_herb_boy",
+          "anchorId": "T2_A02_BridgeHead",
+          "count": 1,
+          "description": "在石桥前与受困的采药道童青囊对话",
+          "optional": false
+        },
+        {
+          "id": "obj_mq2_defeat_tulou",
+          "type": "DefeatEnemy",
+          "targetId": "MON_TULOU",
+          "anchorId": "T2_A06_CliffGate",
+          "count": 2,
+          "description": "清理券石古桥前拦路的四角土蝼（2 只）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq2_activate_gate",
+          "type": "InteractMechanism",
+          "targetId": "WP_NH_Z2_GATE",
+          "anchorId": "T2_A06_CliffGate",
+          "count": 1,
+          "description": "激活第二重石林天门云台，开启通往第三重古道",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 130,
+        "items": [{ "itemId": 11, "count": 1 }],
+        "unlockAbilities": ["HeavySmash"],
+        "unlockFlags": ["FLAG_NH_Z2_CLEARED"]
+      },
+      "ext": [{ "key": "nextMainQuestId", "value": "MQ_NH_03" }]
+    },
+    {
+      "id": "SQ_NH_Z2_01",
+      "category": "Side",
+      "zoneId": "NH_Z2_KarstBridge",
+      "detailLevel": "Polished",
+      "title": "断索采灵草",
+      "summary": "青囊道童下山采集供丹庭炼制回元丹的石林灵草，却因西侧索桥松脱、落石封路无法过岛。替他转动桥头绞盘收紧索桥，登岛采回 2 株灵草。",
+      "prereqQuestIds": [],
+      "prereqFlags": ["FLAG_T2_MET_HERB_BOY"],
+      "abilityGate": "",
+      "giverNpcId": "npc_t2_herb_boy",
+      "turnInNpcId": "npc_t2_herb_boy",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq21_winch",
+          "type": "InteractMechanism",
+          "targetId": "MECH_NH_Z2_ROPE_WINCH",
+          "anchorId": "T2_A03_RopeBridgeWest",
+          "count": 1,
+          "description": "转动西侧桥头绞盘，拉紧通往草岛的古索桥",
+          "optional": false
+        },
+        {
+          "id": "obj_sq21_herb",
+          "type": "CollectItem",
+          "targetId": "92",
+          "anchorId": "T2_A04_HerbIsland",
+          "count": 2,
+          "description": "登西侧石岛采集《石林灵草》（2 株）",
+          "optional": false
+        },
+        {
+          "id": "obj_sq21_return",
+          "type": "TalkNpc",
+          "targetId": "npc_t2_herb_boy",
+          "anchorId": "T2_A02_BridgeHead",
+          "count": 1,
+          "description": "返回桥头向青囊道童回报（灵草归悟空自留炼丹）",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 90,
+        "items": [{ "itemId": 2, "count": 2 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z2_01_DONE", "FLAG_HAS_ALCHEMY_CLUE"]
+      },
+      "ext": [{ "key": "feedsIntoQuest", "value": "SQ_NH_Z7_01" }]
+    },
+    {
+      "id": "SQ_NH_Z2_02",
+      "category": "Side",
+      "zoneId": "NH_Z2_KarstBridge",
+      "detailLevel": "Polished",
+      "title": "雨崖观云",
+      "summary": "沿石林东侧贴崖绕行阶躲过落石，登崖顶研读青苔古碑并激活第二重观云台。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t2_herb_boy",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq22_stele",
+          "type": "InspectLore",
+          "targetId": "LORE_NH_Z2_STELE_01",
+          "anchorId": "T2_A05_EastBypass",
+          "count": 1,
+          "description": "沿东侧贴崖阶研读《石林雨渡碑》",
+          "optional": false
+        },
+        {
+          "id": "obj_sq22_watchtower",
+          "type": "InteractMechanism",
+          "targetId": "WT_NH_Z2_CLIFFOVERLOOK",
+          "anchorId": "T2_A05_EastBypass",
+          "count": 1,
+          "description": "激活石林观云台，驱散第二重舆图云雾",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 75,
+        "items": [{ "itemId": 401, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z2_02_DONE"]
+      },
+      "ext": []
+    },
+    {
+      "id": "MQ_NH_03",
+      "category": "Main",
+      "zoneId": "NH_Z3_JianmuForest",
+      "detailLevel": "Polished",
+      "title": "建木盘根 · 斩障通天",
+      "summary": "踏入众帝上下所依的建木古林，钦原毒群盘踞根桥之上。先拜会守树老翁枯荣，斩除纠缠桥头的荆棘藤障，驱散拦路钦原即可攀木上行（高冠深处的钦原王可待日后回访再战）。",
+      "prereqQuestIds": ["MQ_NH_02"],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_z3_jianmu_elder",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq3_talk_elder",
+          "type": "TalkNpc",
+          "targetId": "npc_z3_jianmu_elder",
+          "anchorId": "Z3_A02_ElderShrine",
+          "count": 1,
+          "description": "在树根神龛前与司木老翁枯荣交谈",
+          "optional": false
+        },
+        {
+          "id": "obj_mq3_clear_vines",
+          "type": "HitProp",
+          "targetId": "PROP_NH_Z3_THORN_SEAL",
+          "anchorId": "Z3_A03_RootBridge",
+          "count": 3,
+          "description": "击碎纠缠在古木根桥头的腐毒荆棘障（3 处）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq3_defeat_matriarch",
+          "type": "DefeatEnemy",
+          "targetId": "MON_QINYUAN",
+          "anchorId": "Z3_A03_RootBridge",
+          "count": 3,
+          "description": "驱散根桥上空盘旋的钦原毒蜂鸟（3 只）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq3_activate_gate",
+          "type": "InteractMechanism",
+          "targetId": "WP_NH_Z3_GATE",
+          "anchorId": "Z3_A06_JianmuAscent",
+          "count": 1,
+          "description": "激活建木古林天门云台，开启攀木上行至中三重悬圃之路",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 160,
+        "items": [{ "itemId": 31, "count": 1 }],
+        "unlockAbilities": ["AirSweep"],
+        "unlockFlags": ["FLAG_NH_Z3_CLEARED"]
+      },
+      "ext": [{ "key": "nextMainQuestId", "value": "MQ_NH_04" }]
+    },
+    {
+      "id": "SQ_NH_Z3_01",
+      "category": "Side",
+      "zoneId": "NH_Z3_JianmuForest",
+      "detailLevel": "Polished",
+      "title": "蕈岩灵光",
+      "summary": "司木老翁告知林间蕈岩幽谷里散落着古树垂露凝成的灵光与石碑，但也潜伏着循气而来的土蝼。清理蕈谷并敲击主树冠震落秘果。",
+      "prereqQuestIds": [],
+      "prereqFlags": ["FLAG_Z3_MET_ELDER"],
+      "abilityGate": "",
+      "giverNpcId": "npc_z3_jianmu_elder",
+      "turnInNpcId": "npc_z3_jianmu_elder",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq31_hit_canopy",
+          "type": "HitProp",
+          "targetId": "PROP_NH_Z3_JIANMU_FRUIT",
+          "anchorId": "Z3_A04_ShroomGrove",
+          "count": 3,
+          "description": "挥棍震击建木古树主干（3 棍），震落高枝秘果并触发落叶雨",
+          "optional": false
+        },
+        {
+          "id": "obj_sq31_collect_light",
+          "type": "CollectItem",
+          "targetId": "401",
+          "anchorId": "Z3_A04_ShroomGrove",
+          "count": 1,
+          "description": "拾取蕈岩顶部的《灵光》",
+          "optional": false
+        },
+        {
+          "id": "obj_sq31_return",
+          "type": "TalkNpc",
+          "targetId": "npc_z3_jianmu_elder",
+          "anchorId": "Z3_A02_ElderShrine",
+          "count": 1,
+          "description": "向司木老翁复命，听闻树心秘洞传闻",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 110,
+        "items": [{ "itemId": 3, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z3_01_DONE", "FLAG_Z3_SECRET_HOLLOW_HINT"]
+      },
+      "ext": [{ "key": "revisitAbilityHint", "value": "fieryEyes(火眼金睛)后续可显形树心秘洞" }]
+    },
+    {
+      "id": "MQ_NH_04",
+      "category": "Main",
+      "zoneId": "NH_Z4_FlameBeacon",
+      "detailLevel": "Polished",
+      "title": "炎火烽台 · 镇焰前行",
+      "summary": "初入中三重悬圃外环‘炎火之山’，熔岩热浪封锁崖门。助铸烽老匠赤冶点正螭首火盆泄去地火暴气，击退讹火灵兽毕方影，打开第四重崖门。",
+      "prereqQuestIds": ["MQ_NH_03"],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t4_smith",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq4_talk",
+          "type": "TalkNpc",
+          "targetId": "npc_t4_smith",
+          "anchorId": "T4_A02_SmithCamp",
+          "count": 1,
+          "description": "与铸烽老匠赤冶交谈",
+          "optional": false
+        },
+        {
+          "id": "obj_mq4_brazier",
+          "type": "InteractMechanism",
+          "targetId": "MECH_NH_Z4_BEACON_VALVE",
+          "anchorId": "T4_A03_BeaconPlinth",
+          "count": 1,
+          "description": "校准熔岩烽台螭首火盆地火风门",
+          "optional": false
+        },
+        {
+          "id": "obj_mq4_boss",
+          "type": "DefeatEnemy",
+          "targetId": "MON_FLAME_CONSTRUCT",
+          "anchorId": "T4_A05_CliffGate",
+          "count": 2,
+          "description": "击溃守卫炎火崖门的炎岩傀（2 名）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq4_gate",
+          "type": "InteractMechanism",
+          "targetId": "WP_NH_Z4_GATE",
+          "anchorId": "T4_A05_CliffGate",
+          "count": 1,
+          "description": "激活第四重炎火崖门云台",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 180,
+        "items": [{ "itemId": 21, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_NH_Z4_CLEARED"]
+      },
+      "ext": [{ "key": "nextMainQuestId", "value": "MQ_NH_05" }]
+    },
+    {
+      "id": "SQ_NH_Z4_01",
+      "category": "Side",
+      "zoneId": "NH_Z4_FlameBeacon",
+      "detailLevel": "Polished",
+      "title": "玄岩采火砂与古钟鸣",
+      "summary": "在冷却玄武岩岸采集 2 份火砂，并挥棍敲响烽台铜钟三声震散岩缝热烟，取得老匠珍藏宝匣。",
+      "prereqQuestIds": [],
+      "prereqFlags": ["FLAG_T4_MET_SMITH"],
+      "abilityGate": "",
+      "giverNpcId": "npc_t4_smith",
+      "turnInNpcId": "npc_t4_smith",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq41_sand",
+          "type": "CollectItem",
+          "targetId": "201",
+          "anchorId": "T4_A04_LavaSpireSide",
+          "count": 2,
+          "description": "在熔岩峰侧崖采集《炽焰火砂》（2 份）",
+          "optional": false
+        },
+        {
+          "id": "obj_sq41_bell",
+          "type": "HitProp",
+          "targetId": "PROP_NH_Z4_BRONZE_BELL",
+          "anchorId": "T4_A03_BeaconPlinth",
+          "count": 3,
+          "description": "敲响烽台镇火古钟（3 棍）",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 120,
+        "items": [{ "itemId": 201, "count": 2 }, { "itemId": 401, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z4_01_DONE"]
+      },
+      "ext": [{ "key": "easterEgg", "value": "敲钟三响震落火山灰并打开侧崖宝匣" }]
+    },
+    {
+      "id": "MQ_NH_05",
+      "category": "Main",
+      "zoneId": "NH_Z5_FrostPeak",
+      "detailLevel": "Polished",
+      "title": "风雪冰帘 · 寻阶上悬圃",
+      "summary": "越过炎火陡入高寒雪峰。先在避风山亭点燃暖金旧灯听霜客指路，再击碎拦在冰帘暗道前的寒岩傀，攀冰梯直入雷泽。",
+      "prereqQuestIds": ["MQ_NH_04"],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t5_frost_wanderer",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq5_lantern",
+          "type": "InteractMechanism",
+          "targetId": "MECH_NH_Z5_SHELTER_LAMP",
+          "anchorId": "T5_A02_ShelterPavilion",
+          "count": 1,
+          "description": "点燃雪峰避风亭暖金旧灯，与霜客对话",
+          "optional": false
+        },
+        {
+          "id": "obj_mq5_boss",
+          "type": "DefeatEnemy",
+          "targetId": "MON_FROST_CONSTRUCT",
+          "anchorId": "T5_A03_IceCurtainCave",
+          "count": 2,
+          "description": "击碎冰帘暗阶前的寒岩傀（2 名）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq5_gate",
+          "type": "InteractMechanism",
+          "targetId": "WP_NH_Z5_GATE",
+          "anchorId": "T5_A05_FrostGate",
+          "count": 1,
+          "description": "激活第五重寒峰天门云台",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 200,
+        "items": [{ "itemId": 22, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_NH_Z5_CLEARED"]
+      },
+      "ext": [{ "key": "nextMainQuestId", "value": "MQ_NH_06" }]
+    },
+    {
+      "id": "SQ_NH_Z5_01",
+      "category": "Side",
+      "zoneId": "NH_Z5_FrostPeak",
+      "detailLevel": "Polished",
+      "title": "寒松震雪",
+      "summary": "霜客早年将一枚刻有高寒心法的玉简遗落在崖边雪松枝桠，已被厚雪封冻。挥棍敲松震雪取回玉简，并顺路采 2 份冰露。",
+      "prereqQuestIds": [],
+      "prereqFlags": ["FLAG_T5_MET_WANDERER"],
+      "abilityGate": "",
+      "giverNpcId": "npc_t5_frost_wanderer",
+      "turnInNpcId": "npc_t5_frost_wanderer",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq51_hit_snowpine",
+          "type": "HitProp",
+          "targetId": "PROP_NH_Z5_SNOWPINE_SHAKE",
+          "anchorId": "T5_A04_SnowPineCliff",
+          "count": 2,
+          "description": "敲击崖边雪松震落厚雪（2 棍），显出遗落玉简",
+          "optional": false
+        },
+        {
+          "id": "obj_sq51_dew",
+          "type": "CollectItem",
+          "targetId": "202",
+          "anchorId": "T5_A03_IceCurtainCave",
+          "count": 2,
+          "description": "在冰帘支路采集《玄峰冰露》（2 份）",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 130,
+        "items": [{ "itemId": 202, "count": 2 }, { "itemId": 401, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z5_01_DONE"]
+      },
+      "ext": [{ "key": "easterEgg", "value": "敲雪松触发积雪大块坠落粒子" }]
+    },
+    {
+      "id": "MQ_NH_06",
+      "category": "Main",
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "detailLevel": "Polished",
+      "title": "后天八卦 · 破雷升云",
+      "summary": "悬圃之巅雷云密布，罡风阻绝飞升。听震虚散仙指点，依后天八卦阵序踏亮导雷卦位泄去天雷，清退双柱引雷台的雷纹石傀后启动穿云云台破云上天（古雷云偏坛另蛰伏秘境神兽夔影，可随时择机挑战）。",
+      "prereqQuestIds": ["MQ_NH_05"],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t6_thunder_sage",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq6_talk",
+          "type": "TalkNpc",
+          "targetId": "npc_t6_thunder_sage",
+          "anchorId": "T6_A03_BaguaPlatform",
+          "count": 1,
+          "description": "在西侧八卦平台与司雷散仙震虚交谈",
+          "optional": false
+        },
+        {
+          "id": "obj_mq6_bagua",
+          "type": "InteractMechanism",
+          "targetId": "MECH_NH_Z6_BAGUA_ARRAY",
+          "anchorId": "T6_A03_BaguaPlatform",
+          "count": 1,
+          "description": "依后天八卦阵序（坎→震→离→兑）导引雷柱泄压",
+          "optional": false
+        },
+        {
+          "id": "obj_mq6_boss",
+          "type": "DefeatEnemy",
+          "targetId": "MON_THUNDER_CONSTRUCT",
+          "anchorId": "T6_A04_TwinPillars",
+          "count": 2,
+          "description": "清退双柱引雷台前的雷纹石傀（2 名）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq6_gate",
+          "type": "InteractMechanism",
+          "targetId": "WP_NH_Z6_GATE",
+          "anchorId": "T6_A05_ThunderGate",
+          "count": 1,
+          "description": "激活第六重雷门与穿云升降云台",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 240,
+        "items": [{ "itemId": 32, "count": 1 }],
+        "unlockAbilities": ["ThunderParry"],
+        "unlockFlags": ["FLAG_NH_Z6_CLEARED"]
+      },
+      "ext": [{ "key": "nextMainQuestId", "value": "MQ_NH_07" }]
+    },
+    {
+      "id": "SQ_NH_Z6_01",
+      "category": "Side",
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "detailLevel": "Polished",
+      "title": "雷击枯木取雷芯",
+      "summary": "雷门前那株焦黑雷击枯木内蕴多年天雷余气，以重击劈开焦木取出雷芯木交予震虚散仙。",
+      "prereqQuestIds": [],
+      "prereqFlags": ["FLAG_T6_MET_SAGE"],
+      "abilityGate": "",
+      "giverNpcId": "npc_t6_thunder_sage",
+      "turnInNpcId": "npc_t6_thunder_sage",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq61_snag",
+          "type": "HitProp",
+          "targetId": "PROP_NH_Z6_STRUCK_SNAG",
+          "anchorId": "T6_A02_StruckSnag",
+          "count": 3,
+          "description": "以重击劈开焦黑雷击枯木（3 击）",
+          "optional": false
+        },
+        {
+          "id": "obj_sq61_collect",
+          "type": "CollectItem",
+          "targetId": "203",
+          "anchorId": "T6_A02_StruckSnag",
+          "count": 1,
+          "description": "拾取《天雷芯木》交回震虚散仙",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 150,
+        "items": [{ "itemId": 2, "count": 3 }, { "itemId": 401, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z6_01_DONE"]
+      },
+      "ext": []
+    },
+    {
+      "id": "MQ_NH_07",
+      "category": "Main",
+      "zoneId": "NH_Z7_JadeCourt",
+      "detailLevel": "Polished",
+      "title": "玉槛九井 · 初遇天兵",
+      "summary": "破云而上，脚下已是万顷云海，眼前现出九井玉槛与真圆月洞照壁。至此已正式踏入天庭外围门户，穿过月洞击退值守玉阶的天庭先遣巡阶天兵，步入天街朱廊。",
+      "prereqQuestIds": ["MQ_NH_06"],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_z7_jade_keeper",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq7_talk_keeper",
+          "type": "TalkNpc",
+          "targetId": "npc_z7_jade_keeper",
+          "anchorId": "Z7_A02_MoonScreen",
+          "count": 1,
+          "description": "在真圆月洞照壁前与丹庭旧仆云袖交谈",
+          "optional": false
+        },
+        {
+          "id": "obj_mq7_boss_yingzhao",
+          "type": "DefeatEnemy",
+          "targetId": "MON_CELESTIAL_GUARD",
+          "anchorId": "Z7_A04_NineWellsTerrace",
+          "count": 3,
+          "description": "击退九井玉台值守的天庭先遣巡阶天兵（3 名）",
+          "optional": false
+        },
+        {
+          "id": "obj_mq7_gate",
+          "type": "InteractMechanism",
+          "targetId": "WP_NH_Z7_GATE",
+          "anchorId": "Z7_A05_JadeExitGate",
+          "count": 1,
+          "description": "激活第七重玉槛天门云台，步入天街朱廊",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 260,
+        "items": [{ "itemId": 12, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_NH_Z7_CLEARED"]
+      },
+      "ext": [
+        { "key": "nextMainQuestId", "value": "MQ_NH_08" },
+        { "key": "swapCompatibility", "value": "若当前场景暂按旧顺序将云台玉庭排在第3重，系统可按 activeOrder 动态调整前置为 MQ_NH_02" }
+      ]
+    },
+    {
+      "id": "SQ_NH_Z7_01",
+      "category": "Side",
+      "zoneId": "NH_Z7_JadeCourt",
+      "detailLevel": "Polished",
+      "title": "白玉炉初炼回元",
+      "summary": "云袖邀你步入月洞右侧的玉台丹庭。取药柜青釉盏中的一份云露，配以第二重采得的 2 株石林灵草，亲手在白玉丹炉开炉炼成一颗回元丹。",
+      "prereqQuestIds": [],
+      "prereqFlags": ["FLAG_Z7_MET_KEEPER"],
+      "abilityGate": "",
+      "giverNpcId": "npc_z7_jade_keeper",
+      "turnInNpcId": "npc_z7_jade_keeper",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq71_dew",
+          "type": "CollectItem",
+          "targetId": "93",
+          "anchorId": "Z7_A03_AlchemyCourt",
+          "count": 1,
+          "description": "在丹庭药柜拾取《云露》（1 份）",
+          "optional": false
+        },
+        {
+          "id": "obj_sq71_craft",
+          "type": "CraftItem",
+          "targetId": "3",
+          "anchorId": "Z7_A03_AlchemyCourt",
+          "count": 1,
+          "description": "在白玉丹炉炼制《回元丹》（2 灵草 + 1 云露）",
+          "optional": false
+        },
+        {
+          "id": "obj_sq71_return",
+          "type": "TalkNpc",
+          "targetId": "npc_z7_jade_keeper",
+          "anchorId": "Z7_A02_MoonScreen",
+          "count": 1,
+          "description": "向云袖展示初炼丹成，习得高阶丹方传闻",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 120,
+        "items": [{ "itemId": 3, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z7_01_DONE", "FLAG_ALCHEMY_UNLOCKED"]
+      },
+      "ext": [{ "key": "integratesExistingScript", "value": "Assets/_Game/Scripts/World/Alchemy.cs (Herb=92, Dew=93, Pill=3)" }]
+    },
+    {
+      "id": "SQ_NH_Z7_02",
+      "category": "Side",
+      "zoneId": "NH_Z7_JadeCourt",
+      "detailLevel": "Polished",
+      "title": "映月破虚龛",
+      "summary": "月洞照壁背面暗设一尊铜玉映月盘，调整镜面角度对准月洞满月圆心，可照破石台侧壁的隐匿玉龛。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_z7_jade_keeper",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq72_mirror",
+          "type": "InteractMechanism",
+          "targetId": "MECH_NH_Z7_MOON_MIRROR",
+          "anchorId": "Z7_A02_MoonScreen",
+          "count": 1,
+          "description": "转动月洞侧庭映月铜盘，对准月洞光影",
+          "optional": false
+        },
+        {
+          "id": "obj_sq72_chest",
+          "type": "InteractMechanism",
+          "targetId": "CHEST_NH_Z7_HIDDEN",
+          "anchorId": "Z7_A04_NineWellsTerrace",
+          "count": 1,
+          "description": "开启显形的瑶台秘玉宝匣",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 110,
+        "items": [{ "itemId": 401, "count": 1 }, { "itemId": 3, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_NH_Z7_02_DONE"]
+      },
+      "ext": []
+    },
+    {
+      "id": "MQ_NH_08",
+      "category": "Main",
+      "zoneId": "NH_Z8_VermilionGallery",
+      "detailLevel": "Polished",
+      "title": "朱廊遥望 · 阊阖在即",
+      "summary": "穿行云海之上的青瓦朱廊与八角攒尖转角亭。于廊亭晤见记碑史官墨尘，聆听镇门先锋巨灵神之密，清退巡廊妖群后登中亭远望第九重双阙。",
+      "prereqQuestIds": ["MQ_NH_07"],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t8_chronicler",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq8_talk",
+          "type": "TalkNpc",
+          "targetId": "npc_t8_chronicler",
+          "anchorId": "T8_A04_ChroniclerPavilion",
+          "count": 1,
+          "description": "在八角攒尖亭与记碑史官墨尘交谈",
+          "optional": false
+        },
+        {
+          "id": "obj_mq8_watchtower",
+          "type": "InteractMechanism",
+          "targetId": "WT_NH_Z8_MIDTOWER",
+          "anchorId": "T8_A03_MidTower",
+          "count": 1,
+          "description": "登朱廊中亭观云台，远眺第九重阊阖双阙",
+          "optional": false
+        },
+        {
+          "id": "obj_mq8_gate",
+          "type": "InteractMechanism",
+          "targetId": "WP_NH_Z8_GATE",
+          "anchorId": "T8_A05_GalleryExit",
+          "count": 1,
+          "description": "激活第八重天街天门云台，步入第九重",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 220,
+        "items": [{ "itemId": 3, "count": 2 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_NH_Z8_CLEARED"]
+      },
+      "ext": [{ "key": "nextMainQuestId", "value": "MQ_NH_09" }]
+    },
+    {
+      "id": "SQ_NH_BOOK_ALL",
+      "category": "Collection",
+      "zoneId": "NH_Z8_VermilionGallery",
+      "detailLevel": "Polished",
+      "title": "九门天书残卷",
+      "summary": "古天梯九重各散落一卷《九重天书残页》。将寻得的残页交予墨尘史官录编；集齐全部九卷可获悉巨灵神宣花大斧二阶段“凤穿花”收招破绽，并获珍品重礼。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t8_chronicler",
+      "turnInNpcId": "npc_t8_chronicler",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_sq_book_9",
+          "type": "CollectItem",
+          "targetId": "TAG_SKYBOOK_PAGE",
+          "anchorId": "T8_A04_ChroniclerPavilion",
+          "count": 9,
+          "description": "收集散落于九重天各处的《天书残页》（9 卷，ID 301–309）",
+          "optional": false
+        },
+        {
+          "id": "obj_sq_book_turnin",
+          "type": "TalkNpc",
+          "targetId": "npc_t8_chronicler",
+          "anchorId": "T8_A04_ChroniclerPavilion",
+          "count": 1,
+          "description": "将九卷残页交予墨尘史官合璧解读",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 400,
+        "items": [{ "itemId": 1012, "count": 1 }, { "itemId": 401, "count": 2 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_JULINGSHEN_WEAKNESS_KNOWN", "FLAG_SKYBOOK_COMPLETE"]
+      },
+      "ext": [{ "key": "item1012Note", "value": "ItemDb 中 id=1012 自动派生为 盘龙棍·精良" }]
+    },
+    {
+      "id": "MQ_NH_09",
+      "category": "Main",
+      "zoneId": "NH_Z9_ChangheGate",
+      "detailLevel": "Polished",
+      "title": "阊阖破禁 · 筋斗重归",
+      "summary": "行经华表与双金狮御道，穿过云顶双阙，面对奉旨镇守南天门外的天庭先锋巨将——《巨灵神》。胜之则古道封印彻底瓦解，筋斗云重归，直抵碧色琉璃南天门外！",
+      "prereqQuestIds": ["MQ_NH_08"],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t9_julingshen",
+      "turnInNpcId": "npc_t9_taibai_envoy",
+      "autoAcceptOnEnterZone": true,
+      "objectives": [
+        {
+          "id": "obj_mq9_approach",
+          "type": "ReachArea",
+          "targetId": "T9_A03_TwinQueArena",
+          "anchorId": "T9_A03_TwinQueArena",
+          "count": 1,
+          "description": "穿行华表御道与云顶双阙，踏入阊阖高台",
+          "optional": false
+        },
+        {
+          "id": "obj_mq9_boss",
+          "type": "DefeatEnemy",
+          "targetId": "MON_JULINGSHEN_BOSS",
+          "anchorId": "T9_A03_TwinQueArena",
+          "count": 1,
+          "description": "击败持宣花大斧的《巨灵神》",
+          "optional": false
+        },
+        {
+          "id": "obj_mq9_talk_envoy",
+          "type": "TalkNpc",
+          "targetId": "npc_t9_taibai_envoy",
+          "anchorId": "T9_A04_SouthGateOverlook",
+          "count": 1,
+          "description": "与破云现身的引路仙使交谈，遥望碧色琉璃南天门（衔接未来天庭篇）",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 600,
+        "items": [{ "itemId": 401, "count": 3 }],
+        "unlockAbilities": ["cloudSomersault"],
+        "unlockFlags": ["FLAG_NH_COMPLETED", "FLAG_CLOUD_RIDE_UNLOCKED", "FLAG_SOUTH_GATE_REVEALED"]
+      },
+      "ext": [
+        { "key": "chapterEnd", "value": "九重天序章通关，解锁筋斗云回访下三重与未来天庭篇入口" }
+      ]
+    },
+    {
+      "id": "SQ_NH_REVISIT_CLOUD",
+      "category": "Revisit",
+      "zoneId": "NH_Z1_PineGate",
+      "detailLevel": "Polished",
+      "title": "乘云回访 · 孤岛秘藏",
+      "summary": "筋斗云既已重归，不妨借天门云台折返下三重（还阳松崖、石林悬桥、建木古林），驾云跃上步行难至的云海孤岛开启古宝匣。",
+      "prereqQuestIds": ["MQ_NH_09"],
+      "prereqFlags": ["FLAG_CLOUD_RIDE_UNLOCKED"],
+      "abilityGate": "cloudSomersault",
+      "giverNpcId": "npc_t1_warden",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_revisit_z1",
+          "type": "InteractMechanism",
+          "targetId": "CHEST_NH_Z1_CLOUD_ISLE",
+          "anchorId": "T1_A06_KarstOverlook",
+          "count": 1,
+          "description": "驾筋斗云登上第一重云海孤峰，开启古宝匣",
+          "optional": false
+        },
+        {
+          "id": "obj_revisit_z2",
+          "type": "InteractMechanism",
+          "targetId": "CHEST_NH_Z2_CLOUD_ISLE",
+          "anchorId": "T2_A04_HerbIsland",
+          "count": 1,
+          "description": "驾筋斗云登上第二重石林悬峰，开启古宝匣",
+          "optional": false
+        }
+      ],
+      "rewards": {
+        "essence": 300,
+        "items": [{ "itemId": 2022, "count": 1 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["FLAG_SQ_REVISIT_CLOUD_DONE"]
+      },
+      "ext": [{ "key": "futureRevisitHooks", "value": "后续天庭拿到火眼金睛(TrueSight)与七十二变(Transform72)后可追加更多回访任务" }]
+    },
+    {
+      "id": "SQ_NH_OPT_TULOU",
+      "category": "Side",
+      "zoneId": "NH_Z2_KarstBridge",
+      "detailLevel": "Polished",
+      "title": "秘境异兽 · 石林驯角",
+      "summary": "【可选秘境彩蛋】第二重断索桥侧边崖窟盘踞着凶兽首领《苍角土蝼首》。不影响主路攀登，初见可跳过，随时可回来挑战赢取特殊兵器、灵光与成就。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t2_herb_boy",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_opt_tulou",
+          "type": "DefeatEnemy",
+          "targetId": "MON_TULOU_ALPHA",
+          "anchorId": "T2_A07_SecretTulouCave",
+          "count": 1,
+          "description": "在断崖侧洞击败可选秘境异兽《苍角土蝼首》",
+          "optional": true
+        }
+      ],
+      "rewards": {
+        "essence": 180,
+        "items": [{ "itemId": 11, "count": 1 }, { "itemId": 401, "count": 2 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["ACH_NH_OPT_TULOU"]
+      },
+      "ext": [
+        { "key": "questSubType", "value": "OptionalSecretBoss" },
+        { "key": "achievementId", "value": "ACH_NH_OPT_TULOU" },
+        { "key": "achievementTitle", "value": "石林驯角" }
+      ]
+    },
+    {
+      "id": "SQ_NH_OPT_QINYUAN",
+      "category": "Side",
+      "zoneId": "NH_Z3_JianmuForest",
+      "detailLevel": "Polished",
+      "title": "秘境异兽 · 建木清毒",
+      "summary": "【可选秘境彩蛋】第三重建木古林高冠深处筑有《玄尾钦原王》的巨大毒巢。主路可绕行，推荐通关唤回筋斗云后飞上树冠挑战，赢取青木护符、灵光与成就。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_z3_jianmu_elder",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_opt_qinyuan",
+          "type": "DefeatEnemy",
+          "targetId": "MON_QINYUAN_MATRIARCH",
+          "anchorId": "Z3_A07_SecretCanopyNest",
+          "count": 1,
+          "description": "在建木高冠毒巢击败可选秘境异兽《玄尾钦原王》",
+          "optional": true
+        }
+      ],
+      "rewards": {
+        "essence": 220,
+        "items": [{ "itemId": 31, "count": 1 }, { "itemId": 401, "count": 2 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["ACH_NH_OPT_QINYUAN"]
+      },
+      "ext": [
+        { "key": "questSubType", "value": "OptionalSecretBoss" },
+        { "key": "achievementId", "value": "ACH_NH_OPT_QINYUAN" },
+        { "key": "achievementTitle", "value": "建木清毒" }
+      ]
+    },
+    {
+      "id": "SQ_NH_OPT_BIFANG",
+      "category": "Side",
+      "zoneId": "NH_Z4_FlameBeacon",
+      "detailLevel": "Polished",
+      "title": "秘境异兽 · 熄讹火",
+      "summary": "【可选秘境彩蛋】第四重炎火之山偏路深处的熔岩暗炉台栖息着单足火鹤《毕方影》。可随时绕道挑战，赢取炽焰火砂、灵光与成就。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t4_smith",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_opt_bifang",
+          "type": "DefeatEnemy",
+          "targetId": "MON_BIFANG_WARDEN",
+          "anchorId": "T4_A07_SecretLavaFurnace",
+          "count": 1,
+          "description": "在熔岩暗炉台击败可选秘境异兽《毕方影》",
+          "optional": true
+        }
+      ],
+      "rewards": {
+        "essence": 260,
+        "items": [{ "itemId": 201, "count": 3 }, { "itemId": 401, "count": 2 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["ACH_NH_OPT_BIFANG"]
+      },
+      "ext": [
+        { "key": "questSubType", "value": "OptionalSecretBoss" },
+        { "key": "achievementId", "value": "ACH_NH_OPT_BIFANG" },
+        { "key": "achievementTitle", "value": "熄讹火" }
+      ]
+    },
+    {
+      "id": "SQ_NH_OPT_KUI",
+      "category": "Side",
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "detailLevel": "Polished",
+      "title": "秘境异兽 · 雷泽伏夔",
+      "summary": "【可选秘境彩蛋】第六重八卦台外侧的古雷云偏坛蛰伏着独足雷牛《夔影》。不挡登天主路，实力大成后回来讨伐可赢取天雷芯木、玉符、灵光与成就。",
+      "prereqQuestIds": [],
+      "prereqFlags": [],
+      "abilityGate": "",
+      "giverNpcId": "npc_t6_thunder_sage",
+      "turnInNpcId": "",
+      "autoAcceptOnEnterZone": false,
+      "objectives": [
+        {
+          "id": "obj_opt_kui",
+          "type": "DefeatEnemy",
+          "targetId": "MON_KUI_THUNDER",
+          "anchorId": "T6_A06_SecretThunderAltar",
+          "count": 1,
+          "description": "在古雷云偏坛击败可选秘境神兽《夔影》",
+          "optional": true
+        }
+      ],
+      "rewards": {
+        "essence": 320,
+        "items": [{ "itemId": 203, "count": 2 }, { "itemId": 32, "count": 1 }, { "itemId": 401, "count": 3 }],
+        "unlockAbilities": [],
+        "unlockFlags": ["ACH_NH_OPT_KUI"]
+      },
+      "ext": [
+        { "key": "questSubType", "value": "OptionalSecretBoss" },
+        { "key": "achievementId", "value": "ACH_NH_OPT_KUI" },
+        { "key": "achievementTitle", "value": "雷泽伏夔" }
+      ]
+    }
+  ]
+}

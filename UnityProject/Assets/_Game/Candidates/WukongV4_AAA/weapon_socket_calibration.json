@@ -1,0 +1,25 @@
+{
+  "socket_bone": "WeaponSocket_RightHand",
+  "unity_local_position": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "unity_local_euler": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "blender_fist_center_world": [
+    -0.5009,
+    -0.043,
+    0.8684
+  ],
+  "blender_staff_axis_world": [
+    -0.359,
+    -0.8955,
+    0.2632
+  ],
+  "staff_grip_pivot_fraction": 0.36,
+  "note": "Wukong_Jingubang_AAA.fbx is pre-centered at exact 36% grip pivot with shaft along Unity +Y matching WeaponSocket_RightHand baked keyframes!"
+}

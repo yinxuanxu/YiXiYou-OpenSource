@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-04-v1",
+  "extensibleNotes": "九重天 13 种怪物与 Boss 的「活体生态与自主心智」数据表。100% 兼容 UnityEngine.JsonUtility。定义非战斗待机习性、领地威慑前摇、声响/筋斗云反应、天兵结伴巡逻台词、秘境彩蛋 Boss 领地仪式感与巨灵神战中动态喊话，供会话B 的 MonsterEcologyAgent 消费。",
+  "profiles": [
+    {
+      "monsterId": "MON_STONE_CONSTRUCT",
+      "idleBehavior": "StatueSleep",
+      "patrolRadiusM": 0.0,
+      "territorialOnly": false,
+      "warningDurationSec": 1.1,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_StoneWakeDustJade",
+      "idleBubbleLines": [],
+      "warningLines": [
+        "（石缝骤然亮起玉青微光，古石摩擦作响……）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "sleepPose", "value": "CrouchStatueZeroMove" },
+        { "key": "wakeGlowColor", "value": "#58B9A8" }
+      ]
+    },
+    {
+      "monsterId": "MON_QINYUAN",
+      "idleBehavior": "PerchAndCircle",
+      "patrolRadiusM": 6.5,
+      "territorialOnly": false,
+      "warningDurationSec": 0.9,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_FeatherScatter",
+      "idleBubbleLines": [],
+      "warningLines": [
+        "（尖啸振翅，尾刺竖起示警！）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "flockAlertRadiusM", "value": "16" }
+      ]
+    },
+    {
+      "monsterId": "MON_TULOU",
+      "idleBehavior": "GrazeAndSpar",
+      "patrolRadiusM": 3.5,
+      "territorialOnly": false,
+      "warningDurationSec": 1.8,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_HoofSparks",
+      "idleBubbleLines": [],
+      "warningLines": [
+        "（低首喷气，前蹄刨石擦出火星！）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "warnThenCharge", "value": "true" }
+      ]
+    },
+    {
+      "monsterId": "MON_FLAME_CONSTRUCT",
+      "idleBehavior": "StatueSleep",
+      "patrolRadiusM": 1.8,
+      "territorialOnly": false,
+      "warningDurationSec": 1.2,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": false,
+      "wakeVfxTag": "VFX_EmberAshBurst",
+      "idleBubbleLines": [],
+      "warningLines": [
+        "（玄岩缝隙涌出暗红余烬，缓缓起身……）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "wakeGlowColor", "value": "#D95D39" }
+      ]
+    },
+    {
+      "monsterId": "MON_FROST_CONSTRUCT",
+      "idleBehavior": "StatueSleep",
+      "patrolRadiusM": 1.5,
+      "territorialOnly": false,
+      "warningDurationSec": 1.2,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": false,
+      "wakeVfxTag": "VFX_FrostShatterMist",
+      "idleBubbleLines": [],
+      "warningLines": [
+        "（厚霜簌簌震落，冰臂发出脆响……）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "wakeGlowColor", "value": "#8ECAE6" }
+      ]
+    },
+    {
+      "monsterId": "MON_THUNDER_CONSTRUCT",
+      "idleBehavior": "PatrolGuard",
+      "patrolRadiusM": 4.0,
+      "territorialOnly": false,
+      "warningDurationSec": 1.0,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_StaticArcPulse",
+      "idleBubbleLines": [],
+      "warningLines": [
+        "（铜纹雷环嗡鸣，银青电弧窜上戟尖！）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "wakeGlowColor", "value": "#A9C8FF" }
+      ]
+    },
+    {
+      "monsterId": "MON_CELESTIAL_GUARD",
+      "idleBehavior": "PairPatrolChatter",
+      "patrolRadiusM": 5.5,
+      "territorialOnly": false,
+      "warningDurationSec": 1.4,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_SpearReadyClink",
+      "idleBubbleLines": [
+        "值殿大人吩咐过，近日云海异动，盯紧第七重玉阶！",
+        "听说下界出了只大闹地府的石猴，莫非真敢闯到南天门外？",
+        "站直些，上头巨灵先锋正盯着金顶双阙呢。",
+        "这九重云梯荒了千百年，怎偏偏今日起雾这么重……"
+      ],
+      "warningLines": [
+        "何方妖猴，胆敢擅闯天庭玉阶！",
+        "结阵！拦住这闯阶的野猴！"
+      ],
+      "combatTauntLines": [
+        "天规森严，岂容你放肆！",
+        "弟兄们，合围压住他的铁棒！"
+      ],
+      "playerDodgeReactLines": [
+        "身法好快！守住两翼！"
+      ],
+      "staggerReactLines": [
+        "唔……好重的力道！"
+      ],
+      "cloudFlyoverLines": [
+        "抬头看！哪来的妖云敢在玉阶上空纵飞？！",
+        "快报值殿！有贼子驾云闯关！"
+      ],
+      "defeatLastWords": [
+        "速……速报南天门值殿！",
+        "这猴子……绝非寻常山妖……"
+      ],
+      "ext": [
+        { "key": "allyAlertRadiusM", "value": "18" },
+        { "key": "chatterIntervalSec", "value": "11" }
+      ]
+    },
+    {
+      "monsterId": "MON_CELESTIAL_ELITE",
+      "idleBehavior": "StationaryWatch",
+      "patrolRadiusM": 3.0,
+      "territorialOnly": false,
+      "warningDurationSec": 1.5,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_GoldArmorGlint",
+      "idleBubbleLines": [
+        "朱廊之内乃天街门户，闲杂生灵止步。",
+        "前头便是巨灵将军驻守的阊阖双阙，切莫懈怠。"
+      ],
+      "warningLines": [
+        "止步！再前一步，重戈无情！",
+        "能破玉槛巡兵至此，倒有几分蛮力！"
+      ],
+      "combatTauntLines": [
+        "吃我一记天街断云戈！"
+      ],
+      "playerDodgeReactLines": [
+        "别光顾着躲，接我正面一戈！"
+      ],
+      "staggerReactLines": [
+        "甲胄竟被震裂了……"
+      ],
+      "cloudFlyoverLines": [
+        "朱廊禁空！何人敢在此御云？！"
+      ],
+      "defeatLastWords": [
+        "巨灵将军定会亲手镇压你这妖猴……"
+      ],
+      "ext": [
+        { "key": "allyAlertRadiusM", "value": "20" }
+      ]
+    },
+    {
+      "monsterId": "MON_TULOU_ALPHA",
+      "idleBehavior": "LairSlumber",
+      "patrolRadiusM": 2.5,
+      "territorialOnly": true,
+      "warningDurationSec": 2.2,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": false,
+      "wakeVfxTag": "VFX_RockCaveRoar",
+      "idleBubbleLines": [
+        "（断崖洞内传来低沉磨角与粗重鼻息……）"
+      ],
+      "warningLines": [
+        "（苍角土蝼首缓缓起身，四巨角撞得岩壁碎石滚落！）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [
+        "（巨角卡入山岩，发出痛苦嘶吼！）"
+      ],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "leashRadiusM", "value": "22" },
+        { "key": "optionalSecretBoss", "value": "true" }
+      ]
+    },
+    {
+      "monsterId": "MON_QINYUAN_MATRIARCH",
+      "idleBehavior": "HighPerchGaze",
+      "patrolRadiusM": 4.0,
+      "territorialOnly": true,
+      "warningDurationSec": 2.0,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_PoisonMistSwirl",
+      "idleBubbleLines": [
+        "（高冠毒巢上一双琥珀巨目正居高临下冷冷注视树下……）"
+      ],
+      "warningLines": [
+        "（玄尾钦原王展开巨翼，腐木毒雾自高枝倾泻而下！）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [
+        "（毒囊破裂，母兽哀鸣坠地！）"
+      ],
+      "cloudFlyoverLines": [
+        "（见来者驾云逼近高巢，钦原王怒啸腾空！）"
+      ],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "leashRadiusM", "value": "26" },
+        { "key": "optionalSecretBoss", "value": "true" }
+      ]
+    },
+    {
+      "monsterId": "MON_BIFANG_WARDEN",
+      "idleBehavior": "LairPreenEmbers",
+      "patrolRadiusM": 3.0,
+      "territorialOnly": true,
+      "warningDurationSec": 2.0,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_EmberFeatherSwirl",
+      "idleBubbleLines": [
+        "（暗炉顶上单足青鹤低鸣“毕方”，火星自赤纹羽梢飘落……）"
+      ],
+      "warningLines": [
+        "（毕方影长鸣振翅，四周玄武岩地缝骤然泛红！）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [
+        "（火羽散乱，暗炉余烬暂熄！）"
+      ],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "leashRadiusM", "value": "24" },
+        { "key": "optionalSecretBoss", "value": "true" }
+      ]
+    },
+    {
+      "monsterId": "MON_KUI_THUNDER",
+      "idleBehavior": "LairThunderNap",
+      "patrolRadiusM": 2.5,
+      "territorialOnly": true,
+      "warningDurationSec": 2.3,
+      "reactsToBellOrNoise": true,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_ThunderRoarRing",
+      "idleBubbleLines": [
+        "（雷坛积雨石上巨兽吐纳间，远空隐隐滚过沉闷雷声……）"
+      ],
+      "warningLines": [
+        "（夔影独足猛踏玄岩，日月雷光骤亮偏坛！）"
+      ],
+      "combatTauntLines": [],
+      "playerDodgeReactLines": [],
+      "staggerReactLines": [
+        "（导雷铜环过载泄电，巨兽低吼伏首！）"
+      ],
+      "cloudFlyoverLines": [],
+      "defeatLastWords": [],
+      "ext": [
+        { "key": "leashRadiusM", "value": "26" },
+        { "key": "optionalSecretBoss", "value": "true" }
+      ]
+    },
+    {
+      "monsterId": "MON_JULINGSHEN_BOSS",
+      "idleBehavior": "OverlookCloudSea",
+      "patrolRadiusM": 0.0,
+      "territorialOnly": true,
+      "warningDurationSec": 2.5,
+      "reactsToBellOrNoise": false,
+      "reactsToCloudFlight": true,
+      "wakeVfxTag": "VFX_JulingshenAxeGroundImpact",
+      "idleBubbleLines": [
+        "（巨灵神拄宣花大板斧立于金顶双阙前，俯瞰翻涌云海……）"
+      ],
+      "warningLines": [
+        "大胆妖猴！闯过九重古道，还敢直逼南天门外？报上名来！",
+        "托塔天王麾下先锋巨灵神在此！吃我一记宣花开山斧！"
+      ],
+      "combatTauntLines": [
+        "棒名如意，斧号宣花——且看你接得住几合！",
+        "好胆色！再来接本将一记凤穿花！"
+      ],
+      "playerDodgeReactLines": [
+        "好滑溜的妖猴，有种别躲，硬接本将大斧！",
+        "哼，就会上蹿下跳！"
+      ],
+      "staggerReactLines": [
+        "呃啊——好沉的铁棒，斧柄竟被震得发麻！",
+        "这妖猴好大臂力！"
+      ],
+      "cloudFlyoverLines": [
+        "敢在本将头顶腾云？给我滚下来受死！"
+      ],
+      "defeatLastWords": [
+        "好个弼马温……不，齐天大圣！南天门外……诸神自会与你分说！"
+      ],
+      "ext": [
+        { "key": "leashRadiusM", "value": "42" },
+        { "key": "optionalSecretBoss", "value": "false" },
+        { "key": "dynamicTauntCooldownSec", "value": "9" }
+      ]
+    }
+  ]
+}

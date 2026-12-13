@@ -1,0 +1,381 @@
+{
+  "version": "v4_final",
+  "unity_root": "Assets/_Game/Models/NineHeaven_V4",
+  "characters": [
+    {
+      "id": "01_Julingshen",
+      "data_id": "MON_JULINGSHEN_BOSS",
+      "rig_type": "Humanoid",
+      "target_height_m": 4.8,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/01_Julingshen/01_Julingshen_RiggedAnimated.fbx",
+      "textures": [
+        "01_Julingshen_albedo.png",
+        "01_Julingshen_normal.png",
+        "01_Julingshen_roughness.png",
+        "01_Julingshen_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "HeavyAxeChop",
+        "AxeSweep",
+        "Phase2Charge",
+        "AxeBreakStagger",
+        "Hit",
+        "Death"
+      ],
+      "sockets": {
+        "WeaponSocket_R": "W01_XuanhuaAxe"
+      }
+    },
+    {
+      "id": "02_StoneConstruct",
+      "data_id": "MON_STONE_CONSTRUCT",
+      "rig_type": "Humanoid",
+      "target_height_m": 2.0,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/02_StoneConstruct/02_StoneConstruct_RiggedAnimated.fbx",
+      "textures": [
+        "02_StoneConstruct_albedo.png",
+        "02_StoneConstruct_normal.png",
+        "02_StoneConstruct_roughness.png",
+        "02_StoneConstruct_ao.png"
+      ],
+      "clips": [
+        "StatueSleep_Idle",
+        "WakeUp",
+        "Walk",
+        "HeavySmash",
+        "HalberdSlash",
+        "Hit",
+        "Death"
+      ],
+      "sockets": {
+        "WeaponSocket_R": "W02_StoneGlaive"
+      }
+    },
+    {
+      "id": "03_CelestialGuard",
+      "data_id": "MON_CELESTIAL_GUARD",
+      "rig_type": "Humanoid",
+      "target_height_m": 1.95,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/03_CelestialGuard/03_CelestialGuard_RiggedAnimated.fbx",
+      "textures": [
+        "03_CelestialGuard_albedo.png",
+        "03_CelestialGuard_normal.png",
+        "03_CelestialGuard_roughness.png",
+        "03_CelestialGuard_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "PatrolWalk",
+        "ShieldGuard",
+        "HalberdThrust",
+        "TwoHitSlash",
+        "Hit",
+        "Death"
+      ],
+      "sockets": {
+        "WeaponSocket_R": "W03_CelestialHalberd",
+        "ShieldSocket_L": "W04_CelestialShield"
+      }
+    },
+    {
+      "id": "04_Xuanheng",
+      "data_id": "npc_t1_warden",
+      "rig_type": "Humanoid",
+      "target_height_m": 1.88,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/04_Xuanheng/04_Xuanheng_RiggedAnimated.fbx",
+      "textures": [
+        "04_Xuanheng_albedo.png",
+        "04_Xuanheng_normal.png",
+        "04_Xuanheng_roughness.png",
+        "04_Xuanheng_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "TalkGesture"
+      ],
+      "sockets": {}
+    },
+    {
+      "id": "05_Tulou",
+      "data_id": "MON_TULOU_ALPHA",
+      "rig_type": "Generic",
+      "target_height_m": 2.5,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/05_Tulou/05_Tulou_RiggedAnimated.fbx",
+      "textures": [
+        "05_Tulou_albedo.png",
+        "05_Tulou_normal.png",
+        "05_Tulou_roughness.png",
+        "05_Tulou_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "ChargeAttack",
+        "Hit",
+        "Death"
+      ],
+      "sockets": {}
+    },
+    {
+      "id": "06_Qinyuan",
+      "data_id": "MON_QINYUAN",
+      "rig_type": "Generic",
+      "target_height_m": 1.4,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/06_Qinyuan/06_Qinyuan_RiggedAnimated.fbx",
+      "textures": [
+        "06_Qinyuan_albedo.png",
+        "06_Qinyuan_normal.png",
+        "06_Qinyuan_roughness.png",
+        "06_Qinyuan_ao.png"
+      ],
+      "clips": [
+        "IdleHover",
+        "FlyLoop",
+        "DiveStingAttack",
+        "Hit",
+        "Death"
+      ],
+      "sockets": {}
+    },
+    {
+      "id": "07_Bifang",
+      "data_id": "MON_BIFANG_WARDEN",
+      "rig_type": "Generic",
+      "target_height_m": 3.2,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/07_Bifang/07_Bifang_RiggedAnimated.fbx",
+      "textures": [
+        "07_Bifang_albedo.png",
+        "07_Bifang_normal.png",
+        "07_Bifang_roughness.png",
+        "07_Bifang_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "FlyLoop",
+        "FireWingWhirlwind",
+        "Hit",
+        "Death"
+      ],
+      "sockets": {}
+    },
+    {
+      "id": "08_Kui",
+      "data_id": "MON_KUI_THUNDER",
+      "rig_type": "Generic",
+      "target_height_m": 3.8,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/08_Kui/08_Kui_RiggedAnimated.fbx",
+      "textures": [
+        "08_Kui_albedo.png",
+        "08_Kui_normal.png",
+        "08_Kui_roughness.png",
+        "08_Kui_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "HopMove",
+        "ThunderStomp",
+        "Hit",
+        "Death"
+      ],
+      "sockets": {}
+    },
+    {
+      "id": "09_Qingnang",
+      "data_id": "npc_t2_herb_boy",
+      "rig_type": "Humanoid",
+      "target_height_m": 1.48,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/09_Qingnang/09_Qingnang_RiggedAnimated.fbx",
+      "textures": [
+        "09_Qingnang_albedo.png",
+        "09_Qingnang_normal.png",
+        "09_Qingnang_roughness.png",
+        "09_Qingnang_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "TalkGesture"
+      ],
+      "sockets": {}
+    },
+    {
+      "id": "10_Chiye",
+      "data_id": "npc_t4_smith",
+      "rig_type": "Humanoid",
+      "target_height_m": 1.82,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/10_Chiye/10_Chiye_RiggedAnimated.fbx",
+      "textures": [
+        "10_Chiye_albedo.png",
+        "10_Chiye_normal.png",
+        "10_Chiye_roughness.png",
+        "10_Chiye_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "TalkGesture"
+      ],
+      "sockets": {}
+    },
+    {
+      "id": "11_Yunxiu",
+      "data_id": "npc_z7_jade_keeper",
+      "rig_type": "Humanoid",
+      "target_height_m": 1.66,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/11_Yunxiu/11_Yunxiu_RiggedAnimated.fbx",
+      "textures": [
+        "11_Yunxiu_albedo.png",
+        "11_Yunxiu_normal.png",
+        "11_Yunxiu_roughness.png",
+        "11_Yunxiu_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "TalkGesture"
+      ],
+      "sockets": {}
+    },
+    {
+      "id": "12_Mochen",
+      "data_id": "npc_t8_chronicler",
+      "rig_type": "Humanoid",
+      "target_height_m": 1.84,
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Characters/12_Mochen/12_Mochen_RiggedAnimated.fbx",
+      "textures": [
+        "12_Mochen_albedo.png",
+        "12_Mochen_normal.png",
+        "12_Mochen_roughness.png",
+        "12_Mochen_ao.png"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "TalkGesture"
+      ],
+      "sockets": {}
+    }
+  ],
+  "weapons": [
+    {
+      "id": "W01_XuanhuaAxe",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Weapons/W01_XuanhuaAxe/W01_XuanhuaAxe.fbx",
+      "textures": [
+        "W01_XuanhuaAxe_albedo.png",
+        "W01_XuanhuaAxe_normal.png",
+        "W01_XuanhuaAxe_roughness.png",
+        "W01_XuanhuaAxe_ao.png"
+      ],
+      "mount_note": "Mount shaft along WeaponSocket_R +Z, cutting edge toward +Y."
+    },
+    {
+      "id": "W02_StoneGlaive",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Weapons/W02_StoneGlaive/W02_StoneGlaive.fbx",
+      "textures": [
+        "W02_StoneGlaive_albedo.png",
+        "W02_StoneGlaive_normal.png",
+        "W02_StoneGlaive_roughness.png",
+        "W02_StoneGlaive_ao.png"
+      ],
+      "mount_note": "Mount curved wide cutting edge toward WeaponSocket_R +Y (back-hook toward -Y)."
+    },
+    {
+      "id": "W03_CelestialHalberd",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Weapons/W03_CelestialHalberd/W03_CelestialHalberd.fbx",
+      "textures": [
+        "W03_CelestialHalberd_albedo.png",
+        "W03_CelestialHalberd_normal.png",
+        "W03_CelestialHalberd_roughness.png",
+        "W03_CelestialHalberd_ao.png"
+      ],
+      "mount_note": "Mount shaft along WeaponSocket_R +Z, cutting edge toward +Y."
+    },
+    {
+      "id": "W04_CelestialShield",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Weapons/W04_CelestialShield/W04_CelestialShield.fbx",
+      "textures": [
+        "W04_CelestialShield_albedo.png",
+        "W04_CelestialShield_normal.png",
+        "W04_CelestialShield_roughness.png",
+        "W04_CelestialShield_ao.png"
+      ],
+      "mount_note": "Mount on ShieldSocket_L outer forearm."
+    }
+  ],
+  "props": [
+    {
+      "id": "P01_XingguanYuntai",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Props/P01_XingguanYuntai/P01_XingguanYuntai.fbx",
+      "textures": [
+        "P01_XingguanYuntai_albedo.png",
+        "P01_XingguanYuntai_normal.png",
+        "P01_XingguanYuntai_roughness.png",
+        "P01_XingguanYuntai_ao.png"
+      ]
+    },
+    {
+      "id": "P02_StarStele",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Props/P02_StarStele/P02_StarStele.fbx",
+      "textures": [
+        "P02_StarStele_albedo.png",
+        "P02_StarStele_normal.png",
+        "P02_StarStele_roughness.png",
+        "P02_StarStele_ao.png"
+      ]
+    },
+    {
+      "id": "P03_ArmillaryInstrument",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Props/P03_ArmillaryInstrument/P03_ArmillaryInstrument.fbx",
+      "textures": [
+        "P03_ArmillaryInstrument_albedo.png",
+        "P03_ArmillaryInstrument_normal.png",
+        "P03_ArmillaryInstrument_roughness.png",
+        "P03_ArmillaryInstrument_ao.png"
+      ]
+    },
+    {
+      "id": "P04_LightningPillar",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Props/P04_LightningPillar/P04_LightningPillar.fbx",
+      "textures": [
+        "P04_LightningPillar_albedo.png",
+        "P04_LightningPillar_normal.png",
+        "P04_LightningPillar_roughness.png",
+        "P04_LightningPillar_ao.png"
+      ]
+    },
+    {
+      "id": "P05_AlchemyFurnace",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Props/P05_AlchemyFurnace/P05_AlchemyFurnace.fbx",
+      "textures": [
+        "P05_AlchemyFurnace_albedo.png",
+        "P05_AlchemyFurnace_normal.png",
+        "P05_AlchemyFurnace_roughness.png",
+        "P05_AlchemyFurnace_ao.png"
+      ]
+    },
+    {
+      "id": "P06_SkyBookSlip",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Props/P06_SkyBookSlip/P06_SkyBookSlip.fbx",
+      "textures": [
+        "P06_SkyBookSlip_albedo.png",
+        "P06_SkyBookSlip_normal.png",
+        "P06_SkyBookSlip_roughness.png",
+        "P06_SkyBookSlip_ao.png"
+      ]
+    },
+    {
+      "id": "P07_KunlunChest",
+      "fbx": "Assets/_Game/Models/NineHeaven_V4/Props/P07_KunlunChest/P07_KunlunChest.fbx",
+      "textures": [
+        "P07_KunlunChest_albedo.png",
+        "P07_KunlunChest_normal.png",
+        "P07_KunlunChest_roughness.png",
+        "P07_KunlunChest_ao.png"
+      ]
+    }
+  ]
+}

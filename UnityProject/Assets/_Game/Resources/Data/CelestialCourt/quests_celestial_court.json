@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "天庭主体大世界全主线（MQ_CC_01..10，横跨招安期与反天期）+ 6 条精选支线（SQ_CC_01..06）。100% 兼容 UnityEngine.JsonUtility 与 QuestManager.cs 契约。",
+  "quests": [
+    {
+      "id": "MQ_CC_01",
+      "category": "Main",
+      "zoneId": "CC_Z1_SouthGate",
+      "worldEra": "Recruitment",
+      "title": "碧色琉璃 · 初入南天门",
+      "summary": "跨过白玉云桥正式踏入南天门。随太白金星拜会镇门增长天王，通过天门武礼切磋后步入天街。",
+      "prereqQuestIds": ["MQ_NH_09"],
+      "giverNpcId": "npc_cc_taibai",
+      "objectives": [
+        { "id": "obj_cc1_cross", "type": "ReachArea", "targetId": "CC1_A02_SouthGateArch", "anchorId": "CC1_A02_SouthGateArch", "count": 1, "description": "跨过白玉云桥抵达碧色琉璃南天门门楼", "optional": false },
+        { "id": "obj_cc1_spar_king", "type": "DefeatEnemy", "targetId": "MON_CC_ZENGZHANG_SPAR", "anchorId": "CC1_A03_FourKingsPlaza", "count": 1, "description": "与镇门增长天王点到为止切磋三合，赢得天门敬重", "optional": false },
+        { "id": "obj_cc1_waypoint", "type": "InteractMechanism", "targetId": "WP_CC_Z1_SOUTHGATE", "anchorId": "CC1_A03_FourKingsPlaza", "count": 1, "description": "激活南天门传送云台", "optional": false }
+      ],
+      "rewards": { "essence": 400, "items": [{ "itemId": 401, "count": 2 }], "unlockAbilities": [], "unlockFlags": ["FLAG_CC_Z1_ENTERED"] }
+    },
+    {
+      "id": "MQ_CC_02",
+      "category": "Main",
+      "zoneId": "CC_Z2_HeavenStreetStables",
+      "worldEra": "Recruitment",
+      "title": "御马监新任 · 弼马温之名",
+      "summary": "玉帝敕封弼马温，大圣欢喜入主御马监昼夜驯马。然而向监丞打听官品时，却惊觉此官竟是‘未入流’的养马小吏！",
+      "prereqQuestIds": ["MQ_CC_01"],
+      "giverNpcId": "npc_cc_taibai",
+      "objectives": [
+        { "id": "obj_cc2_stables", "type": "TalkNpc", "targetId": "npc_cc_stable_master", "anchorId": "CC2_A03_StablesCourtyard", "count": 1, "description": "赴御马监听监丞交接千匹天马", "optional": false },
+        { "id": "obj_cc2_tame", "type": "InteractMechanism", "targetId": "MECH_CC_Z2_TAME_STEED", "anchorId": "CC2_A05_DragonHorsePasture", "count": 1, "description": "在天马云场驯服烈性白龙驹", "optional": false },
+        { "id": "obj_cc2_truth", "type": "TalkNpc", "targetId": "npc_cc_stable_master", "anchorId": "CC2_A04_BimawenDesk", "count": 1, "description": "于公案前追问‘弼马温’官居几品", "optional": false }
+      ],
+      "rewards": { "essence": 450, "items": [], "unlockAbilities": [], "unlockFlags": ["FLAG_CC_BIMAWEN_INSULTED"] }
+    },
+    {
+      "id": "MQ_CC_03",
+      "category": "Main",
+      "zoneId": "CC_Z2_HeavenStreetStables",
+      "worldEra": "Recruitment",
+      "title": "推倒公案 · 星桥斗哪吒",
+      "summary": "怒掀御马监公案！托塔天王遣三太子哪吒在天街星桥拦截，大圣一战扬威，迫使天庭改封‘齐天大圣’。",
+      "prereqQuestIds": ["MQ_CC_02"],
+      "giverNpcId": "npc_cc_stable_master",
+      "objectives": [
+        { "id": "obj_cc3_desk", "type": "HitProp", "targetId": "PROP_CC_Z2_OFFICE_DESK", "anchorId": "CC2_A04_BimawenDesk", "count": 1, "description": "一棒砸翻御马监公案", "optional": false },
+        { "id": "obj_cc3_nezha", "type": "DefeatEnemy", "targetId": "MON_CC_NEZHA_BOSS", "anchorId": "CC2_A07_NezhaDuelBridge", "count": 1, "description": "在天街星桥击败脚踏风火轮的《三太子哪吒》", "optional": false }
+      ],
+      "rewards": { "essence": 750, "items": [{ "itemId": 401, "count": 2 }], "unlockAbilities": [], "unlockFlags": ["FLAG_CC_TITLE_QITIAN_GRANTED"] }
+    },
+    {
+      "id": "MQ_CC_04",
+      "category": "Main",
+      "zoneId": "CC_Z3_PeachGardenYaochi",
+      "worldEra": "Recruitment",
+      "title": "代管蟠桃园 · 定身摘九千",
+      "summary": "贵为齐天大圣掌管蟠桃园。巡视三千、六千、九千年三区仙桃，撞见七仙女奉王母懿旨摘桃，才知蟠桃盛会竟未请自己！一指定身七仙女，悟透【定身法】。",
+      "prereqQuestIds": ["MQ_CC_03"],
+      "giverNpcId": "npc_cc_taibai",
+      "objectives": [
+        { "id": "obj_cc4_inspect", "type": "InteractMechanism", "targetId": "MECH_CC_Z3_PEACH_9000", "anchorId": "CC3_A04_Orchard9000", "count": 1, "description": "深入九千年古桃区品尝紫纹缃核仙桃", "optional": false },
+        { "id": "obj_cc4_maidens", "type": "TalkNpc", "targetId": "npc_cc_peach_maiden", "anchorId": "CC3_A04_Orchard9000", "count": 1, "description": "向青衣仙女打听瑶池蟠桃会请柬名单", "optional": false }
+      ],
+      "rewards": { "essence": 600, "items": [], "unlockAbilities": ["immobilize"], "unlockFlags": ["FLAG_CC_PEACH_MAIDENS_FROZEN"] }
+    },
+    {
+      "id": "MQ_CC_05",
+      "category": "Main",
+      "zoneId": "CC_Z3_PeachGardenYaochi",
+      "worldEra": "Recruitment",
+      "title": "七十二变 · 醉闹瑶池宴",
+      "summary": "骗走赤脚大仙，施展【七十二变】假扮赴宴潜入瑶池宝阁，痛饮玉液琼浆、搅翻蟠桃盛会——自此招安期落幕，天庭正式进入【反天期】！",
+      "prereqQuestIds": ["MQ_CC_04"],
+      "giverNpcId": "npc_cc_barefoot_immortal",
+      "objectives": [
+        { "id": "obj_cc5_barefoot", "type": "TalkNpc", "targetId": "npc_cc_barefoot_immortal", "anchorId": "CC3_A05_YaochiCorridor", "count": 1, "description": "在瑶池长廊诓走赤脚大仙，施展七十二变化身入宴", "optional": false },
+        { "id": "obj_cc5_wine", "type": "InteractMechanism", "targetId": "MECH_CC_Z3_WINE_JAR", "anchorId": "CC3_A06_BanquetHall", "count": 1, "description": "畅饮瑶池御酒并掀翻蟠桃宴席（切换全天庭至反天期！）", "optional": false }
+      ],
+      "rewards": { "essence": 700, "items": [{ "itemId": 3, "count": 3 }], "unlockAbilities": ["seventyTwoTransform"], "unlockFlags": ["FLAG_CC_BANQUET_WRECKED", "ERA_REBELLION_ACTIVE"] }
+    },
+    {
+      "id": "MQ_CC_06",
+      "category": "Main",
+      "zoneId": "CC_Z5_TushitaPalace",
+      "worldEra": "Rebellion",
+      "title": "醉闯离恨天 · 盗食九转丹",
+      "summary": "醉步误入三十三天离恨天兜率宫，趁老君云游讲道，将丹房五葫芦九转金丹吃得一干二净，酒醒方知闯下滔天大祸。",
+      "prereqQuestIds": ["MQ_CC_05"],
+      "giverNpcId": "",
+      "objectives": [
+        { "id": "obj_cc6_climb", "type": "ReachArea", "targetId": "CC5_A03_AlchemyPillHall", "anchorId": "CC5_A03_AlchemyPillHall", "count": 1, "description": "驾云登上离恨天兜率宫丹房", "optional": false },
+        { "id": "obj_cc6_gourds", "type": "InteractMechanism", "targetId": "MECH_CC_Z5_GOLDEN_GOURDS", "anchorId": "CC5_A03_AlchemyPillHall", "count": 1, "description": "启封紫金葫芦吞食九转金丹（大幅提升体魄上限）", "optional": false }
+      ],
+      "rewards": { "essence": 800, "items": [{ "itemId": 401, "count": 3 }], "unlockAbilities": [], "unlockFlags": ["FLAG_CC_PILLS_EATEN"] }
+    },
+    {
+      "id": "MQ_CC_07",
+      "category": "Main",
+      "zoneId": "CC_Z4_LingxiaoPalace",
+      "worldEra": "Rebellion",
+      "title": "十万天兵 · 二郎显圣真君",
+      "summary": "天庭震怒！十万天兵布阵合围，玉帝特调灌江口二郎神杨戬前来擒拿。于凌霄云台展开枪棒与七十二变巅峰对决，最终遭太上老君金刚琢暗算被擒。",
+      "prereqQuestIds": ["MQ_CC_06"],
+      "giverNpcId": "",
+      "objectives": [
+        { "id": "obj_cc7_erlang", "type": "DefeatEnemy", "targetId": "MON_CC_ERLANG_BOSS", "anchorId": "CC4_A07_ErlangDuelCloudDeck", "count": 1, "description": "在云台决战《显圣真君二郎神》（二阶段触发变化相克反制）", "optional": false }
+      ],
+      "rewards": { "essence": 1200, "items": [], "unlockAbilities": [], "unlockFlags": ["FLAG_CC_ERLANG_DUELED", "FLAG_CC_CAPTURED_TO_FURNACE"] }
+    },
+    {
+      "id": "MQ_CC_08",
+      "category": "Main",
+      "zoneId": "CC_Z5_TushitaPalace",
+      "worldEra": "Rebellion",
+      "title": "八卦炉七七 · 炼就火眼金睛",
+      "summary": "老君将大圣投入八卦丹炉以文武火锻炼四十九日。于炉内坚守巽宫风位抗过丹火试炼，开炉刹那破炉而出，正式觉醒【火眼金睛】！",
+      "prereqQuestIds": ["MQ_CC_07"],
+      "giverNpcId": "npc_cc_laojun",
+      "objectives": [
+        { "id": "obj_cc8_furnace", "type": "InteractMechanism", "targetId": "MECH_CC_Z5_BAGUA_FURNACE", "anchorId": "CC5_A04_BaguaFurnaceChamber", "count": 1, "description": "步入巽宫风位扛过四十九日文武丹火试炼", "optional": false },
+        { "id": "obj_cc8_kick", "type": "HitProp", "targetId": "PROP_CC_Z5_FURNACE_LID", "anchorId": "CC5_A04_BaguaFurnaceChamber", "count": 3, "description": "一脚蹬倒八卦丹炉，破火而出觉醒《火眼金睛》", "optional": false }
+      ],
+      "rewards": { "essence": 1100, "items": [{ "itemId": 401, "count": 3 }], "unlockAbilities": ["fieryEyes"], "unlockFlags": ["FLAG_CC_FIERY_EYES_AWAKE"] }
+    },
+    {
+      "id": "MQ_CC_09",
+      "category": "Main",
+      "zoneId": "CC_Z4_LingxiaoPalace",
+      "worldEra": "Rebellion",
+      "title": "大闹通明殿 · 金鞭三十六雷将",
+      "summary": "身怀火眼金睛一路杀向凌霄！天规禁空之下，凭步战棍法硬破通明殿佐使王灵官金鞭与三十六雷将雷阵。",
+      "prereqQuestIds": ["MQ_CC_08"],
+      "giverNpcId": "",
+      "objectives": [
+        { "id": "obj_cc9_wang", "type": "DefeatEnemy", "targetId": "MON_CC_WANGLINGGUAN_BOSS", "anchorId": "CC4_A02_TongmingForecourt", "count": 1, "description": "在通明殿前击败《佑圣佐使王灵官》并破三十六雷将合围", "optional": false }
+      ],
+      "rewards": { "essence": 1400, "items": [], "unlockAbilities": [], "unlockFlags": ["FLAG_CC_TONGMING_BROKEN"] }
+    },
+    {
+      "id": "MQ_CC_10",
+      "category": "Main",
+      "zoneId": "CC_Z4_LingxiaoPalace",
+      "worldEra": "Rebellion",
+      "title": "棒指凌霄 · 天王玲珑塔",
+      "summary": "直逼凌霄宝殿丹墀！击败四大天王主力合阵与托塔天王李靖的玲珑宝塔阵，完成【大闹天宫】篇章巅峰收官！",
+      "prereqQuestIds": ["MQ_CC_09"],
+      "giverNpcId": "",
+      "objectives": [
+        { "id": "obj_cc10_kings", "type": "DefeatEnemy", "targetId": "MON_CC_ZENGZHANG_BOSS", "anchorId": "CC4_A04_DragonPillarPlaza", "count": 1, "description": "在丹墀龙柱广场击败全力出战的《魔礼青·增长天王》", "optional": false },
+        { "id": "obj_cc10_lijing", "type": "DefeatEnemy", "targetId": "MON_CC_LIJING_BOSS", "anchorId": "CC4_A05_LingxiaoThreshold", "count": 1, "description": "击破《托塔天王李靖》玲珑宝塔真眼，棒指凌霄宝殿", "optional": false }
+      ],
+      "rewards": { "essence": 2500, "items": [{ "itemId": 401, "count": 5 }], "unlockAbilities": [], "unlockFlags": ["FLAG_CC_CHAPTER_COMPLETED"] }
+    },
+    {
+      "id": "SQ_CC_01_STABLES_RACE",
+      "category": "Side",
+      "zoneId": "CC_Z2_HeavenStreetStables",
+      "worldEra": "Recruitment",
+      "title": "天街逐云 · 龙驹竞速",
+      "summary": "在御马监天马牧场驯服头马后，沿天街星桥一气驰骋穿过 5 道云环，解锁【天马御驰】。",
+      "prereqQuestIds": ["MQ_CC_02"],
+      "giverNpcId": "npc_cc_stable_master",
+      "objectives": [
+        { "id": "obj_sq_cc1", "type": "InteractMechanism", "targetId": "MECH_CC_Z2_RACE_START", "anchorId": "CC2_A01_StarBridgePlaza", "count": 1, "description": "完成天街星桥龙驹竞速试炼", "optional": false }
+      ],
+      "rewards": { "essence": 380, "items": [{ "itemId": 401, "count": 2 }], "unlockAbilities": ["celestialSteed"], "unlockFlags": ["FLAG_SQ_CC_01_DONE"] }
+    },
+    {
+      "id": "SQ_CC_02_FOUR_KINGS_SECRET",
+      "category": "Side",
+      "zoneId": "CC_Z1_SouthGate",
+      "worldEra": "Rebellion",
+      "title": "天门秘境 · 青云剑锋试炼",
+      "summary": "反天期折返南天门东侧城楼偏台，以火眼金睛识破增长天王留下的青云剑阵残印，赢取天门神兵锻材与成就。",
+      "prereqQuestIds": ["MQ_CC_08"],
+      "giverNpcId": "",
+      "objectives": [
+        { "id": "obj_sq_cc2", "type": "InteractMechanism", "targetId": "MECH_CC_Z1_SWORD_SEAL", "anchorId": "CC1_A04_WatchRampartEast", "count": 1, "description": "以火眼金睛破除南天门东楼青云剑阵残印", "optional": true }
+      ],
+      "rewards": { "essence": 600, "items": [{ "itemId": 401, "count": 2 }], "unlockAbilities": [], "unlockFlags": ["ACH_CC_OPT_SWORDSEAL"] }
+    },
+    {
+      "id": "SQ_CC_03_PEACH_CELLAR",
+      "category": "Side",
+      "zoneId": "CC_Z3_PeachGardenYaochi",
+      "worldEra": "Recruitment",
+      "title": "瑶池琼浆暗窖",
+      "summary": "施展七十二变避开瑶池守酒力士，潜入酒窖暗室取回一坛千年琼浆。",
+      "prereqQuestIds": ["MQ_CC_05"],
+      "giverNpcId": "npc_cc_barefoot_immortal",
+      "objectives": [
+        { "id": "obj_sq_cc3", "type": "InteractMechanism", "targetId": "CHEST_CC_Z3_WINE_VAULT", "anchorId": "CC3_A07_WineCellarVault", "count": 1, "description": "潜入瑶池暗窖开启千年琼浆玉匣", "optional": false }
+      ],
+      "rewards": { "essence": 450, "items": [{ "itemId": 3, "count": 3 }], "unlockAbilities": [], "unlockFlags": ["FLAG_SQ_CC_03_DONE"] }
+    },
+    {
+      "id": "SQ_CC_04_TUSHITA_TRUE_SIGHT",
+      "category": "Side",
+      "zoneId": "CC_Z5_TushitaPalace",
+      "worldEra": "Rebellion",
+      "title": "兜率暗藏 · 真视破虚",
+      "summary": "觉醒火眼金睛后，识破兜率宫金葫芦露台旁的虚妄仙障，取得太上老君遗落的丹道古录，并可折返九重天第 3 重开启建木树心密室！",
+      "prereqQuestIds": ["MQ_CC_08"],
+      "giverNpcId": "",
+      "objectives": [
+        { "id": "obj_sq_cc4", "type": "InteractMechanism", "targetId": "CHEST_CC_Z5_HIDDEN_GOURD", "anchorId": "CC5_A06_GoldenGourdTerrace", "count": 1, "description": "以火眼金睛识破并开启兜率宫隐藏丹匣", "optional": false }
+      ],
+      "rewards": { "essence": 700, "items": [{ "itemId": 401, "count": 3 }], "unlockAbilities": [], "unlockFlags": ["FLAG_SQ_CC_04_DONE"] }
+    },
+    {
+      "id": "SQ_CC_05_NH_REVISIT_FIERY_EYES",
+      "category": "Revisit",
+      "zoneId": "NH_Z3_JianmuForest",
+      "worldEra": "Rebellion",
+      "title": "真视重返 · 建木树心秘藏",
+      "summary": "带着八卦炉炼就的【火眼金睛】重返九重天第三重建木古林，识破此前无法打开的树心虚妄石缝（MECH_NH_Z3_SECRET_HOLLOW），取回上古仙器。",
+      "prereqQuestIds": ["MQ_CC_08"],
+      "giverNpcId": "npc_z3_jianmu_elder",
+      "objectives": [
+        { "id": "obj_sq_cc5", "type": "InteractMechanism", "targetId": "MECH_NH_Z3_SECRET_HOLLOW", "anchorId": "Z3_A05_ThornHollow", "count": 1, "description": "以火眼金睛重返九重天第 3 重开启建木树心虚妄石缝", "optional": false }
+      ],
+      "rewards": { "essence": 900, "items": [{ "itemId": 401, "count": 3 }], "unlockAbilities": [], "unlockFlags": ["FLAG_SQ_CC_05_DONE", "ACH_NH_FIERY_REVISIT"] }
+    },
+    {
+      "id": "SQ_CC_06_THIRTYSIX_THUNDER_CHALLENGE",
+      "category": "Side",
+      "zoneId": "CC_Z4_LingxiaoPalace",
+      "worldEra": "Rebellion",
+      "title": "三十六雷将试炼阵",
+      "summary": "在通明殿雷环偏台主动挑战无伤连破雷部精锐小队，赢取称号《踏雷破霄》。",
+      "prereqQuestIds": ["MQ_CC_09"],
+      "giverNpcId": "",
+      "objectives": [
+        { "id": "obj_sq_cc6", "type": "DefeatEnemy", "targetId": "MON_CC_THUNDER_GENERAL", "anchorId": "CC4_A03_ThunderGeneralsRing", "count": 4, "description": "在通明殿雷环连破雷部精锐战将（4 名）", "optional": true }
+      ],
+      "rewards": { "essence": 850, "items": [{ "itemId": 401, "count": 2 }], "unlockAbilities": [], "unlockFlags": ["ACH_CC_OPT_THUNDER36"] }
+    }
+  ]
+}

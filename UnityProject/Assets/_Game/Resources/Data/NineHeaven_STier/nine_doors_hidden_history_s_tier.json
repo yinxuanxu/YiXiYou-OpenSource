@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "contentRevision": "2026-12-06-s-tier-v3-logic-audited",
+  "extensibleNotes": "《忆西游》上篇 S 级灵魂文案 v3：9 卷《九门断史》（三百年前无名求雨登阶队暗线完整闭环）+ 4 尊秘境异兽与上篇唯一秘宝【宣花聚灵葫芦】合铸暗线 + 6 颗天庭大世界伏笔。",
+  "nineDoorsHiddenHistory": [
+    {
+      "interactableId": "PAGE_NH_01",
+      "itemId": 301,
+      "zoneId": "NH_Z1_PineGate",
+      "loreTitle": "九门断史 · 卷一《启阶 · 忘名录》",
+      "loreBody": "世人皆道「绝地天通」乃远古天变，唯守阶旧吏知晓：实为三十三天一纸金谕，自上而下落九道古禁，将昆仑增城古阶生生锁入云雾。\n\n卷末无名氏朱批：「凡走南天门入仙籍者，必先呈名录、领位分、受天规。唯踏此九重古阶者，靠一双血肉脚底板步步登顶，不欠天庭半分人情——故上头容不得此路常开。三百年前十二凡灵踏雪来时，吾暗留半寸门缝，甘受贬守之罚。」\n\n（注：纸角沾有星官玉简特有的青墨印痕，字迹竟与石狮前庭的玄衡如出一辙。）"
+    },
+    {
+      "interactableId": "PAGE_NH_02",
+      "itemId": 302,
+      "zoneId": "NH_Z2_KarstBridge",
+      "loreTitle": "九门断史 · 卷二《断索 · 问药记》",
+      "loreBody": "三百年前，十二名凡灵为天下大旱结伴重攀古天梯。行至第二重雨雾石林，暗窟狂兽「苍角土蝼首」截断索桥。随行医者为掩护同道过崖，孤身引狂兽撞向青苔绝壁，折其一角而自坠云渊，唯留半篓未枯的石林灵草与襁褓孤儿。\n\n后人记曰：「土蝼势猛而目直，引撞绝壁可破其锋；其首怀有上古土角煞骨，乃合铸奇宝四髓之一。草木尚知逢雨再生，偏是这天阶，断了三百年也无人肯修。」"
+    },
+    {
+      "interactableId": "PAGE_NH_03",
+      "itemId": 303,
+      "zoneId": "NH_Z3_JianmuForest",
+      "loreTitle": "九门断史 · 卷三《建木 · 众帝痕》",
+      "loreBody": "古籍云：「建木在都广，众帝所自上下。」当年天地未分尊卑，多少圣贤帝君皆攀此树而升。\n\n残页之上，树灵枯荣以树脂刻下问天一句：「三百年前吾替求雨凡灵撑开根道，事后便遭钦原毒藤勒根至今。既已踩着建木成了帝，何苦坐稳金殿之后，反手砍断来时树？」\n\n（附记：高冠深处钦原王巢藏青木毒髓，乃四髓之二；建木树心另藏虚空石缝，唯修成辨妄真目者方得窥破。）"
+    },
+    {
+      "interactableId": "PAGE_NH_04",
+      "itemId": 304,
+      "zoneId": "NH_Z4_FlameBeacon",
+      "loreTitle": "九门断史 · 卷四《铸烽 · 折炉誓》",
+      "loreBody": "炎火烽台老匠赤冶，昔年曾是兜率天外司炉名匠。三百年前上头命其为闯阶求雨者私炼锁魂铁枷，老匠一锤砸裂丹胚，自请贬守昆仑炎火之山。\n\n他在焦黑玄武岩片上凿铭：「铁怕不纯，人怕软骨。寻常山火只烤皮毛，唯太清八卦大炉之文武真火，方能照出谁是泥胎、谁是真金。暗炉毕方影藏讹火真砂（四髓之三），炉底尚压半片宣花古铁，若遇硬骨后来者，可凭此合铸聚灵奇宝。」"
+    },
+    {
+      "interactableId": "PAGE_NH_05",
+      "itemId": 305,
+      "zoneId": "NH_Z5_FrostPeak",
+      "loreTitle": "九门断史 · 卷五《雪亭 · 未寄简》",
+      "loreBody": "此简出自寒峰避风亭残魂「霜客」之手，乃三百年前十二求雨凡灵之首，笔迹因冻僵而颤抖难连：\n\n「大旱三年，饿殍遍野，求雨青词烧尽千卷而天门不开。吾等非贪长生仙籍，唯愿拼这一条残命爬完九重，当面问玉帝一句：为何不肯落半寸雨？」\n\n「撑过了石林与炎火，终究折在这片风雪里。火盆快熄了。若有后来者踏雪过此亭，替我上去看看——天上，到底冷不冷。」"
+    },
+    {
+      "interactableId": "PAGE_NH_06",
+      "itemId": 306,
+      "zoneId": "NH_Z6_ThunderMarsh",
+      "loreTitle": "九门断史 · 卷六《劫雷 · 借势篇》",
+      "loreBody": "悬圃之巅本无如此酷烈劫雷，乃天庭雷部为防无籍生灵腾云越阶，特设双柱天罡雷阵，但凡越界御空者必遭紫电击落。\n\n昔年雷部小吏震虚目睹雷阵劈死两名求雨凡人，心灰辞官，耗一甲子推演后天八卦「北坎、东震、南离、西兑」四正导雷法，并题跋：「天威并非不可撼，只是世人跪得太久，忘了九霄惊雷劈下来，终究也要落回尘土里。」（注：偏坛独足夔影怀天雷古芯，乃四髓之四。）"
+    },
+    {
+      "interactableId": "PAGE_NH_07",
+      "itemId": 307,
+      "zoneId": "NH_Z7_JadeCourt",
+      "loreTitle": "九门断史 · 卷七《云槛 · 素衣辞》",
+      "loreBody": "玉槛丹庭旧仆云袖，原是瑶池侍药仙娥。三百年前那支求雨登阶队唯余二人带伤闯过雷泽，倒在九井玉槛之外。云袖动了恻隐之心，私开白玉丹炉炼回元丹相救，并收养了石林断后医者的孤儿青囊，事发后被削去瑶池仙籍，永镇外庭。\n\n她留诗玉简：「仙丹若只配锁在锦匣里，供不病不死的尊神佐酒赏玩，倒不如散入风尘，救一个肯往高处走的人。」"
+    },
+    {
+      "interactableId": "PAGE_NH_08",
+      "itemId": 308,
+      "zoneId": "NH_Z8_VermilionGallery",
+      "loreTitle": "九门断史 · 卷八《删史 · 墨尘白》",
+      "loreBody": "臣墨尘，掌九门记碑三千载。三百年前天庭敕令修《九门正志》，严命将十二名求雨凡灵及历代凭双脚闯至上三重之旧仙尽数涂墨销名，一概以「妖邪犯禁，伏诛」六字蔽之。\n\n臣生性怯懦，不敢当殿抗旨，唯将真史拆作九卷，悄然散埋于九重松石冰雪之间。千载以降，臣日夜守在朱廊八角亭研墨以待——只盼有一日，来一位不怕天规的硬骨豪杰，把这九页名字重新拼回青天之下。"
+    },
+    {
+      "interactableId": "PAGE_NH_09",
+      "itemId": 309,
+      "zoneId": "NH_Z9_ChangheGate",
+      "loreTitle": "九门断史 · 卷九《镇门 · 巨灵叹》",
+      "loreBody": "（字迹刚猛凌厉如斧劈石壁，落款竟盖着天庭镇门先锋巨灵神之印！）\n\n「三百年前，吾亲手在阊阖双阙拦下最后一位走上九重的无名求雨人。那人断骨伏地，却笑着问吾：『将军，你替天庭守了千年门，门里可有你的席位？』」\n\n「吾无言以对，彻夜难眠。吾之宣花大斧『凤穿花』三连重劈后，斧刃沉地三息、斧柄中段最脆。今将破绽亲书于此，压入石隙。吾生来只懂守门，不敢失职；然若来日真有盖世豪杰破吾斧势——不必留情，替吾进去看看。」"
+    }
+  ],
+  "secretTreasureLore": {
+    "treasureName": "宣花聚灵葫芦",
+    "narrativeRole": "上篇唯一传奇秘宝（呼应花果山开篇酒葫芦，赋予四尊可选秘境异兽统一探索闭环）",
+    "forgingOrigin": "集齐四尊偏境异兽镇守的四股上古煞髓（苍角土蝼首·土角煞骨 / 玄尾钦原王·青木毒髓 / 毕方影·讹火真砂 / 夔影·天雷古芯），取赤冶烽台所存半片巨灵神宣花古铁为胆淬形，再经云袖白玉丹炉纳灵合炼而成。",
+    "loreInscription": "「松下旧瓢盛山月，九重奇宝纳风雷。凡四煞归炉、铁骨为胆者，可吞天罡浊气、反哺本心真元。」"
+  },
+  "celestialCourtForeshadowingSeeds": [
+    {
+      "seedId": "SEED_CC_01_FURNACE",
+      "targetAct2Beat": "兜率宫八卦炉炼火眼金睛（第 7 回）",
+      "placementZone": "NH_Z4_FlameBeacon",
+      "carrierNpcOrProp": "npc_t4_smith（赤冶对话 n_lore + 高信任闲聊）",
+      "line": "你这身顽铁筋骨，眼下还缺了太清八卦大炉里文武真火走一遭，火候还差着一丝呐！"
+    },
+    {
+      "seedId": "SEED_CC_02_FIERY_EYES_REVISIT",
+      "targetAct2Beat": "觉醒火眼金睛后重返九重天解谜",
+      "placementZone": "NH_Z3_JianmuForest",
+      "carrierNpcOrProp": "npc_z3_jianmu_elder（枯荣老翁 n_sq + 高信任闲聊）",
+      "line": "树心深处藏着一道虚空石缝，寻常肉眼只见死木。待大圣日后修成一双看穿真假的火眼，记得回来看看。"
+    },
+    {
+      "seedId": "SEED_CC_03_PEACH_BANQUET_SNUB",
+      "targetAct2Beat": "蟠桃盛会旧规未请大圣（第 5 回泪点/爆点）",
+      "placementZone": "NH_Z7_JadeCourt",
+      "carrierNpcOrProp": "npc_z7_jade_keeper（云袖对话 n3 + 闲聊）",
+      "line": "瑶池又在核对今年蟠桃盛会的请柬名册了……不在名册上的人，哪怕功劳通天，也照样吃闭门羹。"
+    },
+    {
+      "seedId": "SEED_CC_04_NEZHA_ERLANG_MIRROR",
+      "targetAct2Beat": "哪吒镜像与二郎神孤高宿敌（第 4/6 回）",
+      "placementZone": "NH_Z8_VermilionGallery",
+      "carrierNpcOrProp": "npc_t8_chronicler（墨尘对话 n3 + 闲聊）",
+      "line": "百年前也有两位不服天命的少年——一个削骨还父、如今却披上天庭最亮的红甲；一个劈山救母、独守灌江口不肯踏进凌霄半步。大圣，你说他们究竟是赢了，还是输了？"
+    },
+    {
+      "seedId": "SEED_CC_05_BIMAWEN_IRONY",
+      "targetAct2Beat": "官封未入流弼马温之辱（第 4 回）",
+      "placementZone": "NH_Z8_VermilionGallery",
+      "carrierNpcOrProp": "npc_t8_chronicler（墨尘 n_chime + 案角青铜马铃）",
+      "line": "听说太白老星君正替你拟招安文书，巡阶天兵私下议论，上头多半打算封个御马监不入流小吏哄哄罢了。"
+    },
+    {
+      "seedId": "SEED_CC_06_GATE_TRUTH",
+      "targetAct2Beat": "招安期温柔陷阱与反天期觉醒",
+      "placementZone": "NH_Z9_ChangheGate",
+      "carrierNpcOrProp": "npc_t9_julingshen & npc_t9_taibai_envoy",
+      "line": "门内金碧辉煌，规矩却比外头这九重风雪更冷。大圣——莫让他们把你写进那本名册里。"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "contentRevision": "2026-12-05-v1",
+  "extensibleNotes": "天庭主体大世界怪物图鉴、多阶段 Boss 机制与承接九重天 T9（Player HP 330->620, ATK 52->115）的平滑数值曲线。100% 兼容 UnityEngine.JsonUtility。",
+  "tierProgression": [
+    { "order": 1, "zoneId": "CC_Z1_SouthGate", "playerTargetHp": 360, "playerTargetAtk": 58 },
+    { "order": 2, "zoneId": "CC_Z2_HeavenStreetStables", "playerTargetHp": 420, "playerTargetAtk": 68 },
+    { "order": 3, "zoneId": "CC_Z3_PeachGardenYaochi", "playerTargetHp": 480, "playerTargetAtk": 80 },
+    { "order": 4, "zoneId": "CC_Z5_TushitaPalace", "playerTargetHp": 540, "playerTargetAtk": 94 },
+    { "order": 5, "zoneId": "CC_Z4_LingxiaoPalace", "playerTargetHp": 620, "playerTargetAtk": 115 }
+  ],
+  "monsters": [
+    {
+      "id": "MON_CC_ZENGZHANG_SPAR",
+      "name": "增长天王 · 魔礼青（切磋）",
+      "title": "南天门镇门大将",
+      "tierRole": "MiniBoss",
+      "zones": ["CC_Z1_SouthGate"],
+      "maxHealth": 1400,
+      "attackDamage": 46,
+      "phases": ["一阶段：青云宝剑堂堂正正剑术三合切磋（至 35% 血量收剑认可大圣）"],
+      "weakness": "剑招大开大合，精准闪避纵劈即可反击",
+      "sourceBook": "《西游记》第四回"
+    },
+    {
+      "id": "MON_CC_NEZHA_BOSS",
+      "name": "哪吒三太子",
+      "title": "三坛海会大神",
+      "tierRole": "Boss",
+      "zones": ["CC_Z2_HeavenStreetStables"],
+      "maxHealth": 3200,
+      "attackDamage": 58,
+      "phases": [
+        "一阶段：风火轮高速突进 + 火尖枪五连刺 + 乾坤圈回旋投掷",
+        "二阶段（<55%）：三头六臂法相全开，混天绫缠缚与砍妖剑/斩妖刀高速连斩"
+      ],
+      "weakness": "乾坤圈回飞瞬间可重棒弹反击晕，三头六臂蓄力间隙定身破招",
+      "sourceBook": "《西游记》第四回"
+    },
+    {
+      "id": "MON_CC_ERLANG_BOSS",
+      "name": "显圣真君 · 二郎神杨戬",
+      "title": "灌江口清源妙道真君",
+      "tierRole": "Boss",
+      "zones": ["CC_Z4_LingxiaoPalace"],
+      "maxHealth": 4600,
+      "attackDamage": 74,
+      "phases": [
+        "一阶段：三尖两刃刀凌厉刀枪术 + 天眼金光射线 + 哮天犬协击突袭",
+        "二阶段（<50%）：经典《西游记》第六回「七十二变相克对决」，需以七十二变/火眼金睛识破真身反制"
+      ],
+      "weakness": "三尖两刃刀突刺可精准闪避反打，二阶段开启火眼金睛立刻识破变化真身",
+      "sourceBook": "《西游记》第六回"
+    },
+    {
+      "id": "MON_CC_THUNDER_GENERAL",
+      "name": "三十六雷将（精锐）",
+      "title": "通明殿雷部战将",
+      "tierRole": "Mob",
+      "zones": ["CC_Z4_LingxiaoPalace"],
+      "maxHealth": 620,
+      "attackDamage": 48,
+      "phases": ["雷锤/雷鞭合阵协同，连携落雷阵"],
+      "weakness": "定身法拆散合围，重砸打断引雷前摇",
+      "sourceBook": "《西游记》第七回"
+    },
+    {
+      "id": "MON_CC_WANGLINGGUAN_BOSS",
+      "name": "佑圣佐使 · 王灵官",
+      "title": "通明殿镇殿金鞭神将",
+      "tierRole": "Boss",
+      "zones": ["CC_Z4_LingxiaoPalace"],
+      "maxHealth": 5400,
+      "attackDamage": 82,
+      "phases": [
+        "一阶段：金鞭骤雨连打 + 赤焰鞭环封位（天规禁空，纯步战硬核拼招）",
+        "二阶段（<50%）：号令三十六雷将外围雷阵压制，火眼金睛可看破鞭影真身破防"
+      ],
+      "weakness": "火眼金睛高亮真身破绽，精准弹反金鞭第三段触发大硬直",
+      "sourceBook": "《西游记》第七回"
+    },
+    {
+      "id": "MON_CC_ZENGZHANG_BOSS",
+      "name": "增长天王 · 魔礼青（全力）",
+      "title": "四大天王之首",
+      "tierRole": "Boss",
+      "zones": ["CC_Z1_SouthGate", "CC_Z4_LingxiaoPalace"],
+      "maxHealth": 5200,
+      "attackDamage": 80,
+      "phases": [
+        "一阶段：青云剑黑风剑气纵横斩",
+        "二阶段（<50%）：四大天王法器远程援护（琵琶音波/混元珠伞/赤龙），需切位拆解"
+      ],
+      "weakness": "青云剑蓄风时重击打断剑势",
+      "sourceBook": "《西游记》第四至七回"
+    },
+    {
+      "id": "MON_CC_LIJING_BOSS",
+      "name": "托塔天王 · 李靖",
+      "title": "降魔大元帅",
+      "tierRole": "FinalBoss",
+      "zones": ["CC_Z4_LingxiaoPalace"],
+      "maxHealth": 6800,
+      "attackDamage": 92,
+      "phases": [
+        "一阶段：大元帅令旗指挥天兵方阵 + 宝剑沉稳劈斩",
+        "二阶段（<55%）：祭起七层黄金玲珑宝塔镇压丹墀！需开【火眼金睛】锁定塔身阵眼、借助龙柱掩体破塔决胜"
+      ],
+      "weakness": "火眼金睛锁定玲珑宝塔光核后蓄力重砸破塔，触发 5 秒大破防",
+      "sourceBook": "《西游记》第四至七回"
+    }
+  ]
+}
