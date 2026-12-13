@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Game/Scenes/Underworld_URP_Candidate.unity
+    guid: 2649aa249448f234c8307a2f91a25d18
+  - enabled: 1
+    path: Assets/_Game/Models/Realms/NineHeavenKit/V6_Photoreal_Candidate/NineHeaven_V6_T1_J1_T2.unity
+    guid: f58883100f3841a4998b5b94db512fbe
+  - enabled: 1
+    path: Assets/_Game/Models/Realms/NineHeavenKit/V6_T3_to_T9_URP/NineHeaven_V6_T3_to_T9_URP.unity
+    guid: 565e561cc93cbd84795bc248999fdf60
+  - enabled: 1
+    path: Assets/_Game/Scenes/Underworld_Travel.unity
+    guid: 9f3de36168f47984d8abdab92a3a569d
+  - enabled: 1
+    path: Assets/_Game/Scenes/NineHeaven_Travel.unity
+    guid: b4a75c45b5a87384b9c486a525009528
+  - enabled: 1
+    path: Assets/_Game/Scenes/NineHeaven_TP.unity
+    guid: d73b2c0cca9d52543b4553a9ba16e21f
+  - enabled: 1
+    path: Assets/_Game/Scenes/Prototype.unity
+    guid: 2329162335029f742a7acdcd0c28b05b
+  m_configObjects: {}
